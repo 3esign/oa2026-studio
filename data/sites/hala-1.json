@@ -1,0 +1,1473 @@
+{
+  "schema": "site-dossier/1",
+  "id": "hala-1",
+  "lang": "en",
+  "names": {
+    "sr": "Hala 1 Beogradskog sajma",
+    "en": "Belgrade Fair, Hall 1",
+    "alt": [
+      "Hala 1",
+      "Beogradski sajam",
+      "Hall 1"
+    ]
+  },
+  "typology": "exhibition hall",
+  "summary": "Hall 1 of the Belgrade Fair, opened in 1957, is a prestressed concrete dome that was once the largest in the world. It has been a cultural monument since 2009; Halls 2 and 3 have no formal act of protection. Since a decree of October 2025 the Fair lies within the Belgrade Waterfront plan, a concept without a competition would put opera stages under the dome, and after the elections of October 2026 the new majority has announced a review.",
+  "location": {
+    "address": "Bulevar vojvode Mišića 14",
+    "municipality": "Savski venac",
+    "city": "Belgrade",
+    "country": "RS",
+    "coords": [
+      44.79568,
+      20.43404
+    ],
+    "coordsBasis": "Point used on the oa2026-belgrade guide map. The research note gives no coordinates. The point is not surveyed.",
+    "geometry": null
+  },
+  "claims": [
+    {
+      "key": "identity.address",
+      "label": "Address",
+      "text": "Bulevar vojvode Mišića 14, on the right bank of the Sava.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Given in the heading of the research note without a marker or source."
+    },
+    {
+      "key": "identity.guinnessRecord",
+      "label": "Guinness record",
+      "current": true,
+      "text": "Hall 1 holds the Guinness World Records entry “Largest prestressed concrete dome”.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "guinness-dome-record"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "identity.largestDome",
+      "label": "Largest dome in the world",
+      "text": "Sources differ on how long Hall 1 was the largest dome in the world. The note also says it is still the largest prestressed concrete dome in Europe, a point it marks as uncertain.",
+      "asOf": "1957/1965",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "From 1957 to 1965, in the summary of the research note and in the guide text.",
+          "sources": []
+        },
+        {
+          "text": "From 1957 to 1963, according to Wikipedia's List of largest domes.",
+          "sources": [
+            "wiki-en-largest-domes"
+          ]
+        }
+      ],
+      "note": "The guide text gives only 1957–1965 and does not mention the other figure."
+    },
+    {
+      "key": "origin.built",
+      "label": "Built",
+      "text": "Built from 1954/55. The complex opened on 23 August 1957 with the International Technical Fair, which had 1,500 exhibitors from 28 countries.",
+      "value": {
+        "from": "1954/1955",
+        "opened": "1957-08-23"
+      },
+      "asOf": "1957-08-23",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-fair",
+        "wiki-en-hall-1"
+      ],
+      "basis": "cited",
+      "note": "The note cites “Wikipedia” for the opening without naming the article. The start of construction is disputed; see origin.constructionStart."
+    },
+    {
+      "key": "origin.constructionStart",
+      "label": "Start of construction",
+      "text": "Sources differ on when construction began.",
+      "asOf": "1954/1955",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "1954.",
+          "sources": []
+        },
+        {
+          "text": "June 1955.",
+          "sources": []
+        }
+      ],
+      "note": "The research note does not record which source gives which year."
+    },
+    {
+      "key": "origin.authors",
+      "label": "Authors",
+      "text": "The competition was won by Vladeta Maksimović and Milorad Pantović; the city wanted a more modern expression, and Pantović was given a free hand. The structure was designed by Branko Žeželj and Milan Krstić of the IMS Institute, and Olga Divac led the construction.",
+      "asOf": "1954/1957",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-hall-1"
+      ],
+      "basis": "matched",
+      "note": "The guide text names only Pantović, Žeželj and Krstić. Maksimović and Olga Divac appear only in the research note."
+    },
+    {
+      "key": "origin.purpose",
+      "label": "Original purpose",
+      "text": "The main exhibition hall of the new Belgrade Fair on the right bank of the Sava. With Halls 2 and 3 it formed the first phase of 1957, the trio of “three domes”.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-fair"
+      ],
+      "basis": "matched",
+      "note": "The trio of Halls 1, 2 and 3 is marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "protection.status",
+      "label": "Protection",
+      "text": "Hall 1 alone is a cultural monument, by a decision published in the Official Gazette of the Republic of Serbia 16/09. In January 2009 the whole complex was declared a monument; the decision was withdrawn within a week, and a month later only Hall 1 was protected.",
+      "value": {
+        "level": "monument",
+        "since": "2009"
+      },
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-hall-1",
+        "bgnasledje-hala-1"
+      ],
+      "basis": "cited",
+      "note": "The note cites Wikipedia for the events of 2009; the heritage institute's catalogue entry is matched by topic. The publication date of Gazette 16/09 is not confirmed. The note also gives cadastral parcels 11114 and 11127/1, cadastral municipality Savski venac, as verified but without a source."
+    },
+    {
+      "key": "protection.category",
+      "label": "Category of protection",
+      "text": "The category of protection of Hall 1 is not settled in the research.",
+      "asOf": "2020/2026",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "“Of great importance”, mentioned in a plan of 2020 whose text was illegible.",
+          "sources": []
+        },
+        {
+          "text": "A cultural monument with protection level 3, in the Official Gazette of the City of Belgrade 36/2026.",
+          "sources": []
+        }
+      ],
+      "note": "The note marks the first as unconfirmed and the second as uncertain. It does not say whether the two describe the same scale."
+    },
+    {
+      "key": "protection.hallsTwoThree",
+      "label": "Protection of Halls 2 and 3",
+      "current": true,
+      "text": "No legal act protecting Halls 2 and 3 was found. Statements differ on their status. Being kept under the 2025 decree is not the same as being protected.",
+      "attributedTo": "Đ. Milić, director of RAPUS, 2025; Belgrade Waterfront",
+      "asOf": "2025/2026",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Halls 2 and 3 have no formal protection, according to Đ. Milić, director of RAPUS, in 2025.",
+          "sources": []
+        },
+        {
+          "text": "A later Belgrade Waterfront announcement calls them “protected cultural property”.",
+          "sources": []
+        }
+      ],
+      "note": "The note marks both statements as verified but does not record where they were published."
+    },
+    {
+      "key": "ownership.owner",
+      "label": "Owner",
+      "text": "On 16 March 2023 the land and buildings of the Fair were transferred to the State and then to Belgrade Waterfront, in which Eagle Hills holds about two thirds. The contract and the price are not public.",
+      "value": {
+        "name": "Belgrade Waterfront d.o.o. (Eagle Hills and the Republic of Serbia)",
+        "kind": "mixed",
+        "since": "2023-03-16"
+      },
+      "asOf": "2023-03-16",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded. The guide's summary line names “the State” as owner, while its fact list follows the note (State, then Belgrade Waterfront). No register entry was read."
+    },
+    {
+      "key": "use.current",
+      "label": "In use by",
+      "text": "Hall 1 is still used by the Belgrade Fair. The 69th Book Fair was held from 23 to 31 October 2026 in Halls 1, 1A, 2A and 4.",
+      "asOf": "2026-10-31",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "sajam-calendar-2026"
+      ],
+      "basis": "matched",
+      "note": "The 70th Book Fair is announced for Surčin; the source of that announcement was not recorded."
+    },
+    {
+      "key": "use.fairToday",
+      "label": "Events on 2 December 2026",
+      "current": true,
+      "text": "On 2 December 2026 Hall 1 has no event. The Water Fair and Forum (Sajam/Forum Voda) runs in Hall 3 from 2 to 4 December. The next programme, the New Year Fair of 11–30 December, has no hall announced yet.",
+      "asOf": "2026-12-02",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "sajamvoda-2026",
+        "sajam-calendar-2026"
+      ],
+      "basis": "matched",
+      "note": "The note confirms the hall of the Water Fair; its entry conditions (free for professionals with registration) are unconfirmed."
+    },
+    {
+      "key": "planning.status",
+      "label": "Plan in force",
+      "text": "By a Government decree of 6 October 2025 (Official Gazette 86/2025) the Belgrade Waterfront area grew from 177 to 329 ha, taking in the Fair, the Terazije terrace and the left bank. After the public review, Halls 1, 2 and 3 and the administration building are to be kept, with public uses (education, health, social care, culture). Other halls, including Hall 4, are not on the list of buildings kept.",
+      "asOf": "2025-10-08",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "beta-2025-10-08-uredba"
+      ],
+      "basis": "matched",
+      "note": "The decree itself was not read. Its review was announced after the elections of October 2026; see planning.politicalReview."
+    },
+    {
+      "key": "planning.opera",
+      "label": "Opera concept",
+      "current": true,
+      "text": "A concept by WilkinsonEyre, published in August 2024 without a competition, would place a “box in a box” in Hall 1. In February 2026 Belgrade Waterfront announced opera, theatre and ballet, and cabaret stages with a food hall, under the name “Belgrade Waterfront Marina”; in August 2026 the minister of culture called Hall 1 “the home of Serbian opera”, with a new square, an underground garage and a marina of 117 berths.",
+      "attributedTo": "WilkinsonEyre; Belgrade Waterfront; Nikola Selaković, minister of culture",
+      "asOf": "2026-09-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "archdaily-2024-08-29-wilkinsoneyre",
+        "domus-2024-09-15-wilkinsoneyre",
+        "danas-2026-02-02-konkurs",
+        "vreme-2026-02-03-opera",
+        "rts-2026-08-31-selakovic",
+        "naslovi-2026-09-11-rts"
+      ],
+      "basis": "matched",
+      "note": "This is a concept and a set of announcements, not a project. The note describes the 2024 concept as lyric theatre, opera and a black box, with a market on the ground floor and a park by the Sava; the 2026 announcements speak of opera, theatre/ballet and cabaret."
+    },
+    {
+      "key": "planning.operaTerms",
+      "label": "Competition, permit, budget and schedule of the opera",
+      "text": "Not known. No competition, building permit, budget, capacity or deadline for the opera has been published.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": []
+    },
+    {
+      "key": "planning.relocation",
+      "label": "Move of the Fair to Surčin",
+      "current": true,
+      "text": "After EXPO 2027 at Surčin (15 May–15 August 2027), its zone of international participants is meant to become the new Belgrade Fair, with seven halls: six of 90 × 130 m and 10 m high, and a universal hall of 90 × 140 m. The Fair would operate there from 2028.",
+      "attributedTo": "D. Jerinić, director of EXPO 2027",
+      "asOf": "2026",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-expo-surcin"
+      ],
+      "basis": "matched",
+      "note": "The note adds that a feasibility study puts the payback at no less than 27.4 years; the source of that figure was not recorded."
+    },
+    {
+      "key": "planning.otherHalls",
+      "label": "Fate of the other halls",
+      "current": true,
+      "text": "Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.",
+      "asOf": "2025-05",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "The intended use of Halls 4–14 is the note's own reading. The May 2025 draft is marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "planning.politicalReview",
+      "label": "Review after the 2026 elections",
+      "current": true,
+      "text": "At the elections of 25 October 2026 the Student List won 53.0% and 140 of 250 seats, and the SNS list 39.0% and 103. The new majority has announced a review of the special law for Belgrade Waterfront (last amended in 2026) and of the EXPO contracts, and its deputy Zoran Đajić wants the Fair to stay where it is. As of 2 December 2026 nothing has been decided.",
+      "attributedTo": "Student List; Zoran Đajić",
+      "asOf": "2026-12-02",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "crta-2026-izbori",
+        "autonomija-2026-11-03-projekti",
+        "danas-2026-12-02-studentska-lista"
+      ],
+      "basis": "matched",
+      "note": "The composition and decisions of the new government were not checked."
+    },
+    {
+      "key": "condition.overall",
+      "label": "Condition",
+      "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.",
+      "value": {
+        "grade": 4,
+        "scale": 6,
+        "assessedBy": "IMS Institute",
+        "year": 2023
+      },
+      "asOf": "2023-09-13",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "gradnja-2023-09-13-ims"
+      ],
+      "basis": "matched",
+      "note": "The note names the IMS study of 2023 (Ivanković, Aranđelović, Petrović); the Gradnja report of 13 September 2023 in the source list covers it. Carbonation depth was also assessed. The force measured in the ring cables (tensofrequency meter) was about 20% above the design value. The recommendation was monitoring, without urgent repair. No newer survey was found. The settlement counts (7 + 5 + 1 + 1) add up to 14 columns, while the note elsewhere gives twelve main V-columns; neither input explains the difference."
+    },
+    {
+      "key": "condition.hallsTwoThree",
+      "label": "Condition of Halls 2 and 3",
+      "current": true,
+      "text": "In the same IMS assessment of 2023, Hall 2 was rated 4 of 6 and Hall 3 3 of 6, with radial cracks of about 1 mm in the ring beams.",
+      "asOf": "2023-09-13",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "gradnja-2023-09-13-ims"
+      ],
+      "basis": "matched",
+      "note": "The dimensions and structural data of Halls 2 and 3 were not checked. The guide text calls them “the two smaller domes”; the research note does not give their size."
+    },
+    {
+      "key": "condition.leaks",
+      "label": "Roof leaks and earlier repairs",
+      "text": "Not known. No record of roof leaks or of repairs since 2000 was found in the sources.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": [],
+      "note": "To be checked on site: traces of moisture on the soffit and at the junctions of glass and concrete."
+    },
+    {
+      "key": "condition.demolitions",
+      "label": "Demolitions on the fairground",
+      "current": true,
+      "text": "Not known. Apart from the “Slikarnica” in July 2025, no confirmation was found that any hall had been demolished by 2 December 2026.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": []
+    },
+    {
+      "key": "condition.ground",
+      "label": "Ground",
+      "current": true,
+      "text": "The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.",
+      "asOf": "2023-09-13",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "gradnja-2023-09-13-ims"
+      ],
+      "basis": "matched",
+      "note": "The note marks this as part verified, part inferred. High-water levels were not checked."
+    },
+    {
+      "key": "dimensions.area",
+      "label": "Floor area",
+      "text": "Published floor areas differ, depending on whether the west wing is counted.",
+      "value": {
+        "ha": 2.128,
+        "refersTo": "floor area of Hall 1, 21,280 m²"
+      },
+      "asOf": "1957/1975",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "21,280 m², of which 15,030 m² is exhibition space; the arena on the ground floor is 5,640 m². Marked as verified in the research note, but the source was not recorded.",
+          "sources": []
+        },
+        {
+          "text": "32,945 m² for Hall 1 together with its west wing.",
+          "sources": [
+            "wiki-en-hall-1"
+          ]
+        }
+      ],
+      "note": "These are floor areas, not land. The land of the fairground is in dimensions.fairground."
+    },
+    {
+      "key": "dimensions.domeSpan",
+      "label": "Span of the dome",
+      "text": "Sources give three different figures for the dome, and they may not measure the same thing.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "A span of 109 m: Wikipedia, Structurae, ArchDaily and Domus.",
+          "sources": [
+            "wiki-en-hall-1",
+            "structurae-hall-1",
+            "archdaily-2024-08-29-wilkinsoneyre",
+            "domus-2024-09-15-wilkinsoneyre"
+          ]
+        },
+        {
+          "text": "Guinness World Records: a building diameter of 106 m, with a dome of precast reinforced-concrete ribs over a hollow prestressed ring 94 m in diameter.",
+          "sources": [
+            "guinness-dome-record"
+          ]
+        },
+        {
+          "text": "120 m in part of the press (BD, e-architect, Gradnja). The research note thinks this is probably an error or an outer dimension.",
+          "sources": [
+            "gradnja-2023-09-13-ims"
+          ]
+        }
+      ],
+      "note": "BD and e-architect are not in the source list. The reading of 120 m as an error is the note's inference."
+    },
+    {
+      "key": "dimensions.domeRise",
+      "label": "Height of the calotte",
+      "text": "The calotte of the dome itself is 12.87 m high.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "researchgate-hall-1"
+      ],
+      "basis": "cited",
+      "note": "The ResearchGate page returned 403; the figure was taken from a search summary."
+    },
+    {
+      "key": "dimensions.ceilingHeight",
+      "label": "Ceiling height",
+      "text": "The greatest height to the ceiling is 30.78 m.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "dimensions.fairground",
+      "label": "Land of the fairground",
+      "text": "The Fair and Hall 1 occupy about 16–24 ha of riverbank land.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "An estimate in the research note."
+    },
+    {
+      "key": "fabric.structure",
+      "label": "Structure",
+      "text": "The dome is made of precast reinforced-concrete ribs with wedge-shaped perforated segments between them, less than 10 cm thick near the crown. The ribs bear on a hollow prestressed ring, which rests on twelve main V-shaped columns.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "gradnja-2023-09-13-ims",
+        "guinness-dome-record"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "fabric.layout",
+      "label": "Levels and envelope",
+      "text": "The levels are a basement (offices, stores), the arena, a ground floor, a first and second gallery, and a link to the west wing, today Hall 4, of 1975. The outer walls are glazed from the floor to the dome.",
+      "asOf": "1957/1975",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "fabric.prestressing",
+      "label": "Prestressing system",
+      "text": "Prestressing by cables of high-strength wire with IMS anchors, the Žeželj/IMS system. The same institute later developed the IMS-Žeželj precast skeleton system, used in New Belgrade, Cuba and Angola.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "The note calls this general knowledge. The anchor detail for Hall 1 is not checked."
+    },
+    {
+      "key": "fabric.glazingVolume",
+      "label": "Glazing and volume",
+      "text": "Single glazing from the 1950s and an enclosed volume of roughly 200,000 m³.",
+      "asOf": "1957",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "The volume is an estimate in the research note."
+    },
+    {
+      "key": "dispute.status",
+      "label": "Dispute",
+      "text": "The Fair is at the centre of the largest urban dispute in Serbia, over Belgrade Waterfront, its special law and EXPO. After the elections of October 2026 the fate of the Fair and of the opera is open. The research note records no court case.",
+      "value": {
+        "level": "active"
+      },
+      "asOf": "2026-12-02",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "autonomija-2026-11-03-projekti",
+        "danas-2026-12-02-studentska-lista"
+      ],
+      "basis": "matched",
+      "note": "The level is our reading of the note, not a statement by any source."
+    },
+    {
+      "key": "dispute.voices",
+      "label": "Critical voices",
+      "text": "The loudest critics have been SANU, the initiative “Ansambl Generalštab”, Ministarstvo prostora, Beobuild and RERI (Ristanović). In 2025 the commission for the public review received 10,386 objections, two petitions and a letter from the SANU Committee for Architecture (B. Mitrović). No statement by DOCOMOMO Serbia was found.",
+      "attributedTo": "SANU; Ansambl Generalštab; Ministarstvo prostora; Beobuild; RERI",
+      "asOf": "2024/2025",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the sources were not recorded. The SANU letter of 2025 is reported in vreme-2025-08-sanu-hale (see timeline)."
+    },
+    {
+      "key": "access.public",
+      "label": "Public access",
+      "text": "Outside events a group visit has to be arranged with the Fair (technical and rental service). Without that, the exterior, the link through Hall 4 and Hall 3 are realistically accessible.",
+      "value": {
+        "level": "by-arrangement"
+      },
+      "asOf": "2026-12-02",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "sajam-calendar-2026"
+      ],
+      "basis": "matched",
+      "note": "The access conditions are the note's own reading. Nobody has contacted the Fair."
+    },
+    {
+      "key": "memory.staroSajmiste",
+      "label": "The old fairground and the camp",
+      "text": "The predecessor of the Fair is the old fairground (Staro sajmište) of 1937 on the left bank, which became the Sajmište camp in the Second World War. The word “sajam” (fair) carries that memory in Belgrade.",
+      "asOf": "1937",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "memory.bookFairConcerts",
+      "label": "Shared memory",
+      "text": "The Book Fair, held here for half a century and among the most visited cultural events in the country, the Gitarijada, concerts from 1966 to 2011 (Bijelo dugme, Riblja čorba, Iron Maiden, Deep Purple) and car shows.",
+      "asOf": "1966/2026",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "From the workshop section of the note, without a marker or source. The guide text gives the concerts as “1960s–2010s”."
+    },
+    {
+      "key": "context.surroundings",
+      "label": "Surroundings",
+      "text": "The right bank of the Sava, east of the Gazela bridge and the motorway interchange, with noise, pollution and thousands of drivers passing daily. Senjak and Topčidersko brdo lie to the south, the Hippodrome to the south-west, Belgrade Waterfront and Savski trg to the north, and New Belgrade and the old fairground across the river. Bulevar vojvode Mišića is a through road; the quay along the Sava exists but is broken.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Given in the research note without a marker or source."
+    },
+    {
+      "key": "context.operaHouse",
+      "label": "Belgrade and its opera",
+      "current": true,
+      "text": "Belgrade has had no purpose-built opera house for more than 100 years. The Opera of the National Theatre and the Philharmonic have no adequate hall.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "From the workshop section of the note, without a marker or source. The guide text says Belgrade “has never had” a purpose-built opera house."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1937",
+      "text": "The first Belgrade fairground opens on the left bank of the Sava. In the Second World War it becomes the Sajmište camp.",
+      "kind": "memory",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "1954/1955",
+      "text": "Construction begins; sources differ between 1954 and June 1955.",
+      "kind": "construction",
+      "status": "disputed",
+      "sources": []
+    },
+    {
+      "date": "1957-08-23",
+      "text": "The complex opens with the International Technical Fair: 1,500 exhibitors from 28 countries. Halls 1, 2 and 3 form the first phase.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-fair",
+        "wiki-en-hall-1"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1957/1965",
+      "text": "Hall 1 is the largest dome in the world, until 1965 by one account and until 1963 according to Wikipedia's List of largest domes.",
+      "kind": "other",
+      "status": "disputed",
+      "sources": [
+        "wiki-en-largest-domes"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1966/2011",
+      "text": "Concerts in the hall, from Bijelo dugme and Riblja čorba to Iron Maiden and Deep Purple, alongside the Book Fair and car shows.",
+      "kind": "memory",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "1975",
+      "text": "The west wing, today Hall 4, is built and linked to Hall 1.",
+      "kind": "construction",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2009-01",
+      "text": "The whole complex is declared a monument. The decision is withdrawn within a week.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-hall-1"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2009",
+      "text": "A month later only Hall 1 is declared a cultural monument (Official Gazette of the Republic of Serbia 16/09).",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-hall-1",
+        "bgnasledje-hala-1"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2023-03-16",
+      "text": "The Fair's land and buildings are transferred to the State and then to Belgrade Waterfront. The contract and price are not public.",
+      "kind": "ownership",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2023-04",
+      "text": "Čučković announces demolition within five years and a new fair at Surčin; Hall 1 is to become a “creative centre”.",
+      "kind": "planning",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2023-09-13",
+      "text": "Gradnja reports the IMS Institute's assessment of the halls: Hall 1 is rated 4 of 6, and one V-column has settled 83 mm without stabilising.",
+      "kind": "damage",
+      "status": "confirmed",
+      "sources": [
+        "gradnja-2023-09-13-ims"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024-01/2024-02",
+      "text": "The President announces that the national opera and ballet will move to the Fair; minister Siniša Mali speaks of three opera stages.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2024-02-02-opera"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024-08-14/2024-08-29",
+      "text": "WilkinsonEyre publishes its concept for Hall 1, prepared without a competition.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "archdaily-2024-08-29-wilkinsoneyre",
+        "domus-2024-09-15-wilkinsoneyre"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024",
+      "text": "The Executive Board of SANU asks that the whole complex be declared a monument and that an international competition be held.",
+      "kind": "dispute",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2025-05",
+      "text": "A draft amendment to the Belgrade Waterfront spatial plan proposes demolishing everything except Hall 1 and building towers of 70–120 m.",
+      "kind": "planning",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2025-07",
+      "text": "The “Slikarnica” is demolished. The Fair says it was an illegal structure on the quay plot, removed by order of the inspectorate. Director D. Selić is replaced by N. Banković.",
+      "kind": "damage",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2025-07-15-rusenje"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2025-07/2025-09",
+      "text": "Public review: 10,386 objections, two petitions and a letter from the SANU Committee for Architecture. The commission keeps Halls 1, 2 and 3 and the administration building, with public uses.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2025-08-sanu-hale"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2025-10-06",
+      "text": "The Government adopts the decree (Official Gazette 86/2025) extending Belgrade Waterfront from 177 to 329 ha, including the Fair.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "beta-2025-10-08-uredba"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-02-02",
+      "text": "Belgrade Waterfront announces a competition for Halls 2 and 3 (school, kindergarten, health, culture) and opera, theatre/ballet, cabaret and a food hall for Hall 1.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "danas-2026-02-02-konkurs",
+        "vreme-2026-02-03-opera"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-08-31",
+      "text": "The minister of culture, Nikola Selaković: “Hall 1, the home of Serbian opera”, with a new square, an underground garage and a marina of 117 berths. RTS repeats it on 11 September.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "rts-2026-08-31-selakovic",
+        "naslovi-2026-09-11-rts"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-10-23/2026-10-31",
+      "text": "The 69th Book Fair is held in Halls 1, 1A, 2A and 4. The 70th is announced for Surčin.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "sajam-calendar-2026"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-10-25",
+      "text": "Parliamentary elections: the Student List wins 53.0% and 140 of 250 seats, the SNS list 39.0% and 103.",
+      "kind": "other",
+      "status": "confirmed",
+      "sources": [
+        "crta-2026-izbori"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-11-03/2026-12-02",
+      "text": "The new majority announces a review of the special law for Belgrade Waterfront and of the EXPO contracts. The Fair prepares 2027 as its ninetieth anniversary.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "autonomija-2026-11-03-projekti",
+        "danas-2026-12-02-studentska-lista"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-12-02/2026-12-04",
+      "text": "The Water Fair and Forum is held in Hall 3.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "sajamvoda-2026"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2027-05-15/2027-08-15",
+      "text": "Planned: EXPO 2027 at Surčin, whose zone of international participants is to become the new fairground.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-expo-surcin"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2028",
+      "text": "Planned: the Belgrade Fair begins operating in seven new halls at Surčin.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-expo-surcin"
+      ],
+      "basis": "matched"
+    }
+  ],
+  "actors": [
+    {
+      "id": "government-of-serbia",
+      "name": "Government of Serbia",
+      "kind": "state",
+      "role": "Adopted the decree of 6 October 2025 bringing the Fair into Belgrade Waterfront. A new majority since the elections of 25 October 2026; the composition of the new government was not checked.",
+      "sources": [
+        "beta-2025-10-08-uredba"
+      ]
+    },
+    {
+      "id": "belgrade-waterfront",
+      "name": "Belgrade Waterfront d.o.o. (Eagle Hills and the Republic of Serbia)",
+      "kind": "company",
+      "role": "Holder of the Fair's land and buildings since 2023; announced the opera in Hall 1 and a competition for Halls 2 and 3.",
+      "sources": [
+        "danas-2026-02-02-konkurs"
+      ]
+    },
+    {
+      "id": "rapus",
+      "name": "RAPUS (Đ. Milić, director)",
+      "kind": "state",
+      "role": "Planning agency; its director said in 2025 that Halls 2 and 3 have no formal protection.",
+      "sources": []
+    },
+    {
+      "id": "ministry-of-culture",
+      "name": "Ministry of Culture (Nikola Selaković)",
+      "kind": "state",
+      "role": "The minister announced Hall 1 as “the home of Serbian opera” in August 2026.",
+      "sources": [
+        "rts-2026-08-31-selakovic"
+      ]
+    },
+    {
+      "id": "city-heritage-institute",
+      "name": "Institute for the Protection of Cultural Monuments of the City of Belgrade",
+      "kind": "institution",
+      "role": "Keeps the catalogue entry for Hall 1 as a cultural monument.",
+      "sources": [
+        "bgnasledje-hala-1"
+      ]
+    },
+    {
+      "id": "republic-heritage-institute",
+      "name": "Republic Institute for the Protection of Cultural Monuments",
+      "kind": "institution",
+      "role": "Named among the actors in the research note; no specific role recorded.",
+      "sources": []
+    },
+    {
+      "id": "belgrade-fair",
+      "name": "Belgrade Fair (Beogradski sajam a.d.)",
+      "kind": "company",
+      "role": "User of Hall 1; due to move to Surčin from 2028. Director N. Banković since July 2025, replacing D. Selić.",
+      "sources": [
+        "sajam-calendar-2026",
+        "vreme-2025-07-15-rusenje"
+      ]
+    },
+    {
+      "id": "expo-2027",
+      "name": "EXPO 2027 d.o.o. (D. Jerinić, director)",
+      "kind": "company",
+      "role": "Builds the EXPO site at Surčin, intended as the new fairground.",
+      "sources": [
+        "n1-2026-expo-surcin"
+      ]
+    },
+    {
+      "id": "wilkinsoneyre",
+      "name": "WilkinsonEyre",
+      "kind": "company",
+      "role": "Author of the 2024 opera concept for Hall 1, prepared without a competition.",
+      "sources": [
+        "archdaily-2024-08-29-wilkinsoneyre",
+        "domus-2024-09-15-wilkinsoneyre"
+      ]
+    },
+    {
+      "id": "national-theatre-opera",
+      "name": "National Theatre and its Opera (Lj. Vraneš)",
+      "kind": "institution",
+      "role": "Prospective user of the opera stages.",
+      "sources": []
+    },
+    {
+      "id": "fair-users",
+      "name": "Publishers, exhibitors and concert organisers",
+      "kind": "civil",
+      "role": "Users of the halls, including the Book Fair.",
+      "sources": []
+    },
+    {
+      "id": "ims-institute",
+      "name": "IMS Institute",
+      "kind": "institution",
+      "role": "Designer and keeper of the structure; author of the 2023 condition assessment.",
+      "sources": [
+        "gradnja-2023-09-13-ims"
+      ]
+    },
+    {
+      "id": "faculty-of-civil-engineering",
+      "name": "Faculty of Civil Engineering, Belgrade",
+      "kind": "institution",
+      "role": "Named among the professional voices in the research note.",
+      "sources": []
+    },
+    {
+      "id": "sanu",
+      "name": "Serbian Academy of Sciences and Arts (Committee for Architecture, B. Mitrović)",
+      "kind": "institution",
+      "role": "Asked in 2024 for the whole complex to be protected and for an international competition; wrote to the review commission in 2025.",
+      "sources": [
+        "vreme-2025-08-sanu-hale"
+      ]
+    },
+    {
+      "id": "ansambl-generalstab",
+      "name": "Ansambl Generalštab",
+      "kind": "civil",
+      "role": "Civic initiative, among the critics of the plan.",
+      "sources": []
+    },
+    {
+      "id": "ministarstvo-prostora",
+      "name": "Ministarstvo prostora",
+      "kind": "civil",
+      "role": "Civic initiative, among the critics of the plan.",
+      "sources": []
+    },
+    {
+      "id": "beobuild",
+      "name": "Beobuild",
+      "kind": "civil",
+      "role": "Urban-affairs platform, among the critics of the plan.",
+      "sources": []
+    },
+    {
+      "id": "reri",
+      "name": "RERI (Ristanović)",
+      "kind": "civil",
+      "role": "Among the critics of the plan.",
+      "sources": []
+    },
+    {
+      "id": "transparentnost-srbija",
+      "name": "Transparentnost Srbija",
+      "kind": "civil",
+      "role": "Named among civil society actors in the research note.",
+      "sources": []
+    },
+    {
+      "id": "docomomo-serbia",
+      "name": "DOCOMOMO Serbia",
+      "kind": "civil",
+      "role": "No statement on the Fair was found.",
+      "sources": []
+    },
+    {
+      "id": "student-list",
+      "name": "Student List (Zoran Đajić, deputy)",
+      "kind": "civil",
+      "role": "Majority since the elections of 25 October 2026; announces a review of the special law and the EXPO contracts.",
+      "sources": [
+        "crta-2026-izbori",
+        "danas-2026-12-02-studentska-lista"
+      ]
+    }
+  ],
+  "precedents": [
+    {
+      "name": "Torino Esposizioni (Nervi, Salone B)",
+      "place": "Turin, IT",
+      "relevance": "An exhibition hall being converted under the PNRR into a city library and university: a model of public use.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Palazzo del Lavoro",
+      "place": "Turin, IT",
+      "relevance": "Nervi, 1961; abandoned. A warning.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "CNIT",
+      "place": "Paris La Défense, FR",
+      "relevance": "An exhibition shell of 1958 spanning 218 m, turned into a conference, office and shopping complex in 1988–89 and 2009: the risk of commercialisation.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Centennial Hall (Hala Stulecia, Jahrhunderthalle)",
+      "place": "Wrocław, PL",
+      "relevance": "A dome of 1913 spanning 65 m, World Heritage since 2006, restored 2009–11; it kept its use for events and gained a visitor centre.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Zagreb Fair (Zagrebački Velesajam)",
+      "place": "Zagreb, HR",
+      "relevance": "A regional counterpoint: fair pavilions in decline.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Tempodrom and Kraftwerk",
+      "place": "Berlin, DE",
+      "relevance": "Models for events in a large volume.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Dongdaemun Stadium and Dongdaemun Design Plaza",
+      "place": "Seoul, KR",
+      "relevance": "The stadium was demolished in 2008 for the DDP (Zaha Hadid, 2014), with remains shown in a memorial park: a counter-example of erasing modern heritage.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "F1963",
+      "place": "Busan, KR",
+      "relevance": "A Kiswire wire factory, a cultural space since 2016: adaptive reuse of an industrial building.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Oil Tank Culture Park",
+      "place": "Seoul, KR",
+      "relevance": "Industrial tanks reused as a park in 2017.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Royal Albert Hall",
+      "place": "London, GB",
+      "relevance": "Echo under a dome addressed with diffusers (the “mushrooms”, 1969): the acoustic problem an opera under the dome would face.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Elbphilharmonie",
+      "place": "Hamburg, DE",
+      "relevance": "A “box in a box” for acoustic isolation, the approach of the opera concept.",
+      "status": "unverified",
+      "sources": []
+    }
+  ],
+  "sensitivities": [
+    "Do not take a party-political position. Model scenarios instead.",
+    "Do not repeat unconfirmed claims about the price of the land or the terms of the contracts. They are not public.",
+    "Call the opera a concept. No competition, permit or budget has been published.",
+    "Give the source next to every dimension of the dome; the figures differ.",
+    "“Halls 2 and 3 are to be kept under the 2025 decree” is not the same as “protected”.",
+    "Do not confuse the Fair of 1957 (Sajam) with the old fairground and camp across the river (Staro sajmište).",
+    "Entering Hall 1 outside an event has to be arranged with the Fair. During events, do not get in the way of exhibitors."
+  ],
+  "open": [
+    {
+      "text": "Which figure for the dome is right, and what each one measures.",
+      "keys": [
+        "dimensions.domeSpan",
+        "dimensions.area"
+      ]
+    },
+    {
+      "text": "How long Hall 1 was the largest dome in the world.",
+      "keys": [
+        "identity.largestDome"
+      ]
+    },
+    {
+      "text": "The category of protection of Hall 1 and the publication date of Official Gazette 16/09.",
+      "keys": [
+        "protection.category",
+        "protection.status"
+      ]
+    },
+    {
+      "text": "The legal status, dimensions and structure of Halls 2 and 3.",
+      "keys": [
+        "protection.hallsTwoThree",
+        "condition.hallsTwoThree"
+      ]
+    },
+    {
+      "text": "Roof leaks and repairs since 2000.",
+      "keys": [
+        "condition.leaks"
+      ]
+    },
+    {
+      "text": "Whether any hall has been demolished after the “Slikarnica”.",
+      "keys": [
+        "condition.demolitions"
+      ]
+    },
+    {
+      "text": "The capacity, cost and schedule of the opera, and what the new government decides about Belgrade Waterfront and the Fair.",
+      "keys": [
+        "planning.operaTerms",
+        "planning.politicalReview"
+      ]
+    },
+    {
+      "text": "The source and terms of the 2023 transfer to Belgrade Waterfront.",
+      "keys": [
+        "ownership.owner"
+      ]
+    },
+    {
+      "text": "Whether the settlement of 83 mm has continued since 2023.",
+      "keys": [
+        "condition.overall",
+        "condition.ground"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "hala1-archive",
+      "file": "media/hala1-archive.jpg",
+      "w": 1280,
+      "h": 934,
+      "author": "Unknown author; donated by the Museum of Science and Technology, Belgrade",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beogradski_sajam,_Hala_1.tif",
+      "date": "undated",
+      "caption": "Hall 1 beside the Sava, undated archive photograph. The perforated skin of the dome and the glazed perimeter are clearly visible.",
+      "alt": "Black-and-white aerial photograph of a large circular hall with a shallow perforated dome and a glazed perimeter, beside the river Sava."
+    },
+    {
+      "id": "hala1-bridge",
+      "file": "media/hala1-bridge.jpg",
+      "w": 1280,
+      "h": 960,
+      "author": "Milica Buha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beogradski_sajam_02.jpg",
+      "date": "2021-03-13 10:38:01",
+      "caption": "Hall 1 in 2021, with the Ada Bridge behind.",
+      "alt": "The round hall seen across a paved forecourt, with the pylon and cables of the Ada Bridge behind it."
+    },
+    {
+      "id": "hala1-dome-skin",
+      "file": "media/hala1-dome-skin.jpg",
+      "w": 1280,
+      "h": 853,
+      "author": "Krumb77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%B0%D0%BB%D0%B0_1_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D1%81%D0%B0%D1%98%D0%BC%D0%B0,_%D0%BA%D1%83%D0%BF%D0%BE%D0%BB%D0%B0.jpg",
+      "date": "2012-01-15 15:18:36",
+      "caption": "The precast, perforated segments of the dome in 2012, with the Church of Saint Sava behind.",
+      "alt": "The ribbed, perforated surface of the dome in the foreground, with the dome of the Church of Saint Sava on the skyline behind."
+    }
+  ],
+  "sources": [
+    {
+      "id": "guinness-dome-record",
+      "title": "Largest prestressed concrete dome",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/404505-largest-prestressed-concrete-dome",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-belgrade-fair",
+      "title": "Belgrade Fair",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Fair",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-hall-1",
+      "title": "Belgrade Fair – Hall 1",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Fair_%E2%80%93_Hall_1",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-largest-domes",
+      "title": "List of largest domes",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/List_of_largest_domes",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "structurae-hall-1",
+      "title": "Belgrade Fair Hall 1",
+      "publisher": "Structurae",
+      "url": "https://structurae.net/en/structures/belgrade-fair-hall-1",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "en"
+    },
+    {
+      "id": "researchgate-hall-1",
+      "title": "The largest pre-stressed concrete Dome in the world – Hall 1",
+      "publisher": "ResearchGate",
+      "url": "https://www.researchgate.net/publication/347292014",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "scholarly",
+      "lang": "en"
+    },
+    {
+      "id": "bgnasledje-hala-1",
+      "title": "Hala 1 Beogradskog sajma",
+      "publisher": "Zavod za zaštitu spomenika kulture grada Beograda",
+      "url": "https://beogradskonasledje.rs/katalog_kd/hala-1-beogradskog-sajma",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "registry",
+      "lang": "sr"
+    },
+    {
+      "id": "gradnja-2023-09-13-ims",
+      "title": "Stanje hala Beogradskog sajma (IMS)",
+      "publisher": "Gradnja.rs",
+      "url": "https://www.gradnja.rs/stanje-hale-beogradski-sajam-ims/",
+      "published": "2023-09-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "archdaily-2024-08-29-wilkinsoneyre",
+      "title": "WilkinsonEyre concept for Hall 1 of the Belgrade Fair",
+      "publisher": "ArchDaily",
+      "url": "https://www.archdaily.com/1020658/",
+      "published": "2024-08-29",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "domus-2024-09-15-wilkinsoneyre",
+      "title": "Renovation of a constructivist pavilion in Belgrade, WilkinsonEyre",
+      "publisher": "Domus",
+      "url": "https://www.domusweb.it/en/sustainable-cities/gallery/2024/09/15/renovation-constructivist-pavilion-belgrade-wilkinsoneyre.html",
+      "published": "2024-09-15",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "n1-2024-02-02-opera",
+      "title": "Siniša Mali objavio nacrte",
+      "publisher": "N1",
+      "url": "https://n1info.rs/vesti/opera-beogradski-sajam-foto/",
+      "published": "2024-02-02",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2025-07-15-rusenje",
+      "title": "Počelo rušenje Beogradskog sajma",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/drustvo/pocelo-rusenje-beogradskog-sajma/",
+      "published": "2025-07-15",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2025-08-sanu-hale",
+      "title": "Vreme saznaje: SANU traži da se sačuvaju Hale 2 i 3 Beogradskog sajma",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/vesti/vreme-saznaje-sanu-trazi-da-se-sacuvaju-hale-2-i-3-beogradskog-sajma/",
+      "published": "2025-08",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "beta-2025-10-08-uredba",
+      "title": "Vlada Srbije usvojila širenje Beograda na vodi na Sajam, Terazije i Novi Beograd",
+      "publisher": "Beta / Forbes N1",
+      "url": "https://beta.rs/content/232291-vlada-srbije-usvojila-sirenje-beograda-na-vodi-na-sajam-terazije-i-novi-beograd",
+      "published": "2025-10-08",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2026-02-02-konkurs",
+      "title": "Beograd na vodi najavljuje konkurs za rekonstrukciju Hala 2 i 3 Beogradskog sajma, u Hali 1 biće opera i pozorište",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/vesti/ekonomija/beograd-na-vodi-najavljuje-konkurs-za-rekonstrukciju-hala-2-i-3-beogradskog-sajma-u-hali-1-bice-opera-i-pozoriste/",
+      "published": "2026-02-02",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2026-02-03-opera",
+      "title": "Da li se beogradska Opera seli na Sajam u Halu 1",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/da-li-se-beogradska-opera-seli-na-sajam-u-halu-1/",
+      "published": "2026-02-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rts-2026-08-31-selakovic",
+      "title": "Beogradski sajam, opera, Hala 1 — Nikola Selaković",
+      "publisher": "RTS",
+      "url": "https://www.rts.rs/vesti/drustvo/6030212/beogradski-sajam-opera-hala-1-nikola-selakovic-arheoloski-muzej.html",
+      "published": "2026-08-31",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "naslovi-2026-09-11-rts",
+      "title": "Hala 1 Beogradskog sajma postaje dom srpske opere: tri scene, novi trg i marina",
+      "publisher": "RTS via Naslovi.net",
+      "url": "https://naslovi.net/2026-09-11/rts/hala-1-beogradskog-sajma-postaje-dom-srpske-opere-tri-scene-novi-trg-i-marina/42346608",
+      "published": "2026-09-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2026-expo-surcin",
+      "title": "Direktor EXPO 2027: Beogradski sajam od 2028. nastavlja poslovanje u sedam novih hala u Surčinu",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/direktor-expo-2027-beogradski-sajam-od-2028-nastavlja-poslovanje-u-sedam-novih-hala-u-surcinu/",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "crta-2026-izbori",
+      "title": "Konačni rezultati parlamentarnih izbora 2026",
+      "publisher": "CRTA",
+      "url": "https://crta.plus/sr/updates/konacni-rezultati-parlamentarnih-izbora-2026/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "sr"
+    },
+    {
+      "id": "autonomija-2026-11-03-projekti",
+      "title": "EXPO, Beograd na vodi i brza pruga: šta će biti sa projektima bivše vlasti",
+      "publisher": "Autonomija",
+      "url": "https://autonomija.info/expo-beograd-na-vodi-i-brza-pruga-sta-ce-biti-sa-projektima-bivse-vlasti/",
+      "published": "2026-11-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2026-12-02-studentska-lista",
+      "title": "Studentska lista, Beogradski sajam i Beograd na vodi",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/vesti/ekonomija/studentska-lista-beogradski-sajam-beograd-na-vodi/",
+      "published": "2026-12-02",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "sajamvoda-2026",
+      "title": "Sajam/Forum Voda 2026",
+      "publisher": "Sajam Voda",
+      "url": "https://www.sajamvoda.rs/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "sajam-calendar-2026",
+      "title": "Calendar 2026",
+      "publisher": "Belgrade Fair",
+      "url": "https://sajam.rs/en/calendar-2026/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    }
+  ],
+  "provenance": {
+    "derivedFrom": [
+      "lokacije/05_HALA1_SAJAM.md",
+      "oa2026-belgrade/content/sites/hala-1.js"
+    ],
+    "researched": "2026-12-02",
+    "method": "Web research by AI agents on 2 December 2026. Statuses are carried over from the markers in the research note ([V] confirmed, [V?] disputed, [I] inferred, [N] unverified or missing). The guide text supplied the English wording and the coordinates. The sources were not opened again while the note was turned into this dossier. A claim marked [V] whose source was not recorded is entered as unverified; statements without any marker are unverified.",
+    "crossChecked": [
+      "condition.overall"
+    ]
+  }
+}

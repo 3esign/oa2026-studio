@@ -1,0 +1,1533 @@
+{
+  "schema": "site-dossier/1",
+  "id": "hipodrom",
+  "lang": "en",
+  "names": {
+    "sr": "Beogradski hipodrom",
+    "en": "Belgrade Hippodrome",
+    "alt": [
+      "Hipodrom Beograd",
+      "Hipodrom na Carevoj ćupriji"
+    ]
+  },
+  "typology": "sports landscape",
+  "summary": "Belgrade's racecourse at Careva ćuprija, opened in 1914 on land the riders' association received in 1912, and about 24 ha of city-owned ground inside the protected Topčider ensemble. It still holds races and an open park. A new hippodrome at Ovča appears only in the draft General Urban Plan 2041, which has not been adopted, while towers are proposed on the neighbouring plots and the grandstand has stood without its roof since a fire in 1999.",
+  "location": {
+    "address": "Paštrovićeva 2, Careva ćuprija",
+    "municipality": "Čukarica",
+    "city": "Belgrade",
+    "country": "RS",
+    "coords": [
+      44.78666,
+      20.42685
+    ],
+    "coordsBasis": "Point used on the oa2026-belgrade guide map. The research note gives no coordinates. Not surveyed.",
+    "geometry": null
+  },
+  "claims": [
+    {
+      "key": "identity.address",
+      "label": "Address",
+      "text": "Paštrovićeva 2, Careva ćuprija, Čukarica.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Given in the title of the research note, without a marker or a source."
+    },
+    {
+      "key": "origin.built",
+      "label": "Opened",
+      "text": "The Hippodrome opened in 1914, and the First World War interrupted racing almost at once. Sources differ on the date: 27 May 1914 or Vidovdan, 28 June 1914, the day of the Sarajevo assassination. Most sources give Vidovdan.",
+      "value": {
+        "from": "1914",
+        "to": "1914"
+      },
+      "asOf": "1914",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Opened on 28 June 1914 (Vidovdan), according to most sources.",
+          "sources": []
+        },
+        {
+          "text": "Opened on 27 May 1914, according to at least one source.",
+          "sources": []
+        }
+      ],
+      "note": "The research note does not say which source gives which date. Both inputs say the Hippodrome opened “in June 1914”, which does not fit the 27 May variant."
+    },
+    {
+      "key": "origin.authors",
+      "label": "Designers",
+      "text": "Not known. No available source names the architect of the racecourse or of the main grandstand.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": [],
+      "note": "The initiator and holder of the land, not the designer, is recorded under origin.land. The research note suggests asking the city heritage institute."
+    },
+    {
+      "key": "origin.purpose",
+      "label": "Original purpose",
+      "text": "A racecourse for the riders' association Dunavsko kolo jahača “Knez Mihailo” (founded 1890), succeeding earlier racecourses: races on the modern model from 1842 (organised by the British consul Hodges), a first racecourse between today's Bulevar kralja Aleksandra and Kraljice Marije streets with first races on 14 April 1863, under Prince Mihailo, then Bara Venecija and Banjica (until 1906).",
+      "asOf": "1842/1914",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija",
+        "wiki-en-belgrade-hippodrome"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "origin.land",
+      "label": "The land at Careva ćuprija",
+      "text": "In 1912 the Ministry of National Economy, under minister Jaša Prodanović, allocated the land to the riders' association on the initiative of Vladislav Ribnikar, founder of Politika. Sima Lozanić disputed the allocation, wanting the Topčider valley for the experimental fields of the Faculty of Agriculture. A royal decree of 15 November 1920 (Službene novine 272/1921) then gave the land to the association for 75 years without rent, and a decree of 1934 renewed the lease for 75 years at 1 dinar a year.",
+      "asOf": "1912/1934",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "protection.status",
+      "label": "Protection",
+      "text": "The Hippodrome lies inside the Topčider spatial cultural-historical ensemble, a cultural property of exceptional importance (Službeni glasnik SRS 47/87, institute code PKIC016). The reasons for protection list “the Hippodrome with the old grandstand and the monument to Vladislav Ribnikar”.",
+      "value": {
+        "level": "within-ensemble",
+        "since": "1987"
+      },
+      "asOf": "2026-02",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "markomilpopovic-2026-02-topcider",
+        "kultura-rs-topcider"
+      ],
+      "basis": "matched",
+      "note": "The research note names a blog (a secondary source) as the basis; the primary text of the 1987 decision was not seen. The kultura.rs entry is assigned by topic."
+    },
+    {
+      "key": "protection.grandstand",
+      "label": "Protection of the grandstand itself",
+      "text": "Vreme describes the grandstand as a “protected cultural monument”. No protection act for the grandstand alone, separate from the Topčider ensemble, was found.",
+      "attributedTo": "Vreme",
+      "asOf": "2007-03-22",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "cited",
+      "note": "The note names Vreme without a date; the only Vreme text in its source list is the one of 2007. Confirmed is only that the grandstand is named among the ensemble's protected features."
+    },
+    {
+      "key": "ownership.owner",
+      "label": "Owner",
+      "text": "The land belongs to the City of Belgrade, which is also the founder and owner of the public company JP “Hipodrom Beograd” that runs the site.",
+      "value": {
+        "name": "City of Belgrade",
+        "kind": "city",
+        "since": null
+      },
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched",
+      "note": "The date from which the City holds the land is not given. No land-register entry was read."
+    },
+    {
+      "key": "ownership.history",
+      "label": "Ownership and tenure after 1945",
+      "text": "Nationalised in 1948/49 and made a state enterprise. From 1980 part of the City Institute for Physical Culture. In 1988 the City gave the land for 30 years to the socially owned enterprise DP “Hipodrom Beograd”; the contract expired in 2018.",
+      "asOf": "1948/2018",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "wiki-en-belgrade-hippodrome"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "use.current",
+      "label": "In use",
+      "text": "The racecourse works. In 2026 the public company and the Serbian Gallop Federation ran four race days with free entry: 26 April (opening, Ribnikar Memorial), 24 May, 27 September and 18 October (closing). On 5 September 2026 the grounds hosted an obstacle (OCR) race. There is no decision to relocate.",
+      "asOf": "2026-10-18",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "beograd-2026-galopska-sezona",
+        "kurir-2026-10-18-sezona"
+      ],
+      "basis": "matched",
+      "note": "The note marks “there is no decision to relocate” as [P/I]."
+    },
+    {
+      "key": "use.operator",
+      "label": "Operator",
+      "current": true,
+      "text": "Since 29 February 2008 the site has been run by the public company JP “Hipodrom Beograd”, after bankruptcy proceedings that began in 2006 and were suspended in 2008.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "use.park",
+      "label": "The park",
+      "current": true,
+      "text": "The Hippodrome park, old and tended, with benches and a playground, is visited all year. Kindergartens and schools come “almost every day”, according to the operator's website.",
+      "attributedTo": "JP “Hipodrom Beograd”",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-park"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "use.facilities",
+      "label": "Other uses",
+      "current": true,
+      "text": "Besides racing there are a manège and show-jumping ground, accommodation for competition horses, therapeutic riding and hippotherapy, restaurants and cafés.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-park"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "use.tenure",
+      "label": "Stables and leases",
+      "current": true,
+      "text": "Not known. The legal status of many stables and leases is unclear, and unauthorised structures have been mentioned. The number of horses and stables in use today is not known.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": [],
+      "note": "The 2017 competition conditions asked for the removal of unauthorised structures (see planning.competition2017)."
+    },
+    {
+      "key": "planning.status",
+      "label": "Plan in force",
+      "text": "The General Urban Plan of 2016 is still in force according to Beoland, and the draft General Urban Plan 2041 has not been adopted. No draft on public review was found up to December 2026. Relocation is a planning intention, not a decision.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "beoland-gup",
+        "ministarstvo-prostora-beograd-2041"
+      ],
+      "basis": "matched",
+      "note": "The research note marks the non-adoption of GUP 2041 as an inference “with high probability”. The guide text (hipodrom.js) states it as fact."
+    },
+    {
+      "key": "planning.gup2041",
+      "label": "Relocation to Ovča in the draft GUP 2041",
+      "current": true,
+      "text": "The draft General Urban Plan 2041, on early public review in June 2022, proposes a new hippodrome at Ovča (Palilula, on the left bank of the Danube), on the grounds that the present one lacks the infrastructure for international races. The relocation exists only in this draft.",
+      "asOf": "2022-06",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "ekapija-2022-gup-2041"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "planning.competition2017",
+      "label": "Urban design competition, 2017",
+      "text": "A competition run by the Land Development Agency and the Association of Belgrade Architects barred any change of use or reduction of sports area and asked for enlarged stands, new stables and a training centre, removal of unauthorised structures, a footbridge to Topčider and new buildings of at most one upper floor. The winning scheme (September 2017; Marija Krsmanović Stringeta, Anđelka Badnjar, Milena Kordić) keeps the racecourse at 27.4 ha within a 55 ha competition area, renews the main grandstand, leaves the honorary stand unchanged, triples the eastern stands, adds a “green amphitheatre” and places a hotel and sports centre on the Jugopetrol site. It has not been built.",
+      "asOf": "2017-09",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2017-konkurs"
+      ],
+      "basis": "matched",
+      "note": "Its status in 2026 is not confirmed. In the research note the footbridge to Topčider is a competition requirement; the guide text (hipodrom.js) presents it as part of the winning scheme."
+    },
+    {
+      "key": "planning.topciderRules",
+      "label": "Rules of the Topčider ensemble",
+      "current": true,
+      "text": "According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.",
+      "asOf": "2025-05-28",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ],
+      "basis": "cited",
+      "note": "That the same rules frame the Hippodrome is the research note's inference ([P/I])."
+    },
+    {
+      "key": "planning.belgradeWaterfront",
+      "label": "Relation to Belgrade Waterfront",
+      "current": true,
+      "text": "Belgrade Waterfront bought the Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, in 2021 for €27 million. Amendments to its spatial plan widened its area by about 327 ha, including the Belgrade Fair. The Hippodrome is formally outside the Belgrade Waterfront area, but is expected to be surrounded by it.",
+      "asOf": "2025-05-28",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2025-05-28-kule",
+        "n1-2026-bnv-plan"
+      ],
+      "basis": "matched",
+      "note": "The date of the spatial-plan amendment was not checked again. “Expected to be surrounded” is a projection; the note names no one who expects it."
+    },
+    {
+      "key": "planning.towerRenders",
+      "label": "Tower renders, 2025",
+      "current": true,
+      "text": "In May 2025 the visualisation studio CGI Kite published renders of four towers beside the approaches to the Ada Bridge, in two versions: the racecourse kept at its present size, or reduced by about 50%. The client is not known, and the plots belong to the City. N1 judges such towers hard to realise under the current Topčider rules.",
+      "attributedTo": "N1 (assessment of feasibility)",
+      "asOf": "2025-05-28",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "planning.pgr2026",
+      "label": "Amendments to the general regulation plan, 2026",
+      "current": true,
+      "text": "The amendments to Belgrade's general regulation plan (Službeni list Grada Beograda 36/2026, 26 May 2026) do not mention the Hippodrome in the part that was reviewed.",
+      "asOf": "2026-05-26",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "sl-list-2026-05-26-pgr"
+      ],
+      "basis": "cited",
+      "note": "Only part of the document was reviewed; the note marks this [P/I]."
+    },
+    {
+      "key": "condition.overall",
+      "label": "Condition",
+      "text": "The grandstand roof, burned in the fire of 30 October 1999, had not been rebuilt by 2018–2021. No confirmation of the state in 2026 was found; it has to be checked on site.",
+      "asOf": "2018/2021",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded. The guide text (hipodrom.js) says “sources up to 2021”."
+    },
+    {
+      "key": "condition.stables",
+      "label": "Condition of the stables",
+      "current": true,
+      "text": "Most stables were in poor condition, some improvised in the 1990s, according to a source of 2007. No newer survey was found.",
+      "asOf": "2007-03-22",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "matched",
+      "note": "The note marks this [P, S 2007] without naming the source; the Vreme article of 2007 is the only 2007 source in its list."
+    },
+    {
+      "key": "dimensions.area",
+      "label": "Area",
+      "text": "About 24 ha of city land (tracks and stables) is the figure most often given; other sources give 23, 26 or 27.4 ha.",
+      "value": {
+        "ha": 24
+      },
+      "asOf": "2017/2026",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "About 24 ha, the figure most often given.",
+          "sources": []
+        },
+        {
+          "text": "27.4 ha: the racecourse area kept in the winning scheme of the 2017 competition, within a 55 ha competition area.",
+          "sources": [
+            "n1-2017-konkurs"
+          ]
+        },
+        {
+          "text": "23 ha and 26 ha in other sources.",
+          "sources": []
+        }
+      ],
+      "note": "The research note does not say which sources give 24, 23 or 26 ha."
+    },
+    {
+      "key": "dimensions.tracks",
+      "label": "Tracks",
+      "text": "The main gallop track is sand, 1,500 m long and 20 m wide, with three bends (not an ellipse), and has a 5 m training track alongside. The trotting track is a 1,000 m ellipse, 30 m wide, surfaced with white stone dust.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "dimensions.grandstandSeats",
+      "label": "Grandstand capacity",
+      "text": "The main grandstand has 2,260 seats, with the King's box for VIP guests. The auxiliary stands, about 860 seats, were later sold as scrap metal.",
+      "asOf": "2007-03-22",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "matched",
+      "note": "When the auxiliary stands were sold is not given."
+    },
+    {
+      "key": "fabric.grandstand",
+      "label": "The grandstand",
+      "text": "The “royal”, or honorary, grandstand dates from 1921, according to Vreme (2007). The fire of 30 October 1999 destroyed a large part of the grandstand, its roof and the judges' tower.",
+      "asOf": "1921/1999",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "cited",
+      "note": "The exact construction year of the main grandstand is listed in the note as unconfirmed; the guide text (hipodrom.js) speaks of a grandstand core of 1921. The source for the fire is not named separately."
+    },
+    {
+      "key": "fabric.grandstandStructure",
+      "label": "Grandstand structure",
+      "text": "Judging by the period and type, the grandstand is probably reinforced concrete, with steel or timber in the roof. Neither the structure nor the designer is confirmed.",
+      "asOf": "1921",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Inferred from the period and building type. To be confirmed on site or with the city heritage institute."
+    },
+    {
+      "key": "fabric.grandstandRenovation",
+      "label": "Last major renovation",
+      "text": "The last major renovation of the grandstand was in the 1980s.",
+      "asOf": "1980/1989",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Stated only in the workshop section of the research note, without a marker or a source."
+    },
+    {
+      "key": "fabric.stablesAndGround",
+      "label": "Stables and ground",
+      "text": "The stables are of timber and masonry. The ground is a sand track, a stone-dust track and a turf infield (pelouse).",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "From the workshop section of the research note, without a marker or a source. The track surfaces are confirmed under dimensions.tracks."
+    },
+    {
+      "key": "dispute.status",
+      "label": "Dispute",
+      "text": "No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.",
+      "value": {
+        "level": "dormant"
+      },
+      "asOf": "2025-05-28",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "peticije-2017-spasimo-hipodrom",
+        "politika-2018-protest",
+        "n1-2025-05-28-kule"
+      ],
+      "basis": "matched",
+      "note": "The level is our reading of the sources, not a statement by any source."
+    },
+    {
+      "key": "dispute.relocation2017",
+      "label": "Relocation talk and campaign, 2017",
+      "text": "In March 2017 the city manager Goran Vesić spoke of the Hippodrome's debts and of the need to find a “new location”; the trigger was the interchange on Radnička street, on the route of the inner ring road (UMP). The 2017 season was cancelled, the first time after 94 seasons. The petition “Spasimo Beogradski hipodrom” (A. Stevanović, opened 30 March 2017) gathered about 10,100 signatures, and the association HUG, “Hipodrom u (Beo)gradu”, sent open letters and organised protests. On 8 April 2017 Politika reported “No races for now, the Hippodrome stays at Careva ćuprija”.",
+      "attributedTo": "Goran Vesić, city manager, March 2017 (the “new location” statement)",
+      "asOf": "2017-03/2018",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "novosti-2017-ko-merka",
+        "peticije-2017-spasimo-hipodrom",
+        "politika-2017-04-08-trka-zasad-nema",
+        "politika-2018-protest"
+      ],
+      "basis": "matched",
+      "note": "Only the Politika headline of 8 April 2017 is named in the note next to the statement; the other sources are linked by topic."
+    },
+    {
+      "key": "access.public",
+      "label": "Public access",
+      "text": "The park is open daily. There is no racing in December; the season runs from April to October. Access to the tracks, stables and grandstand has to be arranged with JP “Hipodrom Beograd”.",
+      "value": {
+        "level": "open"
+      },
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "hipodrom-park"
+      ],
+      "basis": "matched",
+      "note": "The level applies to the park. The gate regime in December is not confirmed. Contact for visits: JP “Hipodrom Beograd”, +381 11 3571 851, info@hipodrombeograd.rs (marked as verified in the research note, but the source was not recorded)."
+    },
+    {
+      "key": "memory.interwar",
+      "label": "The interwar “golden age”",
+      "text": "The first full season was 1921, with 16 race days, the first derby and the City of Belgrade Race. Trotting races began in September 1930. A bust of Vladislav Ribnikar by the sculptor Dušan M. Jovanović was put up in 1940.",
+      "asOf": "1921/1940",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "wiki-sh-hipodrom-beograd"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "memory.concerts",
+      "label": "Mass concerts",
+      "text": "The festival “Hipodrom '81” drew 36,000 visitors, and Bijelo dugme played there in 2005 to a reported 220,000 people.",
+      "asOf": "1981/2005",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "wiki-sh-hipodrom-beograd"
+      ],
+      "basis": "matched",
+      "note": "The 2005 figure is given as reported, not as a count."
+    },
+    {
+      "key": "memory.users",
+      "label": "Who uses the site, and what they have lived through",
+      "current": true,
+      "text": "Users include grooms and a trainer's family who live beside the stables, jockeys, horse owners, recreational riders, children in hippotherapy, kindergartens, dog walkers, restaurant guests and old racegoers. They have lived through a year without races (2017), bankruptcy, the cutting off of electricity and water (2007), the fire and announcements of removal; a petition “Spasimo konje sa Hipodroma” (Save the Hippodrome's horses) also existed.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "From the workshop section of the research note, without a marker or a source. The utility cut-off of 2007 and the horse-welfare petition appear nowhere else. Kindergarten and school visits are confirmed under use.park."
+    },
+    {
+      "key": "context.surroundings",
+      "label": "Surroundings",
+      "text": "To the west are Radnička street and the inner ring road towards the Ada Bridge and Ada Ciganlija. To the north are the former Jugopetrol depot (Belgrade Waterfront), the Old Sugar Refinery (sold in 2024 to Vrenje d.o.o.) and the Belgrade Fair. To the south and east are Topčider park and railway station and the Topčiderska river, with the Sava embankment beyond.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "The research note marks the neighbours as confirmed but the exact orientation as inferred ([P/I]), and records no source."
+    },
+    {
+      "key": "context.bnv2026",
+      "label": "Belgrade Waterfront projects, 2026",
+      "current": true,
+      "text": "In May 2026 a BW Marina plan for the Belgrade Fair was published, with a 120 m tower and an opera in Hall 1. In August 2026 towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges were on public review.",
+      "asOf": "2026-08",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-bnv-plan"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "context.expo2027",
+      "label": "EXPO 2027",
+      "text": "EXPO 2027 takes place in Surčin (15 May–15 August 2027). No direct link to the Hippodrome was found; the link is indirect, through faster growth of Belgrade Waterfront and the Fair.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "The absence of a direct link is marked [P] in the note, the indirect link [I]. No source for EXPO is in the source list."
+    },
+    {
+      "key": "context.social",
+      "label": "Social change around the site",
+      "current": true,
+      "text": "Stari Senjak, Careva ćuprija and Čukarica are turning into a zone of luxury building. Interest in racing and betting is declining, and Lutrija Srbije holds a monopoly on games of chance.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded. The note also flags the information as old ([S])."
+    },
+    {
+      "key": "context.landscape",
+      "label": "Terrain and ecology",
+      "text": "The site lies on the flat alluvial floor of the Sava and Topčiderska valleys near the embankment; flooding and high groundwater are likely factors. Its 24 ha of permeable ground and trees act as a cool island and a link in the corridor Ada – Sava embankment – Topčider – Košutnjak.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Both statements are marked [I] in the research note."
+    },
+    {
+      "key": "context.jugopetrolContamination",
+      "label": "Contaminated neighbouring ground",
+      "current": true,
+      "text": "The neighbouring Jugopetrol site, a former store for petroleum products, has contaminated ground. Remediation is a precondition for any use there.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked [P/I] in the research note, but the source was not recorded."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1842",
+      "text": "The first races on the modern model are held in Belgrade, organised by the British consul Hodges.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1863-04-14",
+      "text": "First races on Belgrade's first racecourse, between today's Bulevar kralja Aleksandra and Kraljice Marije streets, under Prince Mihailo.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1890",
+      "text": "The riders' association Dunavsko kolo jahača “Knez Mihailo” is founded.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1863/1906",
+      "dateText": "until 1906",
+      "text": "The racecourse moves to Bara Venecija and then to Banjica, where it stays until 1906.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1912",
+      "text": "The Ministry of National Economy allocates the land at Careva ćuprija to the riders' association, on the initiative of Vladislav Ribnikar.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1914",
+      "dateText": "27 May or 28 June 1914",
+      "text": "The Hippodrome opens. Sources differ on the date: 27 May or Vidovdan, 28 June; most give Vidovdan. The First World War interrupts racing almost at once.",
+      "kind": "construction",
+      "status": "disputed",
+      "sources": []
+    },
+    {
+      "date": "1920-11-15",
+      "text": "A royal decree gives the land to the riders' association for 75 years without rent.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1921",
+      "text": "The first full season: 16 race days, the first derby and the City of Belgrade Race. The royal, or honorary, grandstand dates from this year.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1930-09",
+      "text": "Trotting races begin.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1934",
+      "text": "A decree renews the lease for 75 years at 1 dinar a year.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1940",
+      "text": "A bust of Vladislav Ribnikar by Dušan M. Jovanović is put up.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1948/1949",
+      "text": "Nationalised; it becomes a state enterprise.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "wiki-en-belgrade-hippodrome"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1980",
+      "text": "The Hippodrome becomes part of the City Institute for Physical Culture.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1981",
+      "text": "The festival “Hipodrom '81” draws 36,000 visitors.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "wiki-sh-hipodrom-beograd"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1987",
+      "text": "The Topčider spatial cultural-historical ensemble, which includes the Hippodrome, is protected as a cultural property of exceptional importance (Službeni glasnik SRS 47/87).",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "markomilpopovic-2026-02-topcider",
+        "kultura-rs-topcider"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1988",
+      "text": "The City gives the land for 30 years to DP “Hipodrom Beograd”.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1999-10-30",
+      "text": "A fire destroys a large part of the grandstand, its roof and the judges' tower. The roof is not rebuilt.",
+      "kind": "damage",
+      "status": "unverified",
+      "sources": [],
+      "dateText": "30 October 1999"
+    },
+    {
+      "date": "2005",
+      "text": "Bijelo dugme plays to a reported 220,000 people.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "wiki-sh-hipodrom-beograd"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2006/2008",
+      "text": "Bankruptcy proceedings begin in 2006 and are suspended in 2008.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2008-02-29",
+      "text": "The public company JP “Hipodrom Beograd”, founded and owned by the City of Belgrade, takes over the site.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2017-03",
+      "text": "Goran Vesić speaks of the Hippodrome's debts and of a “new location”. The 2017 season is cancelled, the first time after 94 seasons.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "novosti-2017-ko-merka"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2017-03-30",
+      "text": "The petition “Spasimo Beogradski hipodrom” opens; it gathers about 10,100 signatures.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "peticije-2017-spasimo-hipodrom"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2017-04-08",
+      "text": "Politika reports: “No races for now, the Hippodrome stays at Careva ćuprija”.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "politika-2017-04-08-trka-zasad-nema"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2017-09",
+      "text": "An urban design competition is won by a scheme that keeps the racecourse at 27.4 ha and renews the main grandstand. It is not built.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2017-konkurs"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2018",
+      "text": "The 30-year land contract of 1988 expires. Politika reports a protest to save the Hippodrome.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "politika-2018-protest"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2021",
+      "text": "Belgrade Waterfront buys the neighbouring Jugopetrol land for €27 million.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2022-06",
+      "text": "The draft General Urban Plan 2041 goes to early public review, with a new hippodrome at Ovča. It has not been adopted.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "ekapija-2022-gup-2041"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2025-05",
+      "text": "Renders of four towers beside the Ada Bridge approaches are published, one version with the racecourse halved. The client is unknown.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2026-04-26",
+      "text": "The 2026 gallop season opens with the Ribnikar Memorial.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "beograd-2026-galopska-sezona"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-05",
+      "text": "A BW Marina plan for the Belgrade Fair is published, with a 120 m tower and an opera in Hall 1.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-bnv-plan"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-05-26",
+      "text": "Amendments to the general regulation plan are published (Službeni list 36/2026); the reviewed part does not mention the Hippodrome.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "sl-list-2026-05-26-pgr"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2026-08",
+      "text": "Towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges go to public review.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "n1-2026-bnv-plan"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-09-05",
+      "text": "The Hippodrome hosts an obstacle (OCR) race.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "beograd-2026-galopska-sezona"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-10-18",
+      "text": "The 2026 gallop season closes.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "kurir-2026-10-18-sezona"
+      ],
+      "basis": "matched"
+    }
+  ],
+  "actors": [
+    {
+      "id": "city-of-belgrade",
+      "name": "City of Belgrade",
+      "kind": "city",
+      "role": "Owner of the land and founder of JP “Hipodrom Beograd”.",
+      "sources": [
+        "hipodrom-istorijat"
+      ]
+    },
+    {
+      "id": "jp-hipodrom-beograd",
+      "name": "JP “Hipodrom Beograd”",
+      "kind": "company",
+      "role": "Public company that has run the site since 2008; organises the race season with the Serbian Gallop Federation.",
+      "sources": [
+        "hipodrom-istorijat",
+        "beograd-2026-galopska-sezona"
+      ]
+    },
+    {
+      "id": "beoland",
+      "name": "Land Development Agency of Belgrade (Direkcija za građevinsko zemljište, Beoland)",
+      "kind": "city",
+      "role": "Ran the 2017 urban design competition; publishes the plans in force.",
+      "sources": [
+        "n1-2017-konkurs",
+        "beoland-gup"
+      ]
+    },
+    {
+      "id": "urbanisticki-zavod-beograda",
+      "name": "Urban Planning Institute of Belgrade",
+      "kind": "institution",
+      "role": "City planning institute.",
+      "sources": []
+    },
+    {
+      "id": "city-heritage-institute",
+      "name": "Institute for the Protection of Cultural Monuments of the City of Belgrade",
+      "kind": "institution",
+      "role": "Heritage authority for the Topčider ensemble; the open question on the grandstand's designer and structure is addressed to it.",
+      "sources": []
+    },
+    {
+      "id": "republic-heritage-institute",
+      "name": "Republic Institute for the Protection of Cultural Monuments",
+      "kind": "institution",
+      "role": "Must take part in competitions within the Topčider ensemble.",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ]
+    },
+    {
+      "id": "srpski-galopski-savez",
+      "name": "Serbian Gallop Federation",
+      "kind": "civil",
+      "role": "Co-organiser of the 2026 gallop season.",
+      "sources": [
+        "beograd-2026-galopska-sezona"
+      ]
+    },
+    {
+      "id": "konjicki-savez-srbije",
+      "name": "Equestrian Federation of Serbia",
+      "kind": "civil",
+      "role": "Equestrian sport body with a stake in the site.",
+      "sources": []
+    },
+    {
+      "id": "racing-community",
+      "name": "Trotting clubs, Belgrade Racing Club, owners, trainers, jockeys and grooms",
+      "kind": "civil",
+      "role": "Daily users of the tracks and stables; some grooms and a trainer's family live beside the stables.",
+      "sources": []
+    },
+    {
+      "id": "dunavsko-kolo-jahaca",
+      "name": "Dunavsko kolo jahača “Knez Mihailo”",
+      "kind": "civil",
+      "role": "Riders' association founded in 1890; received the land in 1912 and the interwar leases.",
+      "sources": [
+        "hipodrom-istorijat"
+      ]
+    },
+    {
+      "id": "vladislav-ribnikar",
+      "name": "Vladislav Ribnikar",
+      "kind": "person",
+      "role": "Founder of Politika; initiator of the land allocation in 1912. A bust of him stands on the site and the season opens with a memorial race in his name.",
+      "sources": [
+        "hipodrom-istorijat"
+      ]
+    },
+    {
+      "id": "goran-vesic",
+      "name": "Goran Vesić",
+      "kind": "person",
+      "role": "As city manager in March 2017, spoke of the Hippodrome's debts and a “new location”.",
+      "sources": [
+        "novosti-2017-ko-merka"
+      ]
+    },
+    {
+      "id": "belgrade-waterfront",
+      "name": "Belgrade Waterfront",
+      "kind": "company",
+      "role": "Owner of the neighbouring Jugopetrol land since 2021; its extended area surrounds the Hippodrome, which is formally outside it.",
+      "sources": [
+        "n1-2025-05-28-kule",
+        "n1-2026-bnv-plan"
+      ]
+    },
+    {
+      "id": "cgi-kite",
+      "name": "CGI Kite",
+      "kind": "company",
+      "role": "Visualisation studio that published the tower renders in May 2025. The client is not known.",
+      "sources": [
+        "n1-2025-05-28-kule"
+      ]
+    },
+    {
+      "id": "vrenje",
+      "name": "Vrenje d.o.o.",
+      "kind": "company",
+      "role": "Neighbour; bought the Old Sugar Refinery in 2024.",
+      "sources": []
+    },
+    {
+      "id": "hug",
+      "name": "HUG – “Hipodrom u (Beo)gradu”",
+      "kind": "civil",
+      "role": "Association that sent open letters and organised protests against relocation from 2017.",
+      "sources": [
+        "politika-2018-protest"
+      ]
+    },
+    {
+      "id": "petition-initiators",
+      "name": "Initiators of the petition “Spasimo Beogradski hipodrom” (A. Stevanović)",
+      "kind": "civil",
+      "role": "Opened the 2017 petition, about 10,100 signatures.",
+      "sources": [
+        "peticije-2017-spasimo-hipodrom"
+      ]
+    },
+    {
+      "id": "ministarstvo-prostora",
+      "name": "Ministarstvo prostora",
+      "kind": "civil",
+      "role": "Civic initiative (not a government ministry) that follows GUP 2041 and the 2026 plan amendments.",
+      "sources": [
+        "ministarstvo-prostora-beograd-2041"
+      ]
+    },
+    {
+      "id": "nova-planska-praksa",
+      "name": "Nova planska praksa",
+      "kind": "civil",
+      "role": "Civil-sector planning organisation listed among the actors.",
+      "sources": []
+    },
+    {
+      "id": "local-residents",
+      "name": "Residents of Senjak, Careva ćuprija and Čukarica",
+      "kind": "civil",
+      "role": "Neighbours and park users, including dog walkers.",
+      "sources": []
+    }
+  ],
+  "precedents": [
+    {
+      "name": "Hipódromo de la Zarzuela",
+      "place": "Madrid, ES",
+      "relevance": "Racecourse by Arniches, Domínguez and Torroja (1935/1941) with hyperboloid concrete shell canopies cantilevering 12.8 m and 5 cm thick at the edge. Declared a BIC in 2009, restoration finished 2015/16: a model for restoring a modern concrete grandstand.",
+      "status": "confirmed",
+      "sources": [
+        "docomomo-zarzuela"
+      ],
+      "basis": "matched"
+    },
+    {
+      "name": "Ippodromo SNAI San Siro",
+      "place": "Milan, IT",
+      "relevance": "A protected racecourse by Vietti-Violi (1920); the “Tribuna popolare” was restored in 2021 for more than €3 million and revived with concerts.",
+      "status": "confirmed",
+      "sources": [
+        "lombardia-san-siro",
+        "cavallo-2021-san-siro"
+      ],
+      "basis": "matched"
+    },
+    {
+      "name": "Hipodrom Stožice",
+      "place": "Ljubljana, SI",
+      "relevance": "A racecourse of 1957 (Bloudek) that the city's strategy to 2035 assigns to a football training centre: a warning.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-sl-stozice",
+        "planetnogomet-mol-2035"
+      ],
+      "basis": "matched"
+    },
+    {
+      "name": "ParisLongchamp",
+      "place": "Paris, FR",
+      "relevance": "A new grandstand by Dominique Perrault, opened in 2018.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Tempelhofer Feld",
+      "place": "Berlin, DE",
+      "relevance": "An airfield, not a racecourse, kept as open ground by a referendum in 2014: the key precedent for legally protected openness.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Kincsem Park",
+      "place": "Budapest, HU",
+      "relevance": "Named in the research note as a racecourse precedent, without detail.",
+      "status": "unverified",
+      "sources": []
+    }
+  ],
+  "sensitivities": [
+    "Say that relocation to Ovča appears only in a draft plan that has not been adopted; do not present it as a decision.",
+    "Do not attribute the tower proposals to a named actor. The client of the renders is unknown.",
+    "Give a date with every statement about the condition of the grandstand and stables; much of what is published is old.",
+    "The word “relocation” itself, debts and leases, the status of stables, horse welfare and betting are sensitive. Do not speculate about anyone's debts, leases or property.",
+    "Do not describe stables or the people in them as illegal.",
+    "Interviews need informed consent and anonymisation. Speak with users without making promises.",
+    "Around horses: stay quiet, keep your distance, no flash and no drones without permission.",
+    "The grandstand's protection rests on the Topčider ensemble, read through a secondary source; do not cite a separate protection act for it."
+  ],
+  "open": [
+    {
+      "text": "The architect, the structure and the exact construction year of the main grandstand.",
+      "keys": [
+        "origin.authors",
+        "fabric.grandstandStructure",
+        "fabric.grandstand"
+      ]
+    },
+    {
+      "text": "Whether the grandstand roof has been rebuilt since 2021.",
+      "keys": [
+        "condition.overall"
+      ]
+    },
+    {
+      "text": "Whether a protection act exists for the grandstand alone; the primary text of the 1987 Topčider decision was not seen.",
+      "keys": [
+        "protection.grandstand",
+        "protection.status"
+      ]
+    },
+    {
+      "text": "Which gates are open in December.",
+      "keys": [
+        "access.public"
+      ]
+    },
+    {
+      "text": "How many horses and stables are in use today, and the legal status of stables and leases.",
+      "keys": [
+        "use.tenure",
+        "condition.stables"
+      ]
+    },
+    {
+      "text": "Whether GUP 2041 has been adopted or has moved forward since its early public review.",
+      "keys": [
+        "planning.status",
+        "planning.gup2041"
+      ]
+    },
+    {
+      "text": "Which sources give the opening date of 27 May and which 28 June 1914.",
+      "keys": [
+        "origin.built"
+      ]
+    },
+    {
+      "text": "Which area figure (23, 24, 26 or 27.4 ha) describes the present racecourse.",
+      "keys": [
+        "dimensions.area"
+      ]
+    },
+    {
+      "text": "What regulates the land since the 30-year contract of 1988 expired in 2018.",
+      "keys": [
+        "ownership.history",
+        "ownership.owner"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "hipodrom-aerial",
+      "file": "media/hipodrom-aerial.jpg",
+      "w": 1920,
+      "h": 968,
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beograd_-_Savski_Venac_-_Senjak_IMG_1731_hippodrome_beograd.JPG",
+      "date": "2015-04-22",
+      "caption": "The Hippodrome from the south in 2015. Beyond it are the Sava, the Belgrade Fair and the city centre; the Ada Bridge is on the left.",
+      "alt": "Aerial view: the oval racecourse in the foreground, a motorway and cable-stayed bridge to the left, the river Sava and the city centre beyond."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hipodrom-istorijat",
+      "title": "Istorijat",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-park",
+      "title": "Hippodrome park",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/en/about-us/hippodrome-park",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-belgrade-hippodrome",
+      "title": "Belgrade Hippodrome",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Hippodrome",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-sh-hipodrom-beograd",
+      "title": "Hipodrom Beograd",
+      "publisher": "Wikipedia (Serbo-Croatian)",
+      "url": "https://sh.wikipedia.org/wiki/Hipodrom_Beograd",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "sh"
+    },
+    {
+      "id": "danas-2018-02-25-istorija",
+      "title": "Hipodrom: Duga istorija konjičkih trka",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/beograd/hipodrom-duga-istorija-konjickih-trka/",
+      "published": "2018-02-25",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2007-03-22-grad-konja",
+      "title": "I grad konja za trku ima",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/vreme/i-grad-konja-za-trku-ima/",
+      "published": "2007-03-22",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "politika-2017-04-08-trka-zasad-nema",
+      "title": "Trka zasad nema, Hipodrom ostaje na Carevoj ćupriji",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/377972",
+      "published": "2017-04-08",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "politika-2018-protest",
+      "title": "Protest za spas hipodroma",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/398725",
+      "published": "2018",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2017-konkurs",
+      "title": "Urbanističko-arhitektonski konkurs za područje oko Hipodroma",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/a248857-Urbanisticko-arhitektonski-konkurs-za-podrucje-oko-Hipodroma/",
+      "published": "2017",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "novosti-2017-ko-merka",
+      "title": "Ko merka hipodrom?",
+      "publisher": "Večernje novosti",
+      "url": "https://www.novosti.rs/vesti/beograd.74.html:658855-Ko-merka-hipodrom",
+      "published": "2017",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "peticije-2017-spasimo-hipodrom",
+      "title": "Spasimo Beogradski hipodrom (petition)",
+      "publisher": "peticije.online",
+      "url": "https://www.peticije.online/announcements.php?petition=spasimo_beogradski_hipodrom",
+      "published": "2017-03-30",
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2025-05-28-kule",
+      "title": "Objavljen plan za kule na hipodromu: proširenje Beograda na vodi otkriva zašto je teško ostvariv",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/objavljen-plan-za-kule-na-hipodromu-prosirenje-beograda-na-vodi-otkriva-zasto-je-tesko-ostvariv/",
+      "published": "2025-05-28",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "ekapija-2022-gup-2041",
+      "title": "GUP Beograda 2041: hipodrom u Ovči",
+      "publisher": "eKapija",
+      "url": "https://www.ekapija.com/news/3730432/",
+      "published": "2022",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "ministarstvo-prostora-beograd-2041",
+      "title": "Beograd 2041",
+      "publisher": "Ministarstvo prostora",
+      "url": "https://ministarstvoprostora.org/beograd-2041/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "sr"
+    },
+    {
+      "id": "beoland-gup",
+      "title": "Generalni urbanistički plan Beograda (plan na snazi)",
+      "publisher": "Beoland (Direkcija za građevinsko zemljište i izgradnju Beograda)",
+      "url": "https://www.beoland.com/sr-lat/planovi/gup-beograda.html",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "sl-list-2026-05-26-pgr",
+      "title": "Izmene i dopune Plana generalne regulacije Beograda, Službeni list Grada Beograda 36/2026",
+      "publisher": "Grad Beograd / Beoland",
+      "url": "https://sajt.beoland.com/images/planovi/pgr-beograda/izmene_dopune_36_26/IZMENA_PGR_-_Sl.list_36-2026.pdf",
+      "published": "2026-05-26",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "beograd-2026-galopska-sezona",
+      "title": "Galopska sezona 2026",
+      "publisher": "Grad Beograd (beograd.rs)",
+      "url": "https://www.beograd.rs/lat/beoinfo-vesti/a116225/",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "kurir-2026-10-18-sezona",
+      "title": "Report on the closing of the 2026 season (title not recorded)",
+      "publisher": "Kurir",
+      "url": "https://www.kurir.rs/vesti/beograd/10137322/",
+      "published": "2026-10-18",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "kultura-rs-topcider",
+      "title": "Prostorna kulturno-istorijska celina Topčider",
+      "publisher": "kultura.rs",
+      "url": "https://kultura.rs/objekat/2121",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "registry",
+      "lang": "sr"
+    },
+    {
+      "id": "markomilpopovic-2026-02-topcider",
+      "title": "Kulturna baština Čukarice: Topčider",
+      "publisher": "Marko Mil. Popović (blog)",
+      "url": "https://www.markomilpopovic.com/2026/02/kulturna-bastina-cukarice-topcider-i.html",
+      "published": "2026-02",
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2026-bnv-plan",
+      "title": "Beograd na vodi: novi plan (Sajam, Gazela–Most na Adi)",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/beograd-na-vodi-novi-beograd-plan/",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "docomomo-zarzuela",
+      "title": "Hipódromo de la Zarzuela",
+      "publisher": "Docomomo Ibérico",
+      "url": "https://docomomoiberico.com/en/buildings/hipodromo-de-la-zarzuela/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "lombardia-san-siro",
+      "title": "Ippodromo di San Siro (scheda LMD80-00939)",
+      "publisher": "Lombardia Beni Culturali",
+      "url": "https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00939/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "registry",
+      "lang": "it"
+    },
+    {
+      "id": "cavallo-2021-san-siro",
+      "title": "San Siro, oltre 3 milioni per la mecca del galoppo",
+      "publisher": "Cavallo Magazine",
+      "url": "https://www.cavallomagazine.it/cultura-equestre/san-siro-oltre-3-milioni-per-la-mecca-del-galoppo",
+      "published": "2021",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "it"
+    },
+    {
+      "id": "wiki-sl-stozice",
+      "title": "Hipodrom Stožice",
+      "publisher": "Wikipedia (Slovenian)",
+      "url": "https://sl.wikipedia.org/wiki/Hipodrom_Sto%C5%BEice",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "sl"
+    },
+    {
+      "id": "planetnogomet-mol-2035",
+      "title": "Ljubljana, projekt 2035: infrastruktura",
+      "publisher": "Planet Nogomet",
+      "url": "https://planetnogomet.si/novice/ljubljana-projekt-2035-infrastruktura-926/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sl"
+    }
+  ],
+  "provenance": {
+    "derivedFrom": [
+      "lokacije/03_HIPODROM.md",
+      "oa2026-belgrade/content/sites/hipodrom.js"
+    ],
+    "researched": "2026-12-02",
+    "method": "Web research by AI agents on 2 December 2026. Statuses are carried over from the markers in the research note ([P] confirmed by a source, [I] inferred, [?] unverified or sources differ; [S] old source). The sources were not opened again while the note was turned into this dossier. A claim marked [P] whose source was not recorded is entered as unverified. Statements in the workshop sections without a marker are entered as unverified. English wording and coordinates follow hipodrom.js.",
+    "crossChecked": []
+  }
+}

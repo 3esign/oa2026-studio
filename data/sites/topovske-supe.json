@@ -1,0 +1,1594 @@
+{
+  "schema": "site-dossier/1",
+  "id": "topovske-supe",
+  "lang": "en",
+  "names": {
+    "sr": "Topovske šupe",
+    "en": "The Artillery Sheds",
+    "alt": [
+      "Judenlager Belgrad",
+      "Jevrejski prolazni logor Beograd – Topovske šupe",
+      "Topovske Šupe concentration camp",
+      "Kasarna „Kraljevića Andreja“"
+    ]
+  },
+  "typology": "memorial",
+  "summary": "A military complex at Autokomanda that served from August to December 1941 as a transit camp for hostages, through which about 5,000 Jewish and about 1,500 Roma men passed; the hostages were shot at Jabuka, Jajinci and the Deliblato Sands, not on the site. One wall and two single-storey sheds survive on land held partly by a private company and partly by the City. Temporary protection lapsed around 2021, and the 2020 law that includes the site in the Staro Sajmište Memorial Centre was described in 2025 as “for now only nominal”.",
+  "location": {
+    "address": "Tabanovačka 1 (the workshop brief gives no. 3), at the Autokomanda interchange",
+    "municipality": "Voždovac",
+    "city": "Belgrade",
+    "country": "RS",
+    "coords": [
+      44.78791,
+      20.46862
+    ],
+    "coordsBasis": "Point used on the oa2026-belgrade guide map. The research note gives no coordinates. The point is not surveyed and does not mark a particular building.",
+    "geometry": null
+  },
+  "claims": [
+    {
+      "key": "identity.address",
+      "label": "Address",
+      "text": "The site lies on Tabanovačka street at the Autokomanda interchange. Most sources give no. 1; the workshop brief lists no. 3.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Tabanovačka 1: the address of the interwar barracks and the one on the Centre for Public History information board.",
+          "sources": [
+            "wiki-en-autokomanda"
+          ]
+        },
+        {
+          "text": "Tabanovačka 3, in the workshop brief. Not confirmed by any source.",
+          "sources": []
+        }
+      ],
+      "note": "The information board is cited in the research note as a physical object on site, not as a published source."
+    },
+    {
+      "key": "origin.built",
+      "label": "Built",
+      "text": "The year the surviving sheds were built was not found. A late-19th-century date, in the Kingdom of Serbia, is likely but unproven; the suggested 1890s is not confirmed.",
+      "asOf": "1880/1900",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Inferred from the purchase of the land in the early 1880s. To be confirmed in an archive or on site."
+    },
+    {
+      "key": "origin.authors",
+      "label": "Builders",
+      "text": "Not known. No architect or builder of the sheds is recorded; the client was the Serbian Ministry of War.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": []
+    },
+    {
+      "key": "origin.purpose",
+      "label": "Original purpose",
+      "text": "Military. In the early 1880s the Ministry of War bought the land from the merchant Nikola Stefanović and built a farrier school, an artillery range, gun sheds and buildings for soldiers and horses. Between the wars it was the “Kraljevića Andreja” barracks, the artillery part of the motorised units of the Royal Army, which gave the names Topovske šupe (“cannon sheds”) and Autokomanda.",
+      "asOf": "1880/1941",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-sh-topovske-supe",
+        "wiki-en-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.forcedLabour1941",
+      "label": "Before the camp, 1941",
+      "text": "After the April 1941 bombing, Jewish forced labourers repaired the complex. By late July about 1,200 Serb refugees from the Independent State of Croatia were housed in two former stables.",
+      "asOf": "1941-04/1941-07",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "holocaust-rs-2020-artillery-sheds",
+        "wiki-sh-topovske-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.camp",
+      "label": "The camp",
+      "text": "Judenlager Belgrad, a transit camp for hostages, August–December 1941. Jewish men from Banat arrived from mid-August (women and children from Banat were housed with Belgrade Jews), Jewish men from Belgrade from mid-September, and Roma men from Belgrade in late October.",
+      "asOf": "1941-08/1941-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "cpi-topovskesupe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.campCommand",
+      "label": "Who ran the camp",
+      "text": "The camp was probably run by the Gestapo, with the participation of Nedić's gendarmerie. The exact command has not been established.",
+      "asOf": "1941-08/1941-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "cpi-topovskesupe-camp"
+      ],
+      "basis": "cited",
+      "note": "Marked [V/?] in the research note: the source itself says the command has not been established."
+    },
+    {
+      "key": "memory.prisoners",
+      "label": "Prisoners",
+      "text": "About 5,000 Jews and about 1,500 Roma passed through the camp, all of them men. On average about 1,500 were held at a time.",
+      "asOf": "1941-08/1941-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "cpi-topovskesupe-camp"
+      ],
+      "basis": "cited",
+      "note": "The research note also names “Terraforming 2026” for the totals without saying which of the two Terraforming articles."
+    },
+    {
+      "key": "memory.hostageShootings",
+      "label": "Hostages and the end of the camp",
+      "text": "The camp was the main source of hostages for reprisals: 100 people shot for each German soldier killed, 50 for each wounded. Hostages were taken to be shot at Jabuka near Pančevo (most of them), at Jajinci and in the Deliblato Sands; 150–450 people were shot a day. The camp stood in a densely built part of the city, beside a tram line, a stadium and a school. The Holocaust happened here in full view of the city. In December 1941 the remaining 200–300 men were transferred to the Sajmište camp.",
+      "asOf": "1941-08/1941-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "holocaust-rs-2020-artillery-sheds"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.noKillingsOnSite",
+      "label": "No shootings in the camp",
+      "text": "According to Milovan Pisari there is no evidence of shootings inside the camp. Two men were publicly hanged after an attempted escape.",
+      "attributedTo": "Milovan Pisari, historian",
+      "asOf": "1941-08/1941-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.roleInHolocaust",
+      "label": "Place in the Holocaust in Serbia",
+      "text": "Topovske šupe was the first phase: the men were killed in the autumn of 1941 in hostage shootings. Sajmište was the second: women and children were killed in a gas van in the spring of 1942. This is why one law binds both sites into one memorial system.",
+      "asOf": "1941/1942",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Marked [I, from the sources] in the research note: a synthesis, not a statement of one source."
+    },
+    {
+      "key": "memory.plaques",
+      "label": "Plaques and information board",
+      "text": "A plaque was placed in the wrong spot in 1994. A “Memory Park” with a plaque in Serbian, Hebrew and English was opened in the presence of Prime Minister Koštunica. That plaque was stolen in 2017, and a new one was installed on 2 May 2019. The Centre for Public History has installed an information board with a QR code, which is often vandalised.",
+      "asOf": "1994/2025-07-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited",
+      "note": "The research note dates the opening of the Memory Park “2005/27.01.2006”; the guide text gives 2006 and describes the 2006 plaque as the first placed here, without the 1994 and 1951 plaques.",
+      "current": true
+    },
+    {
+      "key": "memory.namesDatabase",
+      "label": "Database of names",
+      "current": true,
+      "text": "The Centre for Public History keeps a database of the names of the victims, who were all men, Jews and Roma.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "cpi-topovskesupe-database"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "memory.romaDay2026",
+      "label": "Roma Holocaust Memorial Day 2026",
+      "text": "On 2 August 2026 the European Roma Holocaust Memorial Day was marked on the site itself by ERIAC Serbia, RROMA, Tačka gledišta, the Staro Sajmište Memorial Centre, Terraforming and Igor Jovanović, deputy president of the City Assembly. They asked for a museum and education centre that also focuses on the Roma victims.",
+      "attributedTo": "ERIAC Serbia, RROMA, Tačka gledišta, Staro Sajmište Memorial Centre, Terraforming",
+      "asOf": "2026-08-02",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "memory.romaMarginalised",
+      "label": "Roma memory and joint decisions",
+      "current": true,
+      "text": "The heritage belongs to both Jewish and Roma communities, and Roma memory is persistently marginalised. At Cambridge on 7–8 September 2026 Terraforming called for the Roma and Jewish communities to decide about the site together.",
+      "attributedTo": "Terraforming",
+      "asOf": "2026-09",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-09-cambridge",
+        "terraforming-2026-08-roma-memorial-day"
+      ],
+      "basis": "matched",
+      "note": "The research note cites “Terraforming” without naming the article."
+    },
+    {
+      "key": "use.postwar",
+      "label": "After 1945",
+      "text": "After 1945 the site was military again, used by the Yugoslav People's Army. The company “Autokomanda” was founded later, and parts of the complex served as warehouses and temporary buildings. No source confirms that Interexport or a transport company used the site after the war. A plaque of 1951 is dedicated to “fallen comrades” and does not mention the camp.",
+      "asOf": "1945/2005",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "The JNA use, the company and the warehouses, and the 1951 plaque are marked as verified in the research note, but their sources (Pisari in Mašina; “in general”; none for the plaque) are not in its source list. The Interexport point is unconfirmed by any source."
+    },
+    {
+      "key": "use.paintball",
+      "label": "Paintball field",
+      "text": "Part of the site has been used as a paintball field.",
+      "asOf": "2026-08-04",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "haaretz-2026-08-04-paintball"
+      ],
+      "basis": "cited",
+      "note": "Known only from a photo caption: the article is behind a paywall and only its opening was read. Whether the field is still in use is not stated."
+    },
+    {
+      "key": "use.current",
+      "label": "In use by",
+      "text": "The site is still described as privately owned, and a company uses part of the buildings. The company is not named.",
+      "asOf": "2026-09",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-09-cambridge",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "use.residents",
+      "label": "Residents",
+      "current": true,
+      "text": "Part of the area around Tabanovačka is an informal settlement with flats, a restaurant and a sports club. The Memorial Centre asks the City to rehouse the people who live there.",
+      "asOf": "2025-07-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited",
+      "note": "The description of the settlement goes back to Forward (2013), which is not in the source list."
+    },
+    {
+      "key": "protection.status",
+      "label": "Protection",
+      "text": "The City heritage institute's temporary protection existed by 2009 and was extended in May 2018 for three more years, the legal maximum, so it lapsed around May 2021. A procedure to declare a cultural monument was started. No government act declaring the site a cultural property was found.",
+      "value": {
+        "level": "prior-protection-lapsed",
+        "since": "2021"
+      },
+      "asOf": "2019",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "zarkovic-2009-prolazni-logor",
+        "politika-neizvesna-sudbina"
+      ],
+      "basis": "cited",
+      "note": "The lapse is reckoned from the 2018 extension and the legal maximum; no source reporting the lapse itself was recorded. The note also cites Novosti (2019), which is not in the source list. Say “under a memorial law and formerly under temporary protection; status as a cultural property not confirmed”."
+    },
+    {
+      "key": "protection.culturalProperty",
+      "label": "Declaration as a cultural property",
+      "text": "Not known. No government decision declaring the site a cultural monument or landmark was found. Forbes and Nova ekonomija (January 2024) say any work needs the heritage institute's consent, but cite no act.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": [],
+      "note": "To be checked on beogradskonasledje.rs or with the City heritage institute."
+    },
+    {
+      "key": "protection.memorialLaw",
+      "label": "Law on the Staro Sajmište Memorial Centre",
+      "current": true,
+      "text": "Adopted on 24 February 2020 and in force from 1 January 2021. The centre's area includes “the relevant part of the Jewish transit camp Belgrade – Topovske šupe” on parcels to be set by a planning act; the law foresees a museum of that name and declares a public interest for expropriation. In July 2025 Javni servis wrote that Topovske šupe is in the law “for now only nominally”.",
+      "asOf": "2025-07-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "parlament-2020-zakon-staro-sajmiste",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited",
+      "note": "The source read is the draft law; the note also cites Vukosavljević, who is not in the source list.",
+      "attributedTo": "Javni servis, 11 July 2025 (for “only nominally”)"
+    },
+    {
+      "key": "protection.distanceRule",
+      "label": "Five-metre distance",
+      "current": true,
+      "text": "The Ministry of Labour and Veterans' Affairs asked that new construction be at least 5 m from the ruins and the park.",
+      "asOf": "2007/2024",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded. The date is not recorded either; the [S] marker only places the source before December 2024, and 2007 (the first shopping-centre plan) is our lower bound."
+    },
+    {
+      "key": "ownership.owner",
+      "label": "Owner",
+      "text": "Mixed. “Autokomanda” d.o.o. holds about 3.3 ha; in January 2024 it was owned by Delta Real Estate (37.9%) and Redstart Investment Ltd, UK (62.1%). Part of the parcels has been expropriated, and since September 2023 a case over compensation has been before the Second Basic Court. Reports of 2025 and September 2026 still describe the site as “in private ownership”.",
+      "value": {
+        "name": "“Autokomanda” d.o.o. and the City of Belgrade",
+        "kind": "mixed",
+        "since": null
+      },
+      "asOf": "2026-09",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "forbes-2024-01-19-autokomanda",
+        "wiki-en-topovske-supe-camp",
+        "terraforming-2026-09-cambridge",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited",
+      "note": "The ownership structure and the court case are as of January 2024 (Forbes); the outcome of the case is not known. No register or cadastre entry was read. Do not say that Delta owns everything."
+    },
+    {
+      "key": "ownership.acquisitions",
+      "label": "How the land was assembled",
+      "text": "Delta (Miroslav Mišković) bought the company “Autokomanda” d.o.o. in 2005 and added land in 2011, 2015 and April 2019, the last at an auction for about €4.2 million (about RSD 504 million), reaching about 3.3 ha.",
+      "asOf": "2005/2019-04",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "ownership.buildingsSplit",
+      "label": "Which plot each shed stands on",
+      "current": true,
+      "text": "One surviving building stands on Delta's plot, the other on city land.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited",
+      "note": "Marked [V, en.wikipedia [?]] in the research note: only Wikipedia states it, and the note flags it as uncertain."
+    },
+    {
+      "key": "planning.status",
+      "label": "Plan in force",
+      "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.",
+      "asOf": "2024-01-19",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited",
+      "note": "Whether the new plan has been adopted is not known; the exact parcels of the memorial area depend on it. No news of an adopted plan, demolition or construction in 2025–2026 was found, within the limits of the search."
+    },
+    {
+      "key": "planning.busStation",
+      "label": "Bus station plans",
+      "text": "In the late 1970s a bus station was proposed for the site. The South Bus Station was dropped from the plan in 2003.",
+      "asOf": "1977/2003",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "planning.deltaPlanet",
+      "label": "The Delta Planet plan",
+      "text": "From 2007 to 2013 Delta planned Delta Planet, about 200,000 m² and €200 million, with two 40-storey towers; the height was reduced in 2007. The Israeli firm MYS (Ami Mur) proposed a memorial at the entrance of the shopping centre. Ruben Fuks and the Federation of Jewish Communities of Serbia opposed the memorial in the shopping centre. The public campaign “A History Lesson” (Čas istorije) followed in 2013.",
+      "asOf": "2007/2013",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake"
+      ],
+      "basis": "matched",
+      "note": "Marked [V [S]] in the research note without a named source; matched to the 2013 OBCT article."
+    },
+    {
+      "key": "planning.concept2021",
+      "label": "The 2021 concept",
+      "text": "In March 2021 the City and Delta announced that the remaining buildings would be restored as a memorial complex and that an “urban business quarter” with housing and greenery would replace the shopping centre. Deputy mayor Goran Vesić announced a public use and a competition together with the Jewish community.",
+      "attributedTo": "City of Belgrade (Goran Vesić) and Delta",
+      "asOf": "2021-03-14",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "savezjos-2021-03-14-obnova",
+        "n1-2021-vesic-memorijal"
+      ],
+      "basis": "cited",
+      "note": "The note also cites Politika (2021), which is not in the source list."
+    },
+    {
+      "key": "planning.competition",
+      "label": "Design competition",
+      "current": true,
+      "text": "The competition announced in 2021 has not been held, as far as the research could find.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "A negative finding within the limits of a web search. The research note marks it [?] in one place and as a verified negative in another."
+    },
+    {
+      "key": "condition.overall",
+      "label": "Condition",
+      "text": "In 2025–2026 the site is neglected, half-ruined, inaccessible and unmarked. Haaretz (August 2026) calls it “crumbling, contested and close-to forgotten”.",
+      "asOf": "2026-08",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day",
+        "haaretz-2026-08-04-paintball"
+      ],
+      "basis": "cited",
+      "note": "The note also cites Terraforming of August 2025, which is not in the source list. Other descriptions: “dilapidated, ruinous” (2013) and “semi-ruined, shameful state” (2026). “Unmarked” sits uneasily with the plaque and information board recorded elsewhere in the note. No survey of the structure was found. The abandoned plots have grown spontaneous vegetation, which hid the plaque in 2013 (OBCT, matched by topic)."
+    },
+    {
+      "key": "dimensions.area",
+      "label": "Area",
+      "text": "About 3.3 ha are held by “Autokomanda” d.o.o. The area of the memorial part has not been defined.",
+      "value": {
+        "ha": 3.3,
+        "refersTo": "land held by Autokomanda d.o.o."
+      },
+      "asOf": "2024-01-19",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "fabric.remains",
+      "label": "What survives",
+      "current": true,
+      "text": "One wall and two single-storey sheds survive.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "fabric.plaqueLocation",
+      "label": "Where the plaque is",
+      "current": true,
+      "text": "The memorial plaque is fixed to the boundary wall of one of the buildings.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "fabric.construction",
+      "label": "Construction and materials",
+      "text": "No source describes the construction of the sheds. Brick in lime mortar, timber roof trusses and tile or sheet-metal roofing, with wide openings at the front for the guns, are typical of military sheds of this period in Belgrade.",
+      "asOf": "1880/1900",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Inferred from period and type; to be confirmed on site. The guide text adds that the 2013 photograph supports brick, timber trusses and tiles; the research note does not say this."
+    },
+    {
+      "key": "dispute.status",
+      "label": "Dispute",
+      "text": "The memorial question is stalled: no demolition, construction, adopted plan or competition was reported in 2025–2026, while Roma and Jewish organisations keep calling for a museum and for joint decisions. A compensation case over the expropriated parcels has been before the Second Basic Court since September 2023.",
+      "value": {
+        "level": "active"
+      },
+      "asOf": "2026-09",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "forbes-2024-01-19-autokomanda",
+        "terraforming-2026-08-roma-memorial-day",
+        "terraforming-2026-09-cambridge"
+      ],
+      "basis": "matched",
+      "note": "The level is our reading of the sources, not a statement by any of them. “In court” was not chosen because the known case concerns compensation, not the fate of the site, and its state after January 2024 is not known."
+    },
+    {
+      "key": "dispute.sjos2018",
+      "label": "The 2018 consent to relocation",
+      "text": "In 2018 a vice-president of the Federation of Jewish Communities, without the board's knowledge, signed consent to relocating a camp building and fitting it into the shopping centre. The board condemned it.",
+      "asOf": "2018",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "savezjos-2021-03-14-obnova"
+      ],
+      "basis": "matched",
+      "note": "The research note cites “SJOS” without naming the article; the only SJOS text in the source list is of March 2021."
+    },
+    {
+      "key": "dispute.romaConsent",
+      "label": "Roma organisations' consent",
+      "text": "Roma organisations reportedly gave consent to demolition.",
+      "asOf": "2018",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited",
+      "note": "Marked [V/?] in the research note. The date is not given; it is placed with the 2018 consent episode. Not to be repeated as fact."
+    },
+    {
+      "key": "dispute.promise2019",
+      "label": "The 2019 promise",
+      "text": "In 2019 Aleksandar Vučić promised Efraim Zuroff of the Simon Wiesenthal Center a law that would prevent the shopping centre.",
+      "attributedTo": "Aleksandar Vučić",
+      "asOf": "2019",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, citing JTA, but the JTA article is not in its source list."
+    },
+    {
+      "key": "access.public",
+      "label": "Public access",
+      "text": "The site is “largely inaccessible”. The plaque and the information board can be seen from the street, and commemorations are held beside the remains of the camp. Whether there is a fence or gate, and how much of the sheds can be seen from public ground, is not confirmed.",
+      "value": {
+        "level": "exterior-only"
+      },
+      "asOf": "2026-09",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-09-cambridge"
+      ],
+      "basis": "cited",
+      "note": "The visibility of the plaque and board is marked [V] in the note without a source."
+    },
+    {
+      "key": "context.memorialCentre",
+      "label": "Staro Sajmište Memorial Centre",
+      "current": true,
+      "text": "The Memorial Centre has nine staff, against more than 30 promised, and names funding as the main obstacle for Topovske šupe. Milovan Pisari argues for buying the site. The Memorial Centre asks the City to rehouse the people who live there.",
+      "asOf": "2025-07-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited",
+      "attributedTo": "Milovan Pisari; Staro Sajmište Memorial Centre (for the buy-out and rehousing)"
+    },
+    {
+      "key": "context.setting",
+      "label": "Surroundings",
+      "text": "The site lies beside the Autokomanda interchange (1967–74, twelve bridges and loops on the E-75 motorway), Bulevar oslobođenja and Tabanovačka street. The Partizan and Crvena zvezda stadiums are to the south.",
+      "asOf": "1974",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-autokomanda"
+      ],
+      "basis": "matched",
+      "note": "The research note cites “en.wikipedia” without naming the article."
+    },
+    {
+      "key": "context.entrance",
+      "label": "Camp entrance",
+      "text": "The entrance to the camp was at today's Autokomanda roundabout.",
+      "asOf": "1941",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "context.pressure",
+      "label": "Pressure on the site",
+      "current": true,
+      "text": "The threat is forgetting, privatisation, missing funds and slow planning, not war. About 3.3 ha of high-value building land in Voždovac make the commercial pressure structural, not occasional.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked [V] and [V/I] in the research note's workshop section, without a recorded source; partly an assessment."
+    },
+    {
+      "key": "context.users",
+      "label": "Today's users",
+      "current": true,
+      "text": "Today's users are the residents of the informal settlement, the company in the buildings, drivers, neighbours and football fans walking to the stadiums.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Marked [V/I] in the research note."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1880/1884",
+      "dateText": "early 1880s",
+      "text": "The Ministry of War buys the land and builds a farrier school, an artillery range, gun sheds and buildings for soldiers and horses.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "wiki-sh-topovske-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1918/1941",
+      "dateText": "between the wars",
+      "text": "The “Kraljevića Andreja” barracks at Tabanovačka 1 house the artillery of the Royal Army's motorised units.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1941-04/1941-07",
+      "text": "After the April bombing, Jewish forced labourers repair the complex. By late July about 1,200 Serb refugees from the Independent State of Croatia are housed in two former stables.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "holocaust-rs-2020-artillery-sheds",
+        "wiki-sh-topovske-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1941-08",
+      "dateText": "mid-August 1941",
+      "text": "The camp opens. The first prisoners are Jewish men from Banat.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "cpi-topovskesupe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1941-09/1941-10",
+      "text": "From mid-September Jewish men from Belgrade are brought in, and in late October Roma men from Belgrade.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "cpi-topovskesupe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1941-08/1941-12",
+      "dateText": "autumn 1941",
+      "text": "The camp is the main source of hostages for reprisal shootings at Jabuka near Pančevo, Jajinci and the Deliblato Sands; 150–450 people are shot a day.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "holocaust-rs-2020-artillery-sheds"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1941-12",
+      "text": "The last 200–300 men are transferred to the Sajmište camp.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "holocaust-rs-2020-artillery-sheds"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1945",
+      "dateText": "after 1945",
+      "text": "The site is military again, used by the Yugoslav People's Army.",
+      "kind": "use",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "1951",
+      "text": "A plaque to “fallen comrades” is installed. It does not mention the camp.",
+      "kind": "memory",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "1977/1979",
+      "dateText": "late 1970s",
+      "text": "A bus station is proposed for the site.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1994",
+      "text": "A plaque is placed, in the wrong spot.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2003",
+      "text": "The South Bus Station is dropped from the plan.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2005",
+      "text": "Delta buys the company “Autokomanda” d.o.o.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2005/2006-01-27",
+      "dateText": "2005 / 27 January 2006",
+      "text": "A “Memory Park” with a plaque in Serbian, Hebrew and English is opened in the presence of Prime Minister Koštunica. The research note gives both dates; the guide text gives 2006.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-topovske-supe-camp"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2007/2013",
+      "text": "Delta plans the Delta Planet shopping centre, about 200,000 m² with two 40-storey towers and a memorial at its entrance. Ruben Fuks and the Federation of Jewish Communities object.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2009",
+      "dateText": "by 2009",
+      "text": "The site is under temporary protection of the City heritage institute, no. 4 on its individual list.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "zarkovic-2009-prolazni-logor"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2011",
+      "text": "Delta adds land.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2013",
+      "text": "The public campaign “A History Lesson” (Čas istorije).",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "obct-2013-06-19-memory-at-stake"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2015",
+      "text": "Delta adds land.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2017",
+      "text": "The 2006 plaque is stolen.",
+      "kind": "damage",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2018-05",
+      "text": "Temporary protection is extended for three more years, the legal maximum.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "politika-neizvesna-sudbina"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2018",
+      "text": "A vice-president of the Federation of Jewish Communities signs consent to relocating a camp building into the shopping centre without the board's knowledge. The board condemns it.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "savezjos-2021-03-14-obnova"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2019",
+      "text": "Aleksandar Vučić promises Efraim Zuroff a law that would prevent the shopping centre.",
+      "kind": "dispute",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "date": "2019-04",
+      "text": "Delta buys more land at auction for about €4.2 million (about RSD 504 million), reaching about 3.3 ha.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2019-05-02",
+      "text": "A new plaque is installed.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-topovske-supe-camp",
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2020-02-24",
+      "text": "Parliament adopts the law on the Staro Sajmište Memorial Centre. It covers part of Topovske šupe, foresees a museum and declares a public interest for expropriation.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "parlament-2020-zakon-staro-sajmiste"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2021-01-01",
+      "text": "The memorial law comes into force.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "parlament-2020-zakon-staro-sajmiste"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2021-03",
+      "text": "The City and Delta announce a memorial complex in the remaining buildings and a business and housing quarter instead of the mall, with a competition together with the Jewish community. No competition is held, as far as could be found.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "savezjos-2021-03-14-obnova",
+        "n1-2021-vesic-memorijal"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2021-05",
+      "dateText": "around May 2021",
+      "text": "Temporary protection lapses, three years after the 2018 extension.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "politika-neizvesna-sudbina"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2023-09",
+      "text": "A case over compensation for the expropriated parcels opens before the Second Basic Court.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2024-01",
+      "text": "A new detailed regulation plan has been in preparation for about two years. Construction has not started.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2025-07-11",
+      "text": "Javni servis reports that the Memorial Centre has nine staff and that the site is in the law “for now only nominally”.",
+      "kind": "other",
+      "status": "confirmed",
+      "sources": [
+        "javniservis-2025-07-11-supe"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2026-08-02",
+      "text": "The European Roma Holocaust Memorial Day is marked on the site, with calls for a museum and education centre.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2026-09-07/2026-09-08",
+      "text": "At Cambridge, Terraforming calls for joint decisions by the Roma and Jewish communities.",
+      "kind": "dispute",
+      "status": "confirmed",
+      "sources": [
+        "terraforming-2026-09-cambridge"
+      ],
+      "basis": "matched"
+    }
+  ],
+  "actors": [
+    {
+      "id": "staro-sajmiste-memorial-centre",
+      "name": "Staro Sajmište Memorial Centre (Asja Drača Muntean, Krinka Vidaković)",
+      "kind": "institution",
+      "role": "Holds the remit for the site under the 2020 law; nine staff, names funding as the main obstacle and asks the City to rehouse the residents.",
+      "sources": [
+        "javniservis-2025-07-11-supe"
+      ]
+    },
+    {
+      "id": "city-heritage-institute",
+      "name": "Institute for the Protection of Cultural Monuments of the City of Belgrade",
+      "kind": "institution",
+      "role": "Placed the site under temporary protection (by 2009, extended 2018, lapsed around 2021).",
+      "sources": [
+        "zarkovic-2009-prolazni-logor",
+        "politika-neizvesna-sudbina"
+      ]
+    },
+    {
+      "id": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "kind": "state",
+      "role": "Listed as an actor; its role is not described in the research note.",
+      "sources": []
+    },
+    {
+      "id": "ministry-of-labour-veterans",
+      "name": "Ministry of Labour and Veterans' Affairs",
+      "kind": "state",
+      "role": "Asked that new construction keep at least 5 m from the ruins and the park.",
+      "sources": []
+    },
+    {
+      "id": "city-of-belgrade",
+      "name": "City of Belgrade",
+      "kind": "city",
+      "role": "Owns part of the land. Announced the 2021 memorial concept and a competition. Igor Jovanović, deputy president of the City Assembly, attended the 2026 commemoration.",
+      "sources": [
+        "savezjos-2021-03-14-obnova",
+        "n1-2021-vesic-memorijal"
+      ]
+    },
+    {
+      "id": "belgrade-land-directorate",
+      "name": "Directorate for Construction Land of Belgrade",
+      "kind": "city",
+      "role": "Listed as an actor with the City; its role is not described in the research note.",
+      "sources": []
+    },
+    {
+      "id": "go-vozdovac",
+      "name": "Municipality of Voždovac",
+      "kind": "city",
+      "role": "The local municipality.",
+      "sources": []
+    },
+    {
+      "id": "national-assembly",
+      "name": "National Assembly",
+      "kind": "state",
+      "role": "Adopted the law on the Staro Sajmište Memorial Centre in 2020.",
+      "sources": [
+        "parlament-2020-zakon-staro-sajmiste"
+      ]
+    },
+    {
+      "id": "aleksandar-vucic",
+      "name": "Aleksandar Vučić",
+      "kind": "person",
+      "role": "In 2019 promised a law that would prevent the shopping centre (unverified).",
+      "sources": []
+    },
+    {
+      "id": "second-basic-court",
+      "name": "Second Basic Court in Belgrade",
+      "kind": "court",
+      "role": "Hears the compensation case over the expropriated parcels, since September 2023.",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ]
+    },
+    {
+      "id": "autokomanda-doo",
+      "name": "“Autokomanda” d.o.o.",
+      "kind": "company",
+      "role": "Holds about 3.3 ha; owned by Delta Real Estate (37.9%) and Redstart Investment (62.1%) as of January 2024.",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ]
+    },
+    {
+      "id": "delta",
+      "name": "Delta Holding / Delta Real Estate (Miroslav Mišković)",
+      "kind": "company",
+      "role": "Bought “Autokomanda” in 2005 and assembled the land; planned Delta Planet (2007–2013); announced the 2021 concept with the City.",
+      "sources": [
+        "forbes-2024-01-19-autokomanda",
+        "savezjos-2021-03-14-obnova"
+      ]
+    },
+    {
+      "id": "redstart-investment",
+      "name": "Redstart Investment Ltd (UK)",
+      "kind": "company",
+      "role": "Majority owner (62.1%) of “Autokomanda” d.o.o. as of January 2024.",
+      "sources": [
+        "forbes-2024-01-19-autokomanda"
+      ]
+    },
+    {
+      "id": "mys-architects",
+      "name": "MYS (Ami Mur)",
+      "kind": "company",
+      "role": "Israeli architects who proposed a memorial at the entrance of the Delta Planet shopping centre.",
+      "sources": []
+    },
+    {
+      "id": "savez-jevrejskih-opstina",
+      "name": "Federation of Jewish Communities of Serbia and the Jewish Community of Belgrade",
+      "kind": "civil",
+      "role": "Opposed the shopping-centre memorial (Ruben Fuks); its board condemned the 2018 consent to relocation; partner in the competition announced in 2021.",
+      "sources": [
+        "savezjos-2021-03-14-obnova"
+      ]
+    },
+    {
+      "id": "roma-national-council",
+      "name": "National Council of the Roma National Minority",
+      "kind": "institution",
+      "role": "Listed as an actor; its role is not described in the research note.",
+      "sources": []
+    },
+    {
+      "id": "eriac-serbia",
+      "name": "ERIAC Serbia",
+      "kind": "civil",
+      "role": "Co-organised the 2 August 2026 commemoration.",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day"
+      ]
+    },
+    {
+      "id": "rroma",
+      "name": "RROMA",
+      "kind": "civil",
+      "role": "Took part in the 2 August 2026 commemoration.",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day"
+      ]
+    },
+    {
+      "id": "terraforming",
+      "name": "Terraforming (Miško Stanišić)",
+      "kind": "civil",
+      "role": "Documents the site's condition and calls for joint Roma and Jewish decision-making.",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day",
+        "terraforming-2026-09-cambridge"
+      ]
+    },
+    {
+      "id": "centre-for-public-history",
+      "name": "Centre for Public History (Milovan Pisari)",
+      "kind": "civil",
+      "role": "Runs topovskesupe.rs and the database of names; installed the information board; Pisari argues for buying the site.",
+      "sources": [
+        "cpi-topovskesupe-camp",
+        "cpi-topovskesupe-database",
+        "javniservis-2025-07-11-supe"
+      ]
+    },
+    {
+      "id": "tacka-gledista",
+      "name": "Tačka gledišta",
+      "kind": "civil",
+      "role": "Took part in the 2 August 2026 commemoration.",
+      "sources": [
+        "terraforming-2026-08-roma-memorial-day"
+      ]
+    },
+    {
+      "id": "simon-wiesenthal-center",
+      "name": "Simon Wiesenthal Center (Efraim Zuroff)",
+      "kind": "international",
+      "role": "Received the 2019 promise of a law against the shopping centre (unverified).",
+      "sources": []
+    },
+    {
+      "id": "ihra",
+      "name": "International Holocaust Remembrance Alliance (IHRA)",
+      "kind": "international",
+      "role": "Published an item on the preservation of Topovske šupe in 2019; its role is not otherwise described in the research note.",
+      "sources": [
+        "ihra-2019-preservation"
+      ]
+    },
+    {
+      "id": "claims-conference",
+      "name": "Claims Conference",
+      "kind": "international",
+      "role": "Listed as an actor; its role is not described in the research note.",
+      "sources": []
+    },
+    {
+      "id": "german-embassy",
+      "name": "Embassy of Germany in Belgrade",
+      "kind": "international",
+      "role": "Listed as an actor; its role is not described in the research note.",
+      "sources": []
+    },
+    {
+      "id": "site-residents-users",
+      "name": "Residents and users of the site",
+      "kind": "civil",
+      "role": "Residents of the informal settlement and the company using part of the buildings; the Memorial Centre asks that the residents be rehoused.",
+      "sources": [
+        "javniservis-2025-07-11-supe"
+      ]
+    }
+  ],
+  "precedents": [
+    {
+      "name": "Staro Sajmište",
+      "place": "Belgrade, RS",
+      "relevance": "The paired site of the second phase of the Holocaust in Serbia, bound to Topovske šupe by the same law. Its restored central tower is used as an exhibition space.",
+      "status": "confirmed",
+      "sources": [
+        "ester-staro-sajmiste"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Bergen-Belsen augmented-reality app",
+      "place": "Bergen-Belsen, DE",
+      "relevance": "Geo-located reconstruction (SPECS/UPF, Paul Verschure, from 2012) that deliberately uses a grey, undecorated model with testimonies. The same team worked on Falstad and Westerbork.",
+      "status": "confirmed",
+      "sources": [
+        "specs-belsen-app"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Non-invasive archaeology at Treblinka (Caroline Sturdy Colls)",
+      "place": "Treblinka, PL",
+      "relevance": "LiDAR and ground-penetrating radar map what is no longer visible; her Holocaust Landscapes work also covers Serbia.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sturdy-colls"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Kazerne Dossin",
+      "place": "Mechelen, BE",
+      "relevance": "A transit camp in 18th-century city barracks, adapted, with a new museum facing it (2012).",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Topographie des Terrors",
+      "place": "Berlin, DE",
+      "relevance": "An excavated ruin with a neutral documentation pavilion (2010).",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Mémorial de la Shoah, Drancy",
+      "place": "Drancy, FR",
+      "relevance": "A new memorial building facing the Cité de la Muette, the former internment camp, where people still live (2012).",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Westerbork",
+      "place": "Westerbork, NL",
+      "relevance": "Abstract markers of the camp's traces.",
+      "status": "unverified",
+      "sources": []
+    }
+  ],
+  "sensitivities": [
+    "Say “transit camp” or “hostage camp”, never “death camp” or “gas chambers”. The killings took place at Jabuka, Jajinci and the Deliblato Sands, not on the site.",
+    "Always name both Jewish and Roma men. “The Jewish camp” erases the Roma victims; do not reduce the story to Serb victims either.",
+    "Do not propose relocating the buildings or a memorial in or beside a shopping centre. These are the proposals that were rejected.",
+    "Do not call the site a cultural property or say that Delta owns everything. Ownership is mixed and part of the land is expropriated.",
+    "“Community consent” has itself been contested (2018); do not present any one body as speaking for the whole community.",
+    "Treat the report that Roma organisations consented to demolition as unconfirmed.",
+    "No aestheticisation of suffering: no escape-room, paintball or game-like tone, no VR reconstruction of violence.",
+    "Do not enter private land, and do not photograph or interview the residents or descendants on site.",
+    "Heavy, loud traffic at the interchange."
+  ],
+  "open": [
+    {
+      "text": "When the surviving sheds were built, and of what.",
+      "keys": [
+        "origin.built",
+        "fabric.construction"
+      ]
+    },
+    {
+      "text": "Whether the address is Tabanovačka 1 or 3.",
+      "keys": [
+        "identity.address"
+      ]
+    },
+    {
+      "text": "Whether a new detailed regulation plan has been adopted, and where it draws the memorial parcels.",
+      "keys": [
+        "planning.status"
+      ]
+    },
+    {
+      "text": "Whether any formal act declares the site a cultural property.",
+      "keys": [
+        "protection.culturalProperty",
+        "protection.status"
+      ]
+    },
+    {
+      "text": "Whether the site is fenced or gated, and how much of the sheds can be seen from public ground.",
+      "keys": [
+        "access.public"
+      ]
+    },
+    {
+      "text": "Which plot each surviving shed stands on, and the outcome of the compensation case.",
+      "keys": [
+        "ownership.buildingsSplit",
+        "ownership.owner"
+      ]
+    },
+    {
+      "text": "Whether Interexport or a transport company used the site after the war.",
+      "keys": [
+        "use.postwar"
+      ]
+    },
+    {
+      "text": "Whether the competition announced in 2021 was ever held.",
+      "keys": [
+        "planning.competition"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "topovske-plaque",
+      "file": "media/topovske-plaque.jpg",
+      "w": 1280,
+      "h": 854,
+      "author": "Orion1964 (Serbian Wikipedia)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Topovske_supe3.jpg",
+      "date": "21 February 2020 (original upload date)",
+      "caption": "The memorial plaque in Serbian, Hebrew and English. A plaque first placed here in 2006 was stolen in 2017; a new one was installed on 2 May 2019.",
+      "alt": "A bronze plaque shaped like a scroll on a whitewashed brick wall, with text in Serbian, Hebrew and English."
+    },
+    {
+      "id": "topovske-shed",
+      "file": "media/topovske-shed.jpg",
+      "w": 1280,
+      "h": 853,
+      "author": "Orion1964 (Serbian Wikipedia)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Topovske_supe.jpg",
+      "date": "21 February 2020 (original upload date)",
+      "caption": "One of the surviving sheds, photographed in July 2013.",
+      "alt": "A long single-storey brick shed with a tiled roof, broken windows and graffiti, in an overgrown yard."
+    }
+  ],
+  "sources": [
+    {
+      "id": "terraforming-2026-08-roma-memorial-day",
+      "title": "European Roma Holocaust Memorial Day at Topovske Šupe",
+      "publisher": "Terraforming",
+      "url": "https://terraforming.org/en/august-2-commemorated/",
+      "published": "2026-08",
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "en"
+    },
+    {
+      "id": "terraforming-2026-09-cambridge",
+      "title": "About Topovske Šupe at the University of Cambridge",
+      "publisher": "Terraforming",
+      "url": "https://terraforming.org/en/about-topovske-supe-at-the-university-of-cambridge/",
+      "published": "2026-09",
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "en"
+    },
+    {
+      "id": "haaretz-2026-08-04-paintball",
+      "title": "A Concentration Camp Turned Paintball Arena…",
+      "publisher": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/europe/2026-08-04/ty-article-magazine/.premium/a-concentration-camp-turned-paintball-arena-is-testing-serbias-holocaust-memory/0000019f-cbc3-db33-a5ff-fbf786220000",
+      "published": "2026-08-04",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "javniservis-2025-07-11-supe",
+      "title": "Šupe u sjećanju",
+      "publisher": "Javni servis",
+      "url": "https://javniservis.net/mediji/region/novosti/supe-u-sjecanju/",
+      "published": "2025-07-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "ester-staro-sajmiste",
+      "title": "Concentration camp at Staro Sajmište",
+      "publisher": "ester.rs",
+      "url": "https://ester.rs/en/istorijski-kontekst/concentration-camp-at-staro-sajmiste/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "en"
+    },
+    {
+      "id": "forbes-2024-01-19-autokomanda",
+      "title": "Otkrivamo gde je zapelo sa mega projektom Delta holdinga na Autokomandi",
+      "publisher": "Forbes Srbija",
+      "url": "https://forbes.n1info.rs/biznis/otkrivamo-gde-je-zapelo-sa-mega-projektom-delta-holdinga-na-autokomandi/",
+      "published": "2024-01-19",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "cpi-topovskesupe-camp",
+      "title": "Topovske šupe: about the camp",
+      "publisher": "Centre for Public History (topovskesupe.rs)",
+      "url": "https://topovskesupe.rs/en/o_logoru/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "en"
+    },
+    {
+      "id": "cpi-topovskesupe-database",
+      "title": "Topovske šupe: database of names",
+      "publisher": "Centre for Public History (topovskesupe.rs)",
+      "url": "https://topovskesupe.rs/en/baza_podataka/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "en"
+    },
+    {
+      "id": "ihra-2019-preservation",
+      "title": "Preservation of Topovske Šupe, Belgrade",
+      "publisher": "International Holocaust Remembrance Alliance",
+      "url": "https://holocaustremembrance.com/news/preservation-topovske-supe-belgrade",
+      "published": "2019",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "holocaust-rs-2020-artillery-sheds",
+      "title": "The Artillery Sheds",
+      "publisher": "holocaust.rs",
+      "url": "http://holocaust.rs/en/the-artillery-sheds/",
+      "published": "2020",
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "en"
+    },
+    {
+      "id": "savezjos-2021-03-14-obnova",
+      "title": "Topovske šupe biće obnovljene, Delta menja planove za Autokomandu",
+      "publisher": "Savez jevrejskih opština Srbije",
+      "url": "https://www.savezjos.org/sr/vest/vesti-iz-sjos/topovske-supe-bice-obnovljene-delta-menja-planove-za-autokomandu",
+      "published": "2021-03-14",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2021-vesic-memorijal",
+      "title": "Vesić: Grad preuzima prostor kod Topovskih šupa, gradiće se memorijalni centar",
+      "publisher": "N1",
+      "url": "https://rs.n1info.com/vesti/vesic-grad-preuzima-prostor-kod-topovskih-supa-gradice-se-memorijalni-centar/",
+      "published": "2021",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "parlament-2020-zakon-staro-sajmiste",
+      "title": "Predlog zakona o Memorijalnom centru „Staro sajmište“",
+      "publisher": "Narodna skupština Republike Srbije",
+      "url": "https://www.parlament.gov.rs/upload/archive/files/lat/pdf/predlozi_zakona/2020/154-20%20-%20Lat..pdf",
+      "published": "2020",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "politika-neizvesna-sudbina",
+      "title": "Neizvesna sudbina Topovskih šupa",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/421619/neizvesna-sudbina-topovskih-supa",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "wiki-en-topovske-supe-camp",
+      "title": "Topovske Šupe concentration camp",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Topovske_%C5%A0upe_concentration_camp",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-autokomanda",
+      "title": "Autokomanda",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Autokomanda",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-sh-topovske-supe",
+      "title": "Topovske šupe",
+      "publisher": "Wikipedia (Serbo-Croatian)",
+      "url": "https://sh.wikipedia.org/wiki/Topovske_%C5%A1upe",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "sh"
+    },
+    {
+      "id": "obct-2013-06-19-memory-at-stake",
+      "title": "Topovske Šupe: memory of the Holocaust at stake",
+      "publisher": "Osservatorio Balcani e Caucaso Transeuropa",
+      "url": "https://www.balcanicaucaso.org/en/cp_article/topovske-supe-memory-of-the-holocaust-at-stake/",
+      "published": "2013-06-19",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "zarkovic-2009-prolazni-logor",
+      "title": "Prolazni logor Topovske šupe",
+      "publisher": "Žarković (via SCIndeks)",
+      "url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-605X/2009/1450-605X0910103Z.pdf",
+      "published": "2009",
+      "accessed": "2026-12-02",
+      "kind": "scholarly",
+      "lang": "sr"
+    },
+    {
+      "id": "specs-belsen-app",
+      "title": "Bergen-Belsen project: app",
+      "publisher": "SPECS Lab",
+      "url": "https://www.belsen-project.specs-lab.com/tag/app/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "scholarly",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-sturdy-colls",
+      "title": "Caroline Sturdy Colls",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Caroline_Sturdy_Colls",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    }
+  ],
+  "provenance": {
+    "derivedFrom": [
+      "lokacije/01_TOPOVSKE_SUPE.md",
+      "oa2026-belgrade/content/sites/topovske-supe.js"
+    ],
+    "researched": "2026-12-02",
+    "method": "Web research by AI agents on 2 December 2026. Statuses are carried over from the markers in the research note ([V] confirmed, [I] inferred, [?] unverified, [V/?] unverified). The sources were not opened again while the note was turned into this dossier. Where the note cites “en.wikipedia” for a statement about the camp, the camp article is used. A claim marked [V] whose source was not recorded, or whose named source (JTA, Mašina, Forward, Novosti, Politika 2021, Terraforming 2025) is not in the source list, is entered as unverified or carries a note. Workshop prose, “What if I am” questions and route advice are left out.",
+    "crossChecked": []
+  }
+}

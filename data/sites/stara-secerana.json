@@ -1,0 +1,1333 @@
+{
+  "schema": "site-dossier/1",
+  "id": "stara-secerana",
+  "lang": "en",
+  "names": {
+    "sr": "Stara šećerana",
+    "en": "The Old Sugar Refinery",
+    "alt": [
+      "Fabrika šećera na Čukarici",
+      "Prva srpska fabrika šećera Dimitrije Tucović 1898",
+      "Sugar Refinery, Čukarica"
+    ]
+  },
+  "typology": "industrial",
+  "summary": "Serbia's first sugar factory, built 1899–1901 across the road from Ada Ciganlija. A theatre has played in the ruin since the 1990s. In 2024 the complex was auctioned to a private company, and no project has been published since.",
+  "location": {
+    "address": "Radnička 3 and 3a",
+    "municipality": "Čukarica",
+    "city": "Belgrade",
+    "country": "RS",
+    "coords": [
+      44.78778,
+      20.42181
+    ],
+    "coordsBasis": "Point used on the oa2026-belgrade guide map. The research note gives 44.7884, 20.4198, about 170 m away. Neither point is surveyed.",
+    "geometry": null
+  },
+  "claims": [
+    {
+      "key": "identity.address",
+      "label": "Address",
+      "text": "Radnička 3 and 3a, Čukarica, across the road from Ada Ciganlija and beside the Ada Mall.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "origin.built",
+      "label": "Built",
+      "text": "Built 1899–1901 under a concession of 1898. Sources differ on whether production began in 1900 or 1901.",
+      "value": {
+        "from": "1899",
+        "to": "1901"
+      },
+      "asOf": "1899/1901",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "origin.authors",
+      "label": "Builders",
+      "text": "A German consortium, the Royal Serbian Privileged Sugar Factory in Belgrade, Hacke, Goldschmidt & Weinschenk: Alfred Hacke (engineer), Julius Goldschmidt (banker) and Max Weinschenk (sugar manufacturer from Regensburg). The capital was not Belgian or Czech.",
+      "asOf": "1898",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "cited",
+      "note": "The research notes name no architect. Škoda supplied the design and equipment of the 1940 spirits and yeast plant."
+    },
+    {
+      "key": "origin.purpose",
+      "label": "Original purpose",
+      "text": "A sugar factory, the first in Serbia and the first building of its kind in Belgrade.",
+      "asOf": "1899/1901",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "protection.status",
+      "label": "Protection",
+      "text": "Cultural monument since 1984 (Official Gazette of the City of Belgrade 23/84), covering 7.4 ha and seven buildings. Since 1987 also part of the Topčider spatial cultural-historical ensemble, a category of exceptional importance.",
+      "value": {
+        "level": "monument+ensemble",
+        "since": "1984"
+      },
+      "asOf": "2026-10-26",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery",
+        "b92-2026-10-26-padinska-skela"
+      ],
+      "basis": "cited",
+      "note": "The B92 text of October 2026 still describes the Čukarica refinery as protected."
+    },
+    {
+      "key": "ownership.owner",
+      "label": "Owner",
+      "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.",
+      "value": {
+        "name": "Vrenje d.o.o.",
+        "kind": "private",
+        "since": "2024-06-11"
+      },
+      "asOf": "2024-07-24",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2024-07-vrenje-vlasnik",
+        "ekapija-2024-06-sold",
+        "bif-2024-06-prodaja"
+      ],
+      "basis": "matched",
+      "note": "No register entry from 2025 or 2026 was read. The current ownership should be checked in the business register (APR) and the cadastre."
+    },
+    {
+      "key": "ownership.sale",
+      "label": "The 2024 sale",
+      "text": "The seller was the Bankruptcy Supervision Agency, as administrator of the bankrupt Dimitrije Tucović 1898. The starting price was RSD 680.6 million and three bidders took part. The State did not use its right of pre-emption, although two ministers had announced the day before that it would.",
+      "asOf": "2024-06-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-06-11-obecanje",
+        "bif-2024-06-prodaja"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "ownership.buyerProfile",
+      "label": "The buyer",
+      "text": "Industrija špirita Vrenje is registered at Radnička 3. At the end of 2022 it had three employees and about €138,000 in revenue.",
+      "asOf": "2022-12",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "danas-2024-06-11-vrenje"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "ownership.structure",
+      "label": "Who owns the buyer",
+      "current": true,
+      "text": "The press gives two different ownership structures for Vrenje, and the later one does not add up to 100%.",
+      "asOf": "2024-06",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Pan-alko sistem (Vlado Stanišić) two thirds, Konkord vest (Željko Drčelić) one third.",
+          "sources": [
+            "danas-2024-06-11-vrenje"
+          ]
+        },
+        {
+          "text": "Pan-alko 50%, Konkord vest 37%, Željko Drčelić personally 17% (a total of 104%), reported by Radar together with a mortgage on Drčelić's villa for a €6.65 million loan from AIK Banka.",
+          "sources": [
+            "radar-2024-06-26-sudbina"
+          ]
+        }
+      ],
+      "note": "The research note attributes the second variant to Radar without naming the article; it is linked here to the Radar text in the source list. Treat the loan and mortgage as press reporting, not as an established fact."
+    },
+    {
+      "key": "use.current",
+      "label": "In use by",
+      "text": "KPGT theatre, a city cultural institution, plays in part of the halls. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
+      "asOf": "2026-11-08",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "danubeogradu-2026-10-repertoar"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "use.management",
+      "label": "Head of the theatre",
+      "current": true,
+      "text": "In July 2026 the city assembly removed Ljubiša Ristić as acting director of KPGT and appointed him acting director of Atelje 212. The acting director of KPGT is now Lazar Jovanov.",
+      "asOf": "2026-07-26",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2026-07-26-jovanov"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "use.tenancy",
+      "label": "Legal basis of the theatre's stay",
+      "text": "Not known. No lease or contract between KPGT and the private owner has been made public.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": []
+    },
+    {
+      "key": "planning.status",
+      "label": "Plan in force",
+      "text": "The detailed regulation plan of 2016 assigns the complex to culture (museums, exhibition spaces, theatres, cinemas, libraries). It bars housing and industry and allows at most 20% commercial use. Any intervention needs conditions and consent from the city's heritage institute; demolition is not permitted, only adaptation.",
+      "asOf": "2024-06-26",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "radar-2024-06-26-sudbina"
+      ],
+      "basis": "cited",
+      "note": "The plan itself was not read; this is the press account of it. No amendment was found for 2025–26."
+    },
+    {
+      "key": "planning.ownerProject",
+      "label": "Owner's project",
+      "text": "Not known. No published project, plan amendment or start of works was found for 2025 or 2026. Computer renderings by an unknown client circulated online in 2024.",
+      "asOf": null,
+      "checked": "2026-12-02",
+      "status": "missing",
+      "sources": []
+    },
+    {
+      "key": "planning.belgradeWaterfront",
+      "label": "Relation to Belgrade Waterfront",
+      "current": true,
+      "text": "A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.",
+      "asOf": "2024-08-23",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-08-21-bnv",
+        "bloomberg-2024-08-23-bnv"
+      ],
+      "basis": "cited",
+      "note": "Whether the adopted plan kept the exclusion was not checked."
+    },
+    {
+      "key": "condition.overall",
+      "label": "Condition",
+      "text": "In August 2022 the roof structure of the central hall was collapsing, the silos were rusted, a liquid resembling heavy fuel oil was leaking from barrels, there were traces of sulphur on tanks and a warning about leaking phosphoric acid. No newer survey was found.",
+      "asOf": "2022-08-04",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "n1-2022-08-04-urusavanje"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "condition.contamination",
+      "label": "Ground contamination",
+      "current": true,
+      "text": "Contamination of the ground is likely, given the leaks reported in 2022. No soil survey was found.",
+      "asOf": "2022-08-04",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "n1-2022-08-04-urusavanje"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "dimensions.area",
+      "label": "Area",
+      "text": "Published figures differ, depending on what is counted: the protected monument, the bankruptcy estate, or the estate together with the distillery plot Vrenje already held (2.5 ha).",
+      "value": {
+        "ha": 7.4,
+        "refersTo": "protected monument"
+      },
+      "asOf": "2024-06",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "7.4 ha: the protected monument.",
+          "sources": [
+            "wiki-en-sugar-refinery"
+          ]
+        },
+        {
+          "text": "11 ha: the land sold in 2024, in the headline of Danas.",
+          "sources": [
+            "danas-2024-06-11-vrenje"
+          ]
+        },
+        {
+          "text": "8.4 to 12 ha in other press reports; 12 ha in the City's 2022 announcement of a “space of culture”.",
+          "sources": []
+        },
+        {
+          "text": "About 10 ha, in the first summary made for the workshop. Not confirmed by any source.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "key": "dimensions.buildings",
+      "label": "Number of buildings",
+      "text": "Sources count different things: protected buildings, properties sold, or buildings standing.",
+      "asOf": "2024-06",
+      "checked": "2026-12-02",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Seven protected buildings.",
+          "sources": [
+            "wiki-en-sugar-refinery"
+          ]
+        },
+        {
+          "text": "Eighteen properties sold in 2024, from 37 to 3,716 m².",
+          "sources": [
+            "bif-2024-06-prodaja"
+          ]
+        },
+        {
+          "text": "“About fifteen buildings”, in Danas in 2020.",
+          "sources": [
+            "danas-2020-11-25-kulturni-centar"
+          ]
+        },
+        {
+          "text": "About 30 buildings, in the first summary made for the workshop. Not confirmed by any source.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "key": "fabric.machineHall",
+      "label": "Machine hall",
+      "text": "The central machine hall is the most valuable building architecturally: pointed brickwork with an arched corbel frieze (a Lombard band) under the eaves.",
+      "asOf": "1899/1901",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "fabric.complex",
+      "label": "The complex",
+      "text": "Around the hall stand the drying house, the administration, housing for clerks and workers, warehouses, a garage, the 1940 spirits and yeast plant, a chimney and silos. Additions between the wars and after 1945 changed the original composition.",
+      "asOf": "1899/1945",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched",
+      "note": "The number of chimneys is not confirmed."
+    },
+    {
+      "key": "fabric.construction",
+      "label": "Construction and materials",
+      "text": "Load-bearing walls of solid brick with segmental arches, steel trusses and iron columns in the halls, timber roof trusses on the smaller buildings, and reinforced concrete in the additions after 1925 and 1945.",
+      "asOf": "1899/1945",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [],
+      "note": "Inferred from the period and building type. To be confirmed on site."
+    },
+    {
+      "key": "fabric.theatreSpaces",
+      "label": "Theatre spaces",
+      "text": "KPGT uses part of the halls, with “nine stages”.",
+      "attributedTo": "Nikola Selaković, minister, 2024",
+      "asOf": "2024-06",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source of the quotation was not recorded."
+    },
+    {
+      "key": "dispute.status",
+      "label": "Dispute",
+      "text": "No court case is known. The 2024 sale was contested by activists, and in July 2026 the change of the theatre's director renewed public criticism. The owner has published nothing.",
+      "value": {
+        "level": "dormant"
+      },
+      "asOf": "2026-07-24",
+      "checked": "2026-12-02",
+      "status": "inferred",
+      "sources": [
+        "vreme-2024-06-11-obecanje",
+        "danas-2026-07-24-sesic"
+      ],
+      "basis": "matched",
+      "note": "The level is our reading of the press, not a statement by any source."
+    },
+    {
+      "key": "dispute.criticism",
+      "label": "Criticism of the sale and of the change of director",
+      "text": "Milena Dragićević Šešić says the authorities “sold the Old Sugar Refinery and Ristić's KPGT” to the investor. The actor Tihomir Stanić says Ristić was “removed” because of plans for the refinery.",
+      "attributedTo": "Milena Dragićević Šešić; Tihomir Stanić",
+      "asOf": "2026-07-24",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "danas-2026-07-24-sesic"
+      ],
+      "basis": "cited",
+      "note": "These are opinions. Confirmed means only that the statement was published. The source of Stanić's statement was not recorded."
+    },
+    {
+      "key": "dispute.protest2024",
+      "label": "Protest at the auction",
+      "text": "Aleksandar Jovanović Ćuta and activists protested at the auction, and Beograd u pokretu called for the sale to be stopped.",
+      "asOf": "2024-06-11",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-06-11-obecanje"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "access.public",
+      "label": "Public access",
+      "text": "The gate is reliably open before evening performances. Whether the complex can be visited by day is not confirmed. The rest of the complex is private and derelict, with roof and chemical hazards.",
+      "value": {
+        "level": "by-arrangement"
+      },
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [
+        "kpgt-kontakt"
+      ],
+      "basis": "matched",
+      "note": "The theatre's contact page gives a telephone number; nobody has called it."
+    },
+    {
+      "key": "memory.strike1907",
+      "label": "The strike of 1907",
+      "text": "A large strike in 1907 was put down by force, and four workers were killed.",
+      "asOf": "1907",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "masina-2025-02-strajk-1907"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "memory.tucovicBust",
+      "label": "The bust of Dimitrije Tucović",
+      "text": "A bust of Dimitrije Tucović was placed in the yard in 1952. It is now missing; the damaged pedestal remains.",
+      "asOf": "1952",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "memory.workforce",
+      "label": "Workforce",
+      "text": "At its peak the factory employed about 500 workers in three shifts.",
+      "asOf": "1948/1982",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "key": "context.successorFactory",
+      "label": "The successor factory",
+      "text": "The successor factory at Padinska Skela (72 buildings on about 101 ha) was offered for sale for RSD 1.05 billion, with an auction set for 23 November 2026. The outcome is not known.",
+      "asOf": "2026-10-26",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "b92-2026-10-26-padinska-skela"
+      ],
+      "basis": "cited"
+    },
+    {
+      "key": "context.surroundings",
+      "label": "Surroundings",
+      "text": "The Ada Mall opened on 24 May 2019. A footbridge over Radnička street towards Ada Ciganlija was donated by GTC and built by Bauwesen from May 2020; its opening date is not confirmed.",
+      "asOf": "2020-05",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": [],
+      "note": "Marked as verified in the research note, but the source was not recorded."
+    },
+    {
+      "key": "context.filmStudios",
+      "label": "Film studios on the site",
+      "text": "No confirmation was found that film studios ever worked on the site. Only announcements of an art cinema and creative industries exist.",
+      "asOf": "2026-12",
+      "checked": "2026-12-02",
+      "status": "unverified",
+      "sources": []
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1898",
+      "text": "A law to encourage domestic industry opens an international tender. The concession goes to the German consortium Hacke, Goldschmidt & Weinschenk.",
+      "kind": "origin",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1899/1901",
+      "text": "Construction of the machine hall, drying house, administration and housing for clerks and workers.",
+      "kind": "construction",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1902",
+      "text": "The factory closes temporarily because it is not profitable.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1907",
+      "text": "A large strike is put down by force. Four workers are killed.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "masina-2025-02-strajk-1907"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1914/1918",
+      "text": "Heavy damage in the First World War.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1925",
+      "text": "It becomes the State Sugar Factory at Čukarica.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1940",
+      "text": "A spirits and yeast plant is added, with design and equipment from Škoda.",
+      "kind": "construction",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1941/1944",
+      "text": "Bombed in April 1941 and looted by German forces in 1944.",
+      "kind": "war",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1948",
+      "text": "Nationalised and renamed the First Serbian Sugar Factory Dimitrije Tucović 1898.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1952",
+      "text": "A bust of Dimitrije Tucović is placed in the yard.",
+      "kind": "memory",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1969",
+      "text": "The factory becomes part of the PKB combine.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1982/1983",
+      "text": "Production moves to Padinska Skela and refining at Čukarica ends. Only the distillery, Vrenje, continues on 2.5 ha.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1984",
+      "text": "Declared a cultural monument.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "1987",
+      "text": "Included in the Topčider spatial cultural-historical ensemble.",
+      "kind": "protection",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1994/1995",
+      "text": "KPGT stages its first performance in the ruins during the BITEF festival and moves in the following year.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "1997",
+      "text": "The National Assembly sets aside 3 million dinars for adaptation.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2007/2011",
+      "text": "Bankruptcy from 2007. Five auctions fail between 2008 and 2011.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2016",
+      "text": "A detailed regulation plan assigns the complex to culture.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "radar-2024-06-26-sudbina"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2017",
+      "text": "A competition for the wider Careva ćuprija area (55 ha) is won by a scheme with a hotel, a sports centre, a footbridge to Ada and the restoration of the strikers' memorial. It is not built.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2018",
+      "text": "The City announces that it will buy the complex. It does not.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2020-11-25",
+      "text": "The deputy mayor announces a “large cultural centre” with theatres, ballet, opera, a library and an art cinema.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "danas-2020-11-25-kulturni-centar"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2020/2021",
+      "text": "The City of Belgrade takes over the founding rights of KPGT, which becomes a city cultural institution.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2022-02",
+      "text": "The City announces that 12 ha will be declared a “space of culture”. The decision is never adopted.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-sugar-refinery"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2022-08-04",
+      "text": "N1 reports that the roof of the central hall is collapsing and that chemicals are leaking.",
+      "kind": "damage",
+      "status": "confirmed",
+      "sources": [
+        "n1-2022-08-04-urusavanje"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2024-04-05",
+      "text": "A Government decision widens the Belgrade Waterfront area by 327 ha; the map includes the refinery plot.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-08-21-bnv"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024-06-11",
+      "text": "Sold at auction to Vrenje d.o.o. for RSD 690 million. The State does not use its right of pre-emption.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-06-11-obecanje",
+        "ekapija-2024-06-sold"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024-07-24",
+      "text": "Vrenje is formally declared the buyer.",
+      "kind": "ownership",
+      "status": "confirmed",
+      "sources": [
+        "n1-2024-07-vrenje-vlasnik"
+      ],
+      "basis": "matched"
+    },
+    {
+      "date": "2024-08-21",
+      "text": "The draft extension of Belgrade Waterfront leaves the refinery out.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2024-08-21-bnv",
+        "bloomberg-2024-08-23-bnv"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2026-07",
+      "text": "The city assembly replaces Ljubiša Ristić at the head of KPGT. Lazar Jovanov becomes acting director.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2026-07-26-jovanov"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2026-11-08",
+      "text": "KPGT premieres “The Merry Wives of Windsor” on the site.",
+      "kind": "use",
+      "status": "confirmed",
+      "sources": [
+        "danubeogradu-2026-10-repertoar"
+      ],
+      "basis": "matched"
+    }
+  ],
+  "actors": [
+    {
+      "id": "vrenje",
+      "name": "Vrenje d.o.o.",
+      "kind": "company",
+      "role": "Owner since 2024. Its intentions have not been published.",
+      "sources": [
+        "danas-2024-06-11-vrenje",
+        "vreme-2025-12-07-rasprodaja"
+      ]
+    },
+    {
+      "id": "kpgt",
+      "name": "KPGT theatre",
+      "kind": "institution",
+      "role": "User of part of the halls since 1995; a city cultural institution, headed since July 2026 by Lazar Jovanov.",
+      "sources": [
+        "vreme-2026-07-26-jovanov",
+        "kpgt-kontakt"
+      ]
+    },
+    {
+      "id": "city-heritage-institute",
+      "name": "Institute for the Protection of Cultural Monuments of the City of Belgrade",
+      "kind": "institution",
+      "role": "Sets the conditions for, and consents to, any intervention.",
+      "sources": []
+    },
+    {
+      "id": "city-of-belgrade",
+      "name": "City of Belgrade",
+      "kind": "city",
+      "role": "Founder of KPGT. Announced a purchase and a cultural centre in 2018–2022 and carried out neither.",
+      "sources": [
+        "danas-2020-11-25-kulturni-centar"
+      ]
+    },
+    {
+      "id": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "kind": "state",
+      "role": "Did not use the State's right of pre-emption in 2024.",
+      "sources": [
+        "vreme-2024-06-11-obecanje"
+      ]
+    },
+    {
+      "id": "bankruptcy-supervision-agency",
+      "name": "Bankruptcy Supervision Agency",
+      "kind": "state",
+      "role": "Seller in 2024, as administrator of the bankrupt factory.",
+      "sources": []
+    },
+    {
+      "id": "belgrade-waterfront",
+      "name": "Belgrade Waterfront",
+      "kind": "company",
+      "role": "The neighbouring plan. The 2024 draft extension leaves the refinery out.",
+      "sources": [
+        "vreme-2024-08-21-bnv"
+      ]
+    },
+    {
+      "id": "go-cukarica",
+      "name": "Municipality of Čukarica",
+      "kind": "city",
+      "role": "The local municipality.",
+      "sources": []
+    },
+    {
+      "id": "ada-mall-gtc",
+      "name": "Ada Mall (GTC)",
+      "kind": "company",
+      "role": "Neighbour; donor of the footbridge over Radnička street.",
+      "sources": []
+    },
+    {
+      "id": "ne-davimo-beograd",
+      "name": "Activists and opposition (Ne davimo Beograd, Kreni-Promeni, Aleksandar Jovanović Ćuta)",
+      "kind": "civil",
+      "role": "Protested against the sale in 2024.",
+      "sources": []
+    },
+    {
+      "id": "radnicka-residents",
+      "name": "Residents of Radnička street",
+      "kind": "civil",
+      "role": "Neighbours, some with family ties to the factory. A relocation was announced for 2022.",
+      "sources": []
+    }
+  ],
+  "precedents": [
+    {
+      "name": "F1963",
+      "place": "Busan, KR",
+      "relevance": "A wire-rope factory (1963–2008) reopened as a cultural complex in 2016; old trusses and steel plate were reused, and the former water-treatment plant became a garden.",
+      "status": "confirmed",
+      "sources": [
+        "f1963-ncl",
+        "sedaily-2026-09-22-f1963"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Oil Tank Culture Park",
+      "place": "Seoul, KR",
+      "relevance": "Six oil tanks opened as a park in 2017. One new building is made from the steel of two dismantled tanks.",
+      "status": "confirmed",
+      "sources": [
+        "seoul-oil-tank"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Cheongju Culture Factory",
+      "place": "Cheongju, KR",
+      "relevance": "A tobacco factory (1946–2004) turned into a cultural quarter and a branch of the national museum of modern art, with its chimney kept.",
+      "status": "confirmed",
+      "sources": [
+        "visitkorea-cheongju"
+      ],
+      "basis": "cited"
+    },
+    {
+      "name": "Zollverein",
+      "place": "Essen, DE",
+      "relevance": "A coal mine and coking plant kept whole and given cultural uses; World Heritage since 2001.",
+      "status": "unverified",
+      "sources": [
+        "unesco-zollverein"
+      ],
+      "basis": "matched"
+    },
+    {
+      "name": "Gas Works Park",
+      "place": "Seattle, US",
+      "relevance": "Bioremediation of contaminated ground made part of a public park; the closest analogy for the contamination here.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Suikerfabriek (Suikerterrein)",
+      "place": "Groningen, NL",
+      "relevance": "A former sugar factory site used for temporary urbanism.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Center Rog",
+      "place": "Ljubljana, SI",
+      "relevance": "A former factory, long a squat in conflict with the city, reopened as a city-run centre in 2023.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Tobacco City",
+      "place": "Plovdiv, BG",
+      "relevance": "A protected industrial quarter under pressure from private owners.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Kineska četvrt (Chinese Quarter)",
+      "place": "Novi Sad, RS",
+      "relevance": "A former factory district turned into a cultural quarter.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Westergasfabriek",
+      "place": "Amsterdam, NL",
+      "relevance": "A gasworks adapted for culture after remediation.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Matadero",
+      "place": "Madrid, ES",
+      "relevance": "A municipal slaughterhouse adapted in phases as a cultural centre.",
+      "status": "unverified",
+      "sources": []
+    },
+    {
+      "name": "Sewoon Sangga",
+      "place": "Seoul, KR",
+      "relevance": "A megastructure revived through makers and small industry.",
+      "status": "unverified",
+      "sources": []
+    }
+  ],
+  "sensitivities": [
+    "Do not present work on the site as support for either side in the dispute over the 2024 sale.",
+    "Criticism of the sale, of the owner and of the theatre's change of director is opinion. Attribute it.",
+    "Do not repeat press reports about the owner's loan and mortgage as established fact.",
+    "“No project has been published” is not the same as “nothing is planned”.",
+    "Photograph the private part of the complex only with permission.",
+    "Safety on site: collapsing roof, chemicals. Do not enter the derelict part without the owner's permission."
+  ],
+  "open": [
+    {
+      "text": "Whether the complex can be visited by day.",
+      "keys": [
+        "access.public"
+      ]
+    },
+    {
+      "text": "The legal status of KPGT in a privately owned building.",
+      "keys": [
+        "use.tenancy"
+      ]
+    },
+    {
+      "text": "The number and use of all 18 properties sold, and the total area.",
+      "keys": [
+        "dimensions.buildings",
+        "dimensions.area"
+      ]
+    },
+    {
+      "text": "The owner's plans for 2025–26.",
+      "keys": [
+        "planning.ownerProject"
+      ]
+    },
+    {
+      "text": "The current ownership structure in the business register.",
+      "keys": [
+        "ownership.structure",
+        "ownership.owner"
+      ]
+    },
+    {
+      "text": "The present condition of the hall roof and of the ground.",
+      "keys": [
+        "condition.overall",
+        "condition.contamination"
+      ]
+    },
+    {
+      "text": "Whether the footbridge to Ada Ciganlija is open.",
+      "keys": [
+        "context.surroundings"
+      ]
+    },
+    {
+      "text": "Whether film studios ever worked on the site.",
+      "keys": [
+        "context.filmStudios"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "secerana-chimney",
+      "file": "media/secerana-chimney.jpg",
+      "w": 1280,
+      "h": 960,
+      "author": "ImperatorkA",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D1%9B%D0%B5%D1%80%D0%B0%D0%BD%D0%B0.jpg",
+      "date": "2013-09-15 15:00:06",
+      "caption": "The machine hall and chimney in 2013, with the arched brick frieze under the eaves.",
+      "alt": "A tall brick factory hall with arched windows and a brick chimney behind it, partly hidden by trees."
+    },
+    {
+      "id": "secerana-hall",
+      "file": "media/secerana-hall.jpg",
+      "w": 1280,
+      "h": 960,
+      "author": "Dungodung",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fabrika_%C5%A1e%C4%87era_Beograd_3.jpg",
+      "date": "2014-09-27 11:51:24",
+      "caption": "One of the halls seen from outside the fence, 2014.",
+      "alt": "A red-painted brick hall with a pitched roof, behind a green site fence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en-sugar-refinery",
+      "title": "Sugar Refinery, Čukarica",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "vreme-2024-06-11-obecanje",
+      "title": "Stara šećerana: zašto nije poštovano obećanje ministara Selakovića i Vesića",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/stara-secerana-zasto-nije-postovano-obecanje-ministara-selakovica-i-vesica/",
+      "published": "2024-06-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2024-06-11-vrenje",
+      "title": "Firma sa tri zaposlena kupila Staru šećeranu: ko stoji iza Vrenje d.o.o.",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/vesti/ekonomija/firma-sa-tri-zaposlena-kupila-staru-seceranu-ko-stoji-iza-vrenje-d-o-o-preduzeca-koje-je-kupilo-bivsu-fabriku-secera-sa-11-hektara-zemljista/",
+      "published": "2024-06-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "radar-2024-06-26-sudbina",
+      "title": "Neizvesna sudbina Stare šećerane",
+      "publisher": "Radar",
+      "url": "https://radar.nova.rs/drustvo/neizvesna-sudbina-stare-secerane/",
+      "published": "2024-06-26",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "bif-2024-06-prodaja",
+      "title": "Stara šećerana prodata za 690 miliona dinara: šta sve dobijaju za te pare",
+      "publisher": "Biznis i finansije",
+      "url": "https://bif.rs/2024/06/stara-secerana-prodata-za-690-miliona-dinara-sta-sve-dobijaju-za-te-pare/",
+      "published": "2024-06",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2024-07-vrenje-vlasnik",
+      "title": "Firma Vrenje postala vlasnik Stare šećerane u Beogradu",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/firma-vrenje-postala-vlasnik-stare-secerane-u-beogradu/",
+      "published": "2024-07",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "ekapija-2024-06-sold",
+      "title": "Stara šećerana sold for RSD 690 million to anonymous buyer",
+      "publisher": "eKapija",
+      "url": "https://www.ekapija.com/en/news/4736277/stara-secerana-sold-for-rsd-690-million-to-anonymous-buyer",
+      "published": "2024-06",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "vreme-2024-08-21-bnv",
+      "title": "Stara šećerana neće biti deo Beograda na vodi",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/vreme/stara-secerana-nece-biti-deo-beograda-na-vodi/",
+      "published": "2024-08-21",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "bloomberg-2024-08-23-bnv",
+      "title": "Beograd na vodi dobija još milion kvadrata",
+      "publisher": "Bloomberg Adria",
+      "url": "https://rs.bloombergadria.com/ekonomija/srbija/65089/beograd-na-vodi-dobija-jos-milion-kvadrata/news",
+      "published": "2024-08-23",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "masina-2025-02-strajk-1907",
+      "title": "Februar 1907: kada je država pucala na radnike",
+      "publisher": "Mašina",
+      "url": "https://www.masina.rs/februar-1907-kada-je-drzava-pucala-na-radnike/",
+      "published": "2025-02",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2025-12-07-rasprodaja",
+      "title": "Zašto država rasprodaje Beograd",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/en/kultura/zasto-drzava-rasprodaje-beograd/",
+      "published": "2025-12-07",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2026-07-24-sesic",
+      "title": "Milena Dragićević Šešić: vlast je investitoru prodala Staru šećeranu i Ristićev KPGT",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/kultura/milena-dragicevic-sesic-vlast-je-investitoru-prodala-staru-seceranu-i-risticev-kpgt-a-on-je-na-poklon-dobio-da-upravlja-ateljeom-212-i-sprovodi-zelje-vodje/",
+      "published": "2026-07-24",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2026-07-26-jovanov",
+      "title": "Lazar Jovanov nasledio Ljubišu Ristića u KPGT-u",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/lazar-jovanov-nasledio-ljubisu-ristica-u-kpgt-u/",
+      "published": "2026-07-26",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "b92-2026-10-26-padinska-skela",
+      "title": "Nova šansa za industrijskog giganta: naslednik prve srpske šećerane na prodaju",
+      "publisher": "B92",
+      "url": "https://www.b92.net/lokal/beograd/ekonomija/279748/nova-sansa-za-industrijskog-giganta-naslednik-prve-srpske-secerane-na-prodaju-za-vise-od-milijardu-dinara/vest",
+      "published": "2026-10-26",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danubeogradu-2026-10-repertoar",
+      "title": "Pozorišni repertoari, novembar 2026",
+      "publisher": "Dan u Beogradu",
+      "url": "https://www.danubeogradu.rs/2026/10/pozorisni-repertoari-novembar-2026/",
+      "published": "2026-10",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2020-11-25-kulturni-centar",
+      "title": "Šećerana postaje veliki kulturni centar",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/kultura/secerana-postaje-veliki-kulturni-centar/",
+      "published": "2020-11-25",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2022-08-04-urusavanje",
+      "title": "Urušavanje centralne zgrade bivše Šećerane",
+      "publisher": "N1",
+      "url": "https://n1info.rs/vesti/urusavanje-centralne-zgrade-bivse-secerane/",
+      "published": "2022-08-04",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "kpgt-kontakt",
+      "title": "KPGT — contact",
+      "publisher": "KPGT",
+      "url": "https://kpgtyu.com/con/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "f1963-ncl",
+      "title": "The urban regeneration project F1963",
+      "publisher": "Newcastle University Urban Design",
+      "url": "https://nclurbandesign.org/the-urban-regeneration-project-f1963/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "scholarly",
+      "lang": "en"
+    },
+    {
+      "id": "sedaily-2026-09-22-f1963",
+      "title": "Busan's former wire factory F1963 named among Korea's 30 best",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/society/2026/09/22/busans-former-wire-factory-f1963-named-among-koreas-30-best",
+      "published": "2026-09-22",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "visitkorea-cheongju",
+      "title": "Cheongju Culture Factory",
+      "publisher": "Korea Tourism Organization",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=15139",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "en"
+    },
+    {
+      "id": "seoul-oil-tank",
+      "title": "Oil Tank Culture Park",
+      "publisher": "Seoul Metropolitan Government",
+      "url": "https://english.seoul.go.kr/oil-tank-culture-park/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "en"
+    },
+    {
+      "id": "unesco-zollverein",
+      "title": "Zollverein Coal Mine Industrial Complex in Essen",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/975",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "en"
+    }
+  ],
+  "provenance": {
+    "derivedFrom": [
+      "lokacije/04_STARA_SECERANA.md",
+      "oa2026-belgrade/content/sites/stara-secerana.js"
+    ],
+    "researched": "2026-12-02",
+    "method": "Web research by AI agents on 2 December 2026. Statuses are carried over from the markers in the research note ([V] confirmed, [I] inferred, [?] unverified). The sources were not opened again while the note was turned into this dossier. A claim marked [V] whose source was not recorded is entered as unverified.",
+    "crossChecked": [
+      "use.management"
+    ]
+  }
+}
