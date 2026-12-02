@@ -8,12 +8,12 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 | Lokacija | Tvrdnji | Potvrđeno | Sporno | Izvedeno | Neprovereno | Nedostaje | Zastarelo | Izvor pripisan po temi | Događaja | Izvora |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 19 | 37 | 38 |
-| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 11 | 26 | 43 |
-| Beogradski hipodrom | 42 | 30 | 1 | 6 | 3 | 2 | 7 | 18 | 34 | 37 |
-| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 11 | 30 | 35 |
-| Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 5 | 6 | 35 | 29 |
-| **Ukupno** | **202** | **154** | **3** | **26** | **6** | **13** | **22** | **65** | **162** | **181** |
+| Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 0 | 37 | 50 |
+| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 0 | 26 | 50 |
+| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 7 | 0 | 34 | 50 |
+| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 0 | 30 | 45 |
+| Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 5 | 0 | 35 | 32 |
+| **Ukupno** | **202** | **153** | **4** | **26** | **6** | **13** | **22** | **0** | **162** | **226** |
 
 - **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.
 - **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.
@@ -41,6 +41,11 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
   - First race on Vidovdan 1914, the day of the Sarajevo assassination (28 June New Style). Telegraf (2017) and English Wikipedia (citing Politika, 26 June 2014). [Telegraf, 2017-09-21](https://www.telegraf.rs/vesti/beograd/2897586-da-li-znate-koji-je-najstariji-sportski-objekat-u-beogradu-foto), [Wikipedia (English)](https://en.wikipedia.org/wiki/Belgrade_Hippodrome)
   - Opened on 27 May 1914; the MPN Magazin text (2023) says this is Old Style, i.e. 9 June New Style. [Beogradske vesti (beogradskevesti.info)](https://beogradskevesti.info/hipodrom-u-beogradu/), [MPN Magazin (Substack), 2023-02-04](https://milanpecanikolic.substack.com/p/mara-resavkinja)
   - Napomena: Checked 2026-12-02. Neither variant cites a primary source. The two dates cannot be the same day in different calendars: Vidovdan 1914 is 15 June Old Style / 28 June New Style, while 27 May Old Style is 9 June New Style; both fall in June New Style, which explains the inputs' “June 1914”. Danas (2018) and Republika (2025) give only the year 1914. A search snippet of Politika (2017) also gives Vidovdan, and a cukaricavesti.rs snippet gives 27 May, but both pages returned 403/404. The probable settling source, Politika's “Galop u susret Velikom ratu” (N. Belić, 26 June 2014, politika.rs/sr/clanak/297465), returned 403; Politika's 1914 issues were not searched.
+- **Grandstand capacity** (`dimensions.grandstandSeats`): The operator's pages disagree on the grandstand: “Resursi” gives 2,260 seats in the main grandstand, a King's box for VIP guests and two auxiliary stands with 860 seats; “Hipodrom danas” gives 960 seats and says the auxiliary stands were written off. Politika (2014) counted about 400 temporary plastic chairs on the remains of the burnt stand, against about 600 seats before the 1999 fire.
+  - Main grandstand 2,260 seats, King's (VIP) box and two auxiliary stands with 860 seats (operator's “Resursi” page; also Serbo-Croatian Wikipedia). [JP Hipodrom Beograd](https://www.hipodrombeograd.rs/o-nama/resursi), [Wikipedia (Serbo-Croatian)](https://sh.wikipedia.org/wiki/Hipodrom_Beograd)
+  - Main grandstand 960 seats and King's (VIP) box; the two auxiliary stands put up after the fire were written off (operator's “Hipodrom danas” page). HUG said in 2018 that they were sold as scrap metal. [JP Hipodrom Beograd](https://www.hipodrombeograd.rs/o-nama/hipodrom-danas), [Politika, 2018](https://www.politika.rs/sr/clanak/398725)
+  - About 400 temporary plastic chairs on the remains of the stand in 2014, against about 600 seats before the 1999 fire. [Politika, 2014-06-26](https://www.politika.rs/sr/clanak/297465)
+  - Napomena: Checked 2026-12-02. Vreme (2007) gives none of these figures and was dropped. The scrap-metal sale is HUG's claim as reported by Politika (20 February 2018); its date is not given.
 
 ## Nedostaje: poznate praznine
 
@@ -137,24 +142,24 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 ### Hala 1 Beogradskog sajma
 
 - **Fate of the other halls** (`planning.otherHalls`), dokaz iz 2025-05: Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.
-- **Condition** (`condition.overall`), dokaz iz 2023-09-13: The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.
-- **Condition of Halls 2 and 3** (`condition.hallsTwoThree`), dokaz iz 2023-09-13: In the same IMS assessment of 2023, Hall 2 was rated 4 of 6 and Hall 3 3 of 6, with radial cracks of about 1 mm in the ring beams.
+- **Condition** (`condition.overall`), dokaz iz 2023-09-13: The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 1 (dangerous) to 6 (good), “less damaged”: damaged concrete cover down to the cables and reinforcement, inadequate fire resistance of the whole ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a main column footing, and radial cracks through the full depth of the ground-floor slab. Of the main V-columns, settlement has stabilised at seven and still grows at one; five have settled no more than 25 mm, one tends to stop at about 50 mm, and one, at 83 mm, shows no sign of stopping.
+- **Condition of Halls 2 and 3** (`condition.hallsTwoThree`), dokaz iz 2023-09-13: In the same IMS assessment of 2023, Hall 2 was rated 4 of 6, with damage of minor extent; Hall 3 was rated 3 of 6, with radial cracks about 1 mm wide on the underside of the circular ring slabs, between the middle and outer beams.
 - **Ground** (`condition.ground`), dokaz iz 2023-09-13: The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.
 - **Belgrade and its opera** (`context.operaHouse`), dokaz iz 2024-02-14: Belgrade has never built a purpose-built opera house, which has been discussed since 1940, nor a concert hall; the Belgrade Philharmonic has had no adequate hall in its hundred years.
 
 ### Beogradski hipodrom
 
-- **Relocation to Ovča in the draft GUP 2041** (`planning.gup2041`), dokaz iz 2022-06: The draft General Urban Plan 2041, on early public review in June 2022, proposes a new hippodrome at Ovča (Palilula, on the left bank of the Danube), on the grounds that the present one lacks the infrastructure for international races. The relocation exists only in this draft.
+- **Relocation to Ovča in the draft GUP 2041** (`planning.gup2041`), dokaz iz 2022-06: The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility.
 - **Rules of the Topčider ensemble** (`planning.topciderRules`), dokaz iz 2025-05-28: According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.
-- **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2025-05-28: Belgrade Waterfront bought the Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, in 2021 for €27 million. Amendments to its spatial plan widened its area by about 327 ha, including the Belgrade Fair. The Hippodrome is formally outside the Belgrade Waterfront area, but is expected to be surrounded by it.
+- **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2025-05-28: Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, widened the area by about 327 ha, including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Hippodrome itself is not included; N1 (2025) writes that the two are to become neighbours.
 - **Tower renders, 2025** (`planning.towerRenders`), dokaz iz 2025-05-28: In May 2025 the visualisation studio CGI Kite published renders of four towers beside the approaches to the Ada Bridge, in two versions: the racecourse kept at its present size, or reduced by about 50%. The client is not known, and the plots belong to the City. N1 judges such towers hard to realise under the current Topčider rules.
 - **Condition** (`condition.overall`), dokaz iz 2019-06-03: The main grandstand, whose seating and roof burned in the fire of 30 October 1999, had still not been reconstructed in June 2019. The operator's website (live in 2026, undated) still lists the reconstruction of the central grandstand as a priority and says the two auxiliary stands put up after the fire have been decommissioned. The state in December 2026 has to be checked on site.
-- **Condition of the stables** (`condition.stables`), dokaz iz 2007-03-22: Most stables were in poor condition, some improvised in the 1990s, according to a source of 2007. No newer survey was found.
+- **Condition of the stables** (`condition.stables`), dokaz iz 2007-03-22: In 2007 most stables were in a wretched state; some newer ones had been put up in the 1990s in an ad hoc style, and the deputy mayor doubted they had permits. No newer survey was found.
 - **Dispute** (`dispute.status`), dokaz iz 2025-05-28: No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.
 
 ### Stara šećerana
 
-- **Owner** (`ownership.owner`), dokaz iz 2024-07-24: Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.
+- **Owner** (`ownership.owner`), dokaz iz 2024-07-24: Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.
 - **Plan in force** (`planning.status`), dokaz iz 2024-06-26: The detailed regulation plan of 2016 assigns the complex to culture (museums, exhibition spaces, theatres, cinemas, libraries). It bars housing and industry and allows at most 20% commercial use. Any intervention needs conditions and consent from the city's heritage institute; demolition is not permitted, only adaptation.
 - **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2024-08-23: A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.
 - **Condition** (`condition.overall`), dokaz iz 2022-08-04: In August 2022 the roof structure of the central hall was collapsing, the silos were rusted, a liquid resembling heavy fuel oil was leaking from barrels, there were traces of sulphur on tanks and a warning about leaking phosphoric acid. No newer survey was found.

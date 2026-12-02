@@ -29,19 +29,19 @@
     {
       "key": "identity.address",
       "label": "Address",
-      "text": "Radnička 3 and 3a, Čukarica, across the road from Ada Ciganlija and beside the Ada Mall.",
+      "text": "Radnička 3 and 3a, Čukarica. Across Radnička street lie the Bay of Čukarica and Ada Ciganlija, and the Ada Mall shopping centre stands right across from the complex.",
       "asOf": "2026-12",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "origin.built",
       "label": "Built",
-      "text": "Built 1899–1901 under a concession of 1898. Sources differ on whether production began in 1900 or 1901.",
+      "text": "Built 1899–1901 by a German consortium that received privileges under the 1898 law on promoting domestic industry. Sources differ on whether production began in 1900 or 1901.",
       "value": {
         "from": "1899",
         "to": "1901"
@@ -50,9 +50,13 @@
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera",
+        "vreme-2024-06-13-istorija",
+        "beogradskiizlet-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "Vreme (2024) says the factory started work in 1900; Beogradski izlet says it officially began operating in 1901; both Wikipedias give construction 1899–1901."
     },
     {
       "key": "origin.authors",
@@ -75,9 +79,10 @@
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "protection.status",
@@ -100,7 +105,7 @@
     {
       "key": "ownership.owner",
       "label": "Owner",
-      "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.",
+      "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
       "value": {
         "name": "Vrenje d.o.o.",
         "kind": "private",
@@ -110,25 +115,31 @@
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "insajder-2024-06-11-prodaja",
+        "bonitet-2024-07-24-prodata",
         "n1-2024-07-vrenje-vlasnik",
-        "ekapija-2024-06-sold",
         "bif-2024-06-prodaja"
       ],
-      "basis": "matched",
+      "basis": "cited",
       "note": "No register entry from 2025 or 2026 was read. The current ownership should be checked in the business register (APR) and the cadastre."
     },
     {
       "key": "ownership.sale",
       "label": "The 2024 sale",
-      "text": "The seller was the Bankruptcy Supervision Agency, as administrator of the bankrupt Dimitrije Tucović 1898. The starting price was RSD 680.6 million and three bidders took part. The State did not use its right of pre-emption, although two ministers had announced the day before that it would.",
+      "text": "The seller was the Bankruptcy Supervision Agency (Agencija za licenciranje stečajnih upravnika), selling the property of the bankrupt Prva srpska fabrika šećera Dimitrije Tucović 1898. The starting price was RSD 680.6 million and three bidders took part. Shortly before the auction, ministers Selaković and Vesić visited KPGT and Vesić said the State would find a way to buy or take over the site; the State did not bid and let its 30-day right of pre-emption lapse.",
       "asOf": "2024-06-11",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "vreme-2024-06-11-prodaja",
+        "ekapija-2024-06-sold",
         "vreme-2024-06-11-obecanje",
-        "bif-2024-06-prodaja"
+        "bif-2024-06-prodaja",
+        "kultura-2024-06-09-obilazak",
+        "vreme-2024-07-12-otkup"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "The ministers’ visit is dated 9 June 2024 by the Ministry of Culture and “the day before the auction” (10 June) by Vreme. Some reports round the starting price to RSD 680 million."
     },
     {
       "key": "ownership.buyerProfile",
@@ -172,14 +183,17 @@
     {
       "key": "use.current",
       "label": "In use by",
-      "text": "KPGT theatre, a city cultural institution, plays in part of the halls. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
+      "text": "KPGT plays at Radnička 3 (Stara šećerana); since 2021 it has worked with Pozorište KPGT, a cultural institution founded by the City of Belgrade. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
       "asOf": "2026-11-08",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "danubeogradu-2026-10-repertoar"
+        "danubeogradu-2026-10-repertoar",
+        "danubeogradu-2026-11-repertoar",
+        "novosti-2021-10-24-kpgt",
+        "bif-2024-06-prodaja"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "use.management",
@@ -309,27 +323,32 @@
     {
       "key": "fabric.machineHall",
       "label": "Machine hall",
-      "text": "The central machine hall is the most valuable building architecturally: pointed brickwork with an arched corbel frieze (a Lombard band) under the eaves.",
+      "text": "The central machine hall is the most notable building architecturally: pointed brickwork with a characteristic arched frieze (bogen-friz, a Lombard band) under the roof.",
       "asOf": "1899/1901",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "wiki-sr-fabrika-secera",
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "fabric.complex",
       "label": "The complex",
-      "text": "Around the hall stand the drying house, the administration, housing for clerks and workers, warehouses, a garage, the 1940 spirits and yeast plant, a chimney and silos. Additions between the wars and after 1945 changed the original composition.",
+      "text": "The original complex had the machine hall, a drying house, clerks’ flats, an administration building and a building with workers’ flats. A spirits and yeast plant began operating in 1940. New machines and buildings added between the wars and after 1945 changed the original composition. The 18 properties sold in 2024 included the administration building, a residential building, warehouses and a garage; rusted silos stand in the central building.",
       "asOf": "1899/1945",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-sr-fabrika-secera",
+        "wiki-en-sugar-refinery",
+        "rts-2024-06-11-prodaja",
+        "bonitet-2024-07-24-prodata",
+        "n1-2022-08-04-urusavanje"
       ],
-      "basis": "matched",
-      "note": "The number of chimneys is not confirmed."
+      "basis": "cited",
+      "note": "No opened source mentions a chimney of the refinery itself; English Wikipedia mentions only the chimney of the former heating plant on the neighbouring Jugopetrol lot."
     },
     {
       "key": "fabric.construction",
@@ -389,14 +408,16 @@
     {
       "key": "dispute.protest2024",
       "label": "Protest at the auction",
-      "text": "Aleksandar Jovanović Ćuta and activists protested at the auction, and Beograd u pokretu called for the sale to be stopped.",
+      "text": "At the auction on 11 June 2024, MPs Aleksandar Jovanović Ćuta and Danijela Nestorović and a group of activists tried to stop the sale. A month earlier, on 13 May 2024, Beograd u pokretu had called on the Government to stop the sale and use its right of pre-emption.",
       "asOf": "2024-06-11",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "vreme-2024-06-11-obecanje"
+        "vreme-2024-06-11-prodaja",
+        "rts-2024-06-11-prodaja",
+        "masina-2024-05-13-apel"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "access.public",
@@ -436,21 +457,23 @@
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "memory.workforce",
       "label": "Workforce",
-      "text": "At its peak the factory employed about 500 workers in three shifts.",
+      "text": "In its heyday the factory employed 500 people in three shifts.",
       "asOf": "1948/1982",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "The source does not date the heyday."
     },
     {
       "key": "context.successorFactory",
@@ -1429,6 +1452,106 @@
       "published": null,
       "accessed": "2026-12-02",
       "kind": "encyclopedia",
+      "lang": "sr"
+    },
+    {
+      "id": "wiki-sr-fabrika-secera",
+      "title": "Fabrika šećera (spomenik)",
+      "publisher": "Wikipedia (srpski)",
+      "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "encyclopedia",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2024-06-13-istorija",
+      "title": "Beogradska šećerana kroz istoriju: Da li će završiti kao stambeno-poslovni kompleks ili kulturni centar",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/mozaik/beogradska-secerana-kroz-istoriju-da-li-ce-zavrsti-kao-stambeno-poslovni-kompleks-ili-kulturni-centar/",
+      "published": "2024-06-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "beogradskiizlet-fabrika-secera",
+      "title": "Fabrika šećera",
+      "publisher": "Beogradski izlet",
+      "url": "https://beogradskiizlet.com/tour/fabrika-secera/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "sr"
+    },
+    {
+      "id": "rts-2024-06-11-prodaja",
+      "title": "Stara šećerana prodata na licitaciji, država bi ipak mogla da iskoristi pravo preče kupovine",
+      "publisher": "RTS",
+      "url": "https://www.rts.rs/lat/vesti/drustvo/5464390/prodata-stara-secerana-drzava-pravo-prece-kupovine.html",
+      "published": "2024-06-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "insajder-2024-06-11-prodaja",
+      "title": "Kompleks Stare šećerane prodat za 5,9 miliona evra, Vesić: Stečajni upravnik žurio, država ima pravo preče kupovine",
+      "publisher": "Insajder",
+      "url": "https://www.insajder.net/vesti/kompleks-stare-secerane-prodat-za-59-miliona-evra-vesic-stecajni-upravnik-zurio-drzava-ima-pravo-prece-kupovine",
+      "published": "2024-06-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "bonitet-2024-07-24-prodata",
+      "title": "Zvanično prodata Stara šećerana: Država nije iskoristila pravo preče kupovine",
+      "publisher": "Bonitet",
+      "url": "https://bonitet.com/zvanicno-prodata-stara-secerana-drzava-nije-iskoristila-pravo-prece-kupovine/",
+      "published": "2024-07-24",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2024-07-12-otkup",
+      "title": "Država ipak nije otkupila kompleks Stare šećerane",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/drzava-ipak-nije-otkupila-kompleks-stare-secerane/",
+      "published": "2024-07-12",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "masina-2024-05-13-apel",
+      "title": "„Beograd u pokretu“ apeluje da se zaustavi prodaja „Stare Šećerane“",
+      "publisher": "Mašina",
+      "url": "https://www.masina.rs/beograd-u-pokretu-apeluje-da-se-zaustavi-prodaja-stare-secerane/",
+      "published": "2024-05-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "novosti-2021-10-24-kpgt",
+      "title": "„Strah i nada sada vlada“: KPGT u novu sezonu ulazi kao gradska ustanova kulture",
+      "publisher": "Večernje novosti",
+      "url": "https://www.novosti.rs/kultura/vesti/1047733/strah-nada-sada-vlada-kpgt-novu-sezonu-ulazi-kao-gradska-ustanova-kulture-komadom-kreca",
+      "published": "2021-10-24",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danubeogradu-2026-11-repertoar",
+      "title": "Pozorišni repertoari, decembar 2026",
+      "publisher": "Dan u Beogradu",
+      "url": "https://www.danubeogradu.rs/2026/11/pozorisni-repertoari-decembar-2026/",
+      "published": "2026-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
       "lang": "sr"
     }
   ],

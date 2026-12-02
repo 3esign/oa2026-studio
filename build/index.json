@@ -59,7 +59,7 @@
     "stale": 0,
     "events": 37,
     "actors": 24,
-    "sources": 38,
+    "sources": 50,
     "media": 2
    },
    "core": {
@@ -74,14 +74,14 @@
      "asOf": "1956/1965"
     },
     "origin.authors": {
-     "text": "Nikola Dobrović (1897–1967), who won the competition in 1953.",
+     "text": "Nikola Dobrović (12 February 1897 – 11 January 1967), whose design won the 1953 competition.",
      "value": null,
      "status": "confirmed",
      "stale": false,
      "asOf": "1953"
     },
     "origin.purpose": {
-     "text": "Headquarters of the State Secretariat of National Defence (DSNO) and the General Staff of the Yugoslav People's Army (JNA).",
+     "text": "Built in 1956–1965 for the State Secretariat for National Defence (DSZPNO, abbreviated DSNO; later the Federal Secretariat, SSNO), as the seat of the defence ministry and of the General Staff of the Yugoslav People's Army (JNA).",
      "value": null,
      "status": "confirmed",
      "stale": false,
@@ -116,14 +116,14 @@
      "asOf": "2026-10-05"
     },
     "planning.status": {
-     "text": "The special law of November 2025, written for the investor's project, is still in force. The investor has left and the contract has been terminated; no new project has been announced.",
+     "text": "The special law of November 2025 is still in force: on 18–19 November 2026 the Student List and the student movement demanded that the new Assembly repeal it. The contract with the investor was terminated on 16 November 2026 with no mutual claims, and the ministry said it knew of no new partner or project.",
      "value": null,
      "status": "confirmed",
      "stale": false,
-     "asOf": "2026-11"
+     "asOf": "2026-11-19"
     },
     "condition.overall": {
-     "text": "Building A is a partly demolished ruin held by steel bracing. Building B is largely stable, with a damaged section towards Nemanjina. Since the army billboard was removed in December 2025 the ruin is fully exposed to view. In January 2026 the Ministry of Defence itself cited a risk of further collapse onto traffic and pedestrians.",
+     "text": "Building A is a partly demolished ruin; its cantilevered section above Nemanjina was held with steel bracing in 2015–2016. Building B is, according to D. Najdanović (2025), mostly stable. The army billboard along the façade was removed on 18 December 2025, and the President said it had hidden how much of the building was destroyed. In January 2026 the Ministry of Defence warned that further collapse could endanger traffic and the lives of passers-by.",
      "value": null,
      "status": "confirmed",
      "stale": false,
@@ -139,7 +139,7 @@
      "asOf": null
     },
     "dispute.status": {
-     "text": "Active and in court: criminal proceedings over the 2024 delisting continue before the Special Department of the Higher Court in Belgrade, and an initiative before the Constitutional Court is undecided. The investor contract has ended, but the protection has not been restored.",
+     "text": "Active and in court: the criminal case over the 2024 delisting is before the Special Department of the Higher Court in Belgrade (sixth hearing on 23 November 2026, next on 21 December), and a Constitutional Court initiative filed almost two years earlier is undecided. The investor contract has been terminated, but protection has not been restored.",
      "value": {
       "level": "in-court"
      },
@@ -296,7 +296,7 @@
     "stale": 5,
     "events": 26,
     "actors": 21,
-    "sources": 43,
+    "sources": 50,
     "media": 3
    },
    "core": {
@@ -311,14 +311,14 @@
      "asOf": "1957-08-23"
     },
     "origin.authors": {
-     "text": "The competition was won by Vladeta Maksimović and Milorad Pantović; the city wanted a more modern expression, and Pantović was given a free hand. The structure was designed by Branko Žeželj and Milan Krstić of the IMS Institute, and Olga Divac led the construction.",
+     "text": "The 1953 competition was won by Vladeta Maksimović and Milorad Pantović; in the executed design Pantović appears as sole author, with a substantially changed scheme. Olga Divac, who led the company “Belgrade Fair in Construction”, gave him a free hand; the engineers Branko Žeželj (structure, at the IMS Institute) and Milan Krstić joined the design and construction team.",
      "value": null,
      "status": "confirmed",
      "stale": false,
      "asOf": "1954/1957"
     },
     "origin.purpose": {
-     "text": "The main exhibition hall of the new Belgrade Fair on the right bank of the Sava. With Halls 2 and 3 it formed the first phase of 1957, the trio of “three domes”.",
+     "text": "The main hall of the new Belgrade Fair on the right bank of the Sava, a complex of three large domes (Halls 1, 2 and 3) and a dozen smaller halls; the first exhibition opened on 23 August 1957.",
      "value": null,
      "status": "confirmed",
      "stale": false,
@@ -353,14 +353,14 @@
      "asOf": "2026-10-31"
     },
     "planning.status": {
-     "text": "By a Government decree of 6 October 2025 (Official Gazette 86/2025) the Belgrade Waterfront area grew from 177 to 329 ha, taking in the Fair, the Terazije terrace and the left bank. After the public review, Halls 1, 2 and 3 and the administration building are to be kept, with public uses (education, health, social care, culture). Other halls, including Hall 4, are not on the list of buildings kept.",
+     "text": "By an amending decree published in the Official Gazette on 6 October 2025, the Belgrade Waterfront plan area grew from 177.27 to 328.96 ha, taking in the Fair, the Terazije terrace park, Čukarički rukavac and the Topčider river corridor on the right bank, and part of the left bank. Hall 1 becomes a cultural building as a protected property; Halls 2 and 3, kept after the review of the draft, form with it and the administration building the core complex, of public use (education, health, social care, culture).",
      "value": null,
      "status": "confirmed",
      "stale": false,
      "asOf": "2025-10-08"
     },
     "condition.overall": {
-     "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.",
+     "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 1 (dangerous) to 6 (good), “less damaged”: damaged concrete cover down to the cables and reinforcement, inadequate fire resistance of the whole ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a main column footing, and radial cracks through the full depth of the ground-floor slab. Of the main V-columns, settlement has stabilised at seven and still grows at one; five have settled no more than 25 mm, one tends to stop at about 50 mm, and one, at 83 mm, shows no sign of stopping.",
      "value": {
       "grade": 4,
       "scale": 6,
@@ -550,8 +550,8 @@
    "counts": {
     "claims": 42,
     "byStatus": {
-     "confirmed": 30,
-     "disputed": 1,
+     "confirmed": 29,
+     "disputed": 2,
      "missing": 2,
      "unverified": 3,
      "inferred": 6
@@ -559,7 +559,7 @@
     "stale": 7,
     "events": 34,
     "actors": 20,
-    "sources": 37,
+    "sources": 50,
     "media": 1
    },
    "core": {
@@ -581,14 +581,14 @@
      "asOf": null
     },
     "origin.purpose": {
-     "text": "A racecourse for the riders' association Dunavsko kolo jahača “Knez Mihailo” (founded 1890), succeeding earlier racecourses: races on the modern model from 1842 (organised by the British consul Hodges), a first racecourse between today's Bulevar kralja Aleksandra and Kraljice Marije streets with first races on 14 April 1863, under Prince Mihailo, then Bara Venecija and Banjica (until 1906).",
+     "text": "Built as a permanent racecourse for the riders' association Dunavsko kolo jahača “Knez Mihailo” (founded 1890), whose member Vladislav Ribnikar pressed for it. Earlier: races on the West European model from 1842, organised by the former British consul George Lloyd Hodges; a first racecourse of 1863 between today's Bulevar kralja Aleksandra and Kraljice Marije streets, where Prince Mihailo and the government organised the first gallop races on 14 April 1863; later Bara Venecija and Banjica.",
      "value": null,
      "status": "confirmed",
      "stale": false,
      "asOf": "1842/1914"
     },
     "protection.status": {
-     "text": "The Hippodrome lies inside the Topčider spatial cultural-historical ensemble, a cultural property of exceptional importance (Službeni glasnik SRS 47/87, institute code PKIC016). The reasons for protection list “the Hippodrome with the old grandstand and the monument to Vladislav Ribnikar”.",
+     "text": "The Hippodrome lies inside the Topčider spatial cultural-historical ensemble, a cultural property of exceptional importance (Službeni glasnik SRS 47/87; register code PKIC 16). The listed features of the ensemble include “the Hippodrome with the old grandstand and the monument to Vladislav Ribnikar”.",
      "value": {
       "level": "within-ensemble",
       "since": "1987"
@@ -598,18 +598,18 @@
      "asOf": "2026-02"
     },
     "ownership.owner": {
-     "text": "The land belongs to the City of Belgrade, which is also the founder and owner of the public company JP “Hipodrom Beograd” that runs the site.",
+     "text": "The City of Belgrade owns the land and is the founder and owner of the public company JP “Hipodrom Beograd”, a city company since February 2008. Politika (2017) calls the City the owner of the land in Paštrovićeva street “since last year”, i.e. 2016.",
      "value": {
       "name": "City of Belgrade",
       "kind": "city",
-      "since": null
+      "since": "2016"
      },
      "status": "confirmed",
      "stale": false,
      "asOf": "2026-12"
     },
     "use.current": {
-     "text": "The racecourse works. In 2026 the public company and the Serbian Gallop Federation ran four race days with free entry: 26 April (opening, Ribnikar Memorial), 24 May, 27 September and 18 October (closing). On 5 September 2026 the grounds hosted an obstacle (OCR) race. There is no decision to relocate.",
+     "text": "The racecourse works. The 2026 season had six gallop race days: 26 April, 24 May, 14 June, 12 July, 27 September and 18 October. The opening day, run with the Serbian Gallop Federation, had a main race dedicated to Vladislav Ribnikar; entry was free at the opening and closing days. On 5 September 2026 the grounds hosted an obstacle (OCR) race.",
      "value": null,
      "status": "confirmed",
      "stale": false,
@@ -783,12 +783,12 @@
     "stale": 5,
     "events": 30,
     "actors": 11,
-    "sources": 35,
+    "sources": 45,
     "media": 2
    },
    "core": {
     "origin.built": {
-     "text": "Built 1899–1901 under a concession of 1898. Sources differ on whether production began in 1900 or 1901.",
+     "text": "Built 1899–1901 by a German consortium that received privileges under the 1898 law on promoting domestic industry. Sources differ on whether production began in 1900 or 1901.",
      "value": {
       "from": "1899",
       "to": "1901"
@@ -822,7 +822,7 @@
      "asOf": "2026-10-26"
     },
     "ownership.owner": {
-     "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.",
+     "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
      "value": {
       "name": "Vrenje d.o.o.",
       "kind": "private",
@@ -833,7 +833,7 @@
      "asOf": "2024-07-24"
     },
     "use.current": {
-     "text": "KPGT theatre, a city cultural institution, plays in part of the halls. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
+     "text": "KPGT plays at Radnička 3 (Stara šećerana); since 2021 it has worked with Pozorište KPGT, a cultural institution founded by the City of Belgrade. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
      "value": null,
      "status": "confirmed",
      "stale": false,
@@ -1020,7 +1020,7 @@
     "stale": 5,
     "events": 35,
     "actors": 26,
-    "sources": 29,
+    "sources": 32,
     "media": 2
    },
    "core": {
@@ -1293,17 +1293,24 @@
    "group": "origin",
    "core": true,
    "label": "Architect",
-   "text": "Nikola Dobrović (1897–1967), who won the competition in 1953.",
+   "text": "Nikola Dobrović (12 February 1897 – 11 January 1967), whose design won the 1953 competition.",
    "value": null,
    "asOf": "1953",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
+    {
+     "id": "naslede-2012-matejic-generalstab",
+     "title": "Marko Matejić, Prilog proučavanju zgrade Generalštaba arhitekte Nikole Dobrovića: koncept i iskustvo prostora, Nasleđe 13 (2012), 167–183",
+     "publisher": "Nasleđe (Zavod za zaštitu spomenika kulture grada Beograda)",
+     "url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-605X/2012/1450-605X1213167M.pdf",
+     "published": "2012"
+    },
     {
      "id": "danas-2024-naziv-dobrovic",
      "title": "Kako se pravilno zove… (on the name of the building and on Dobrović)",
@@ -1328,14 +1335,14 @@
    "group": "origin",
    "core": true,
    "label": "Original purpose",
-   "text": "Headquarters of the State Secretariat of National Defence (DSNO) and the General Staff of the Yugoslav People's Army (JNA).",
+   "text": "Built in 1956–1965 for the State Secretariat for National Defence (DSZPNO, abbreviated DSNO; later the Federal Secretariat, SSNO), as the seat of the defence ministry and of the General Staff of the Yugoslav People's Army (JNA).",
    "value": null,
    "asOf": "1956/1965",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -1347,10 +1354,24 @@
      "published": "2024"
     },
     {
+     "id": "naslede-2012-matejic-generalstab",
+     "title": "Marko Matejić, Prilog proučavanju zgrade Generalštaba arhitekte Nikole Dobrovića: koncept i iskustvo prostora, Nasleđe 13 (2012), 167–183",
+     "publisher": "Nasleđe (Zavod za zaštitu spomenika kulture grada Beograda)",
+     "url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-605X/2012/1450-605X1213167M.pdf",
+     "published": "2012"
+    },
+    {
      "id": "wiki-en-general-staff",
      "title": "General Staff Building, Belgrade",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/General_Staff_Building,_Belgrade",
+     "published": null
+    },
+    {
+     "id": "docomomo-generalstab",
+     "title": "Generalštab – kompleks zgrada Saveznog sekretarijata za narodnu odbranu (SSNO)",
+     "publisher": "DOCOMOMO Srbija",
+     "url": "http://www.docomomo-serbia.org/registar/generalstab-kompleks-zgrada-saveznog-sekretarijata-za-narodnu-odbranu-ssno/",
      "published": null
     }
    ],
@@ -1363,23 +1384,23 @@
    "group": "fabric",
    "core": false,
    "label": "The “city gate”",
-   "text": "Two cascading masses, stepping down on either side of Nemanjina street, form a symbolic city gate when seen from the main railway station below, looking up towards Kneza Miloša. Each is entered through a monumental portico, and the wings are set slightly back from the building line.",
+   "text": "Two dominant, stepped tracts cascade down towards Nemanjina street, which runs between them, and form an urban symbol of a city gate. Both are set back from the building line and entered through two dominant porticos.",
    "value": null,
    "asOf": "1956/1965",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note marks this reading as confirmed by two or more sources, without naming them.",
+   "note": "DOCOMOMO Serbia gives the cascades, the gate, the setback and the porticos; Wikipedia gives the street dividing the two parts and the “symbolic gate”. The earlier wording about the view from the railway station is left out: it was only seen in a search snippet of a Peščanik text that returned 403.",
    "sources": [
     {
-     "id": "gradjevinarstvo-2009-03-23-nebriga",
-     "title": "Nebriga nadležnih odlaže obnovu Generalštaba (materials, damage, the “Sutjeska” reading)",
-     "publisher": "Građevinarstvo.rs / Blic",
-     "url": "https://www.gradjevinarstvo.rs/tekstovi/530/820/nebriga-nadleznih-odlaze-obnovu-generalstaba",
-     "published": "2009-03-23"
+     "id": "docomomo-generalstab",
+     "title": "Generalštab – kompleks zgrada Saveznog sekretarijata za narodnu odbranu (SSNO)",
+     "publisher": "DOCOMOMO Srbija",
+     "url": "http://www.docomomo-serbia.org/registar/generalstab-kompleks-zgrada-saveznog-sekretarijata-za-narodnu-odbranu-ssno/",
+     "published": null
     },
     {
      "id": "wiki-en-general-staff",
@@ -1433,16 +1454,16 @@
    "group": "fabric",
    "core": false,
    "label": "Facade",
-   "text": "Rough, dark red-brown stone from the Kosjerić area combined with smooth white marble from the island of Brač. Bands and grids of windows, in the spirit of late modernism, are the dominant motif.",
+   "text": "Rough, dark red-brown stone from the Kosjerić area combined with smooth white marble slabs from the island of Brač. Window bands on the façades, shaped in the spirit of late modernism, are the dominant visual motif.",
    "value": null,
    "asOf": "1956/1965",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note says the stones were checked in more than one source. A reader's comment naming stone from Tanda near Majdanpek is marked unconfirmed in the note and is left out.",
+   "note": "The stones are named in Građevinarstvo/Blic (2009), Nova.rs and DOCOMOMO Serbia; the window bands and late modernism in DOCOMOMO Serbia. A reader's comment naming stone from Tanda near Majdanpek is unconfirmed and left out.",
    "sources": [
     {
      "id": "gradjevinarstvo-2009-03-23-nebriga",
@@ -1450,6 +1471,20 @@
      "publisher": "Građevinarstvo.rs / Blic",
      "url": "https://www.gradjevinarstvo.rs/tekstovi/530/820/nebriga-nadleznih-odlaze-obnovu-generalstaba",
      "published": "2009-03-23"
+    },
+    {
+     "id": "nova-dobrovic",
+     "title": "Who was Nikola Dobrović, architect of the Generalštab",
+     "publisher": "Nova.rs",
+     "url": "https://nova.rs/vesti/drustvo/arhitekta-generalstaba-nikola-dobrovic/",
+     "published": null
+    },
+    {
+     "id": "docomomo-generalstab",
+     "title": "Generalštab – kompleks zgrada Saveznog sekretarijata za narodnu odbranu (SSNO)",
+     "publisher": "DOCOMOMO Srbija",
+     "url": "http://www.docomomo-serbia.org/registar/generalstab-kompleks-zgrada-saveznog-sekretarijata-za-narodnu-odbranu-ssno/",
+     "published": null
     }
    ],
    "variants": [],
@@ -1619,16 +1654,16 @@
    "group": "condition",
    "core": false,
    "label": "NATO bombing, 1999",
-   "text": "Hit on the night of 29/30 April 1999, by two strikes about 15 minutes apart, and again on the night of 7/8 May 1999. The buildings were empty. Building A was damaged worst, with its central part collapsed.",
+   "text": "Bombed twice within fifteen minutes on 29 April 1999 and again around midnight on 7 May 1999; the complex was empty at the time. Building A suffered most: a 2003 army survey counted 3,497 of its 12,653 m² as totally destroyed, while building B lost about five per cent of its floor area.",
    "value": null,
-   "asOf": "1999-04-29/1999-05-08",
+   "asOf": "1999-04-29/1999-05-07",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note says the dates were checked in more than one source, without naming them.",
+   "note": "Dates and the empty buildings: Wikipedia. Destroyed area of A: Matejić (2012), after the 2003 army survey. Building B: Građevinarstvo/Blic (2009). The earlier “nights of 29/30 April and 7/8 May” and “central part collapsed” were not found in an opened source.",
    "sources": [
     {
      "id": "wiki-en-general-staff",
@@ -1636,6 +1671,20 @@
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/General_Staff_Building,_Belgrade",
      "published": null
+    },
+    {
+     "id": "naslede-2012-matejic-generalstab",
+     "title": "Marko Matejić, Prilog proučavanju zgrade Generalštaba arhitekte Nikole Dobrovića: koncept i iskustvo prostora, Nasleđe 13 (2012), 167–183",
+     "publisher": "Nasleđe (Zavod za zaštitu spomenika kulture grada Beograda)",
+     "url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-605X/2012/1450-605X1213167M.pdf",
+     "published": "2012"
+    },
+    {
+     "id": "gradjevinarstvo-2009-03-23-nebriga",
+     "title": "Nebriga nadležnih odlaže obnovu Generalštaba (materials, damage, the “Sutjeska” reading)",
+     "publisher": "Građevinarstvo.rs / Blic",
+     "url": "https://www.gradjevinarstvo.rs/tekstovi/530/820/nebriga-nadleznih-odlaze-obnovu-generalstaba",
+     "published": "2009-03-23"
     }
    ],
    "variants": [],
@@ -1647,16 +1696,16 @@
    "group": "condition",
    "core": false,
    "label": "Damage to building B",
-   "text": "Building B lost about 5% of its floor area: about one and a half storeys are missing in the damaged section and one column is broken. According to D. Najdanović it is repairable.",
+   "text": "Building B lost about five per cent of its floor area (2009). According to D. Najdanović (2025), about one and a half storeys are missing in the hit section and one column is broken, but the building is mostly stable and the damage is repairable.",
    "value": null,
-   "asOf": "2009-03-23",
+   "asOf": "2009-03-23/2025-11-08",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": "D. Najdanović, Faculty of Civil Engineering, University of Belgrade",
-   "note": "The note marks the source as older than 18 months (state of 2009). Repairability is an expert assessment.",
+   "note": "The five per cent comes from Građevinarstvo/Blic (2009); the missing storeys, the broken column and repairability are Najdanović's statement to Forbes Srbija (2025). Repairability is an expert assessment.",
    "sources": [
     {
      "id": "gradjevinarstvo-2009-03-23-nebriga",
@@ -1664,6 +1713,13 @@
      "publisher": "Građevinarstvo.rs / Blic",
      "url": "https://www.gradjevinarstvo.rs/tekstovi/530/820/nebriga-nadleznih-odlaze-obnovu-generalstaba",
      "published": "2009-03-23"
+    },
+    {
+     "id": "forbes-2025-11-08-gf-dokument",
+     "title": "Otkrivamo dokument kojim su profesori Građevinskog fakulteta predložili kako da se sačuva Generalštab",
+     "publisher": "Forbes Srbija",
+     "url": "https://forbes.n1info.rs/biznis/propisi/otkrivamo-dokument-kojim-su-profesori-gradevinskog-fakulteta-predlozili-kako-da-se-sacuva-generalstab-obnova-moguca-i-nije-preskupa/",
+     "published": "2025-11-08"
     }
    ],
    "variants": [],
@@ -1675,23 +1731,23 @@
    "group": "condition",
    "core": false,
    "label": "Interventions after 1999",
-   "text": "In 2006 a technical review by M. Muravljov and D. Najdanović of the Faculty of Civil Engineering approved the IMS Institute's stabilisation designs. The entrance annex of building B was removed at the end of 2013 or in 2014. In 2015–2017 the central part of building A was demolished, new cast slabs were made towards Nemanjina and steel bracing was added. A reconstruction of A “in its original form”, announced in 2017, was not carried out.",
+   "text": "In May 2006 a technical review by M. Muravljov and D. Najdanović, former professors of the Faculty of Civil Engineering, gave a positive opinion on the IMS Institute's designs for removing the damaged parts. The entrance in front of building B was removed in 2013 (Forbes) or 2014 (Wikipedia). From late 2015 to 2017 the central part of building A was demolished, missing concrete elements towards Nemanjina were cast and steel bracing was fitted to the cantilevered bay above the street. A rebuilding of A to its original appearance was planned but not carried out.",
    "value": null,
    "asOf": "2006/2017",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The 2006 review is assigned to the 2009 Građevinarstvo article and the later works to the Wikipedia overview by topic only.",
+   "note": "The 2006 review and the 2015–2017 works: Forbes Srbija (2025). The 2014 annex removal and the plan to rebuild: Wikipedia. Casting and steel bracing (2015–2016): explanatory memorandum of the 2025 law proposal. The 2009 Građevinarstvo article does not mention the 2006 review and was removed from this claim.",
    "sources": [
     {
-     "id": "gradjevinarstvo-2009-03-23-nebriga",
-     "title": "Nebriga nadležnih odlaže obnovu Generalštaba (materials, damage, the “Sutjeska” reading)",
-     "publisher": "Građevinarstvo.rs / Blic",
-     "url": "https://www.gradjevinarstvo.rs/tekstovi/530/820/nebriga-nadleznih-odlaze-obnovu-generalstaba",
-     "published": "2009-03-23"
+     "id": "forbes-2025-11-08-gf-dokument",
+     "title": "Otkrivamo dokument kojim su profesori Građevinskog fakulteta predložili kako da se sačuva Generalštab",
+     "publisher": "Forbes Srbija",
+     "url": "https://forbes.n1info.rs/biznis/propisi/otkrivamo-dokument-kojim-su-profesori-gradevinskog-fakulteta-predlozili-kako-da-se-sacuva-generalstab-obnova-moguca-i-nije-preskupa/",
+     "published": "2025-11-08"
     },
     {
      "id": "wiki-en-general-staff",
@@ -1699,6 +1755,13 @@
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/General_Staff_Building,_Belgrade",
      "published": null
+    },
+    {
+     "id": "narodnaskupstina-2025-predlog-lex-specialis",
+     "title": "Predlog zakona o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske (with Obrazloženje)",
+     "publisher": "Narodna skupština Republike Srbije",
+     "url": "http://www.parlament.gov.rs/upload/archive/files/lat/pdf/predlozi_zakona/14_saziv/2148-25%20-%20LAT.pdf",
+     "published": "2025"
     }
    ],
    "variants": [],
@@ -1710,14 +1773,14 @@
    "group": "condition",
    "core": true,
    "label": "Condition",
-   "text": "Building A is a partly demolished ruin held by steel bracing. Building B is largely stable, with a damaged section towards Nemanjina. Since the army billboard was removed in December 2025 the ruin is fully exposed to view. In January 2026 the Ministry of Defence itself cited a risk of further collapse onto traffic and pedestrians.",
+   "text": "Building A is a partly demolished ruin; its cantilevered section above Nemanjina was held with steel bracing in 2015–2016. Building B is, according to D. Najdanović (2025), mostly stable. The army billboard along the façade was removed on 18 December 2025, and the President said it had hidden how much of the building was destroyed. In January 2026 the Ministry of Defence warned that further collapse could endanger traffic and the lives of passers-by.",
    "value": null,
    "asOf": "2026-01-29",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": "No source records any demolition after 2017; the note concludes that the complex was still standing on 2 December 2026.",
    "sources": [
@@ -1734,6 +1797,20 @@
      "publisher": "N1",
      "url": "https://n1info.rs/vesti/fotovideo-skinut-veliki-reklamni-pano-vojske-srbije-sa-zgrade-generalstaba/",
      "published": "2025-12"
+    },
+    {
+     "id": "forbes-2025-11-08-gf-dokument",
+     "title": "Otkrivamo dokument kojim su profesori Građevinskog fakulteta predložili kako da se sačuva Generalštab",
+     "publisher": "Forbes Srbija",
+     "url": "https://forbes.n1info.rs/biznis/propisi/otkrivamo-dokument-kojim-su-profesori-gradevinskog-fakulteta-predlozili-kako-da-se-sacuva-generalstab-obnova-moguca-i-nije-preskupa/",
+     "published": "2025-11-08"
+    },
+    {
+     "id": "narodnaskupstina-2025-predlog-lex-specialis",
+     "title": "Predlog zakona o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske (with Obrazloženje)",
+     "publisher": "Narodna skupština Republike Srbije",
+     "url": "http://www.parlament.gov.rs/upload/archive/files/lat/pdf/predlozi_zakona/14_saziv/2148-25%20-%20LAT.pdf",
+     "published": "2025"
     }
    ],
    "variants": [],
@@ -1832,17 +1909,24 @@
    "group": "dispute",
    "core": false,
    "label": "Legality of the delisting",
-   "text": "The professional staff of the Republic Institute and the legal NGO RERI call the 2024 delisting unlawful, because Article 61 of the heritage law allows only a property that has been “destroyed or has disappeared” to be removed from the register. At the same session the Government also changed the protection of the Kneza Miloša spatial ensemble.",
+   "text": "The professional staff of the Republic Institute (statement of 18 November 2024) say the Government grossly violated the Law on Cultural Heritage by deciding without the prior steps the law requires, and that the buildings do not meet Article 61, which covers a property that has been “destroyed or has disappeared”. RERI finds the delisting very probably unlawful. At the same session the Government also removed parcels 804/2 and 969/1 from the Kneza Miloša spatial cultural-historical ensemble.",
    "value": null,
-   "asOf": "2024-11-15",
+   "asOf": "2024-11-19",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": "RERI; professional staff of the Republic Institute for the Protection of Cultural Monuments",
-   "note": null,
+   "note": "RERI says “with a high degree of probability” unlawful and quotes the Institute's deputy director that no case on the change of status reached the Institute. The Kneza Miloša amendment is in the Danas text of the staff statement, not in RERI.",
    "sources": [
+    {
+     "id": "danas-2024-11-19-strucna-sluzba",
+     "title": "Otvara se pitanje nezaustavljivog bezvlašća: Stručna služba Republičkog zavoda za zaštitu spomenika kulture povodom odluke Vlade da ukine status kulturnog dobra Generalštabu",
+     "publisher": "Danas",
+     "url": "https://www.danas.rs/kultura/otvara-se-pitanje-nezaustavljivog-bezvlasca-strucna-sluzba-republickog-zavoda-za-zastitu-spomenika-kulture-povodom-odluke-vlade-da-ukine-status-kulturnog-dobra-generalstabu/",
+     "published": "2024-11-19"
+    },
     {
      "id": "reri-2024-brisanje",
      "title": "Ukidanje svojstva kulturnog dobra na zgradama Generalštaba i Ministarstva odbrane: opasan presedan i bezakonje",
@@ -1860,16 +1944,16 @@
    "group": "planning",
    "core": false,
    "label": "Special law",
-   "text": "On 7 November 2025 the National Assembly adopted, by 130 votes to 40, the “Law on special procedures for the realisation of the project of revitalisation and development of the location in Belgrade between Kneza Miloša, Masarikova, Birčaninova and Resavska streets”. It came into force on 8 November 2025; Article 9 declares the 2005 decision void. On 3 December 2025 an “authentic interpretation” extended the removal of protection to the whole surrounding zone.",
+   "text": "On 7 November 2025 the National Assembly adopted, with 130 of 171 deputies present in favour and 40 against, the “Law on special procedures for the realisation of the project of revitalisation and development of the location in Belgrade between Kneza Miloša, Masarikova, Birčaninova and Resavska streets”. It came into force the next day; the law ended the 2005 protection decision, and its Article 9 orders the heritage institute and the cadastre to delete the buildings from their registers within 15 days. On 3 December 2025 the Assembly adopted, 140 to 30, an “authentic interpretation” meant to lift also the 2020 protection of the Kneza Miloša area from the site.",
    "value": null,
    "asOf": "2025-12-03",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note cites the authentic interpretation through English Wikipedia, which in turn cites Danas and Forbes. Transparency Serbia called it “triple legal violence”.",
+   "note": "Vote and title: N1. Entry into force, Article 9 and the interpretation: 021.rs (3 December 2025). Transparency Serbia said the Assembly had declared an individual administrative act void and called the interpretation “triple legal violence” (021.rs, 21 November 2025). Opposition deputies said the interpretation reaches a much wider zone.",
    "sources": [
     {
      "id": "n1-2025-11-07-lex-specialis",
@@ -1877,6 +1961,20 @@
      "publisher": "N1",
      "url": "https://n1info.rs/vesti/usvojen-leks-specijalis-za-generalstab/",
      "published": "2025-11-07"
+    },
+    {
+     "id": "021-2025-12-03-tumacenje",
+     "title": "Skupština usvojila autentično tumačenje leks specijalisa za Generalštab",
+     "publisher": "021.rs",
+     "url": "https://www.021.rs/info/srbija/428497/skupstina-usvojila-autenticno-tumacenje-leks-specijalisa-za-generalstab",
+     "published": "2025-12-03"
+    },
+    {
+     "id": "021-2025-11-21-ts-tumacenje",
+     "title": "Autentično tumačenje zakona o Generalštabu: „Trostruko pravno nasilje“",
+     "publisher": "021.rs",
+     "url": "https://www.021.rs/info/srbija/427392/autenticno-tumacenje-zakona-o-generalstabu-trostruko-pravno-nasilje",
+     "published": "2025-11-21"
     },
     {
      "id": "wiki-en-general-staff",
@@ -1895,23 +1993,37 @@
    "group": "planning",
    "core": true,
    "label": "Planning framework",
-   "text": "The special law of November 2025, written for the investor's project, is still in force. The investor has left and the contract has been terminated; no new project has been announced.",
+   "text": "The special law of November 2025 is still in force: on 18–19 November 2026 the Student List and the student movement demanded that the new Assembly repeal it. The contract with the investor was terminated on 16 November 2026 with no mutual claims, and the ministry said it knew of no new partner or project.",
    "value": null,
-   "asOf": "2026-11",
+   "asOf": "2026-11-19",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "No detailed regulation plan for the block is mentioned in the research note.",
+   "note": "No opened source says in so many words that the law is in force; it follows from the demands for its repeal. No detailed regulation plan for the block is known. The date of the termination agreement is disputed (see dispute.contractTermination).",
    "sources": [
     {
-     "id": "n1-2025-11-07-lex-specialis",
-     "title": "Usvojen lex specialis za Generalštab",
-     "publisher": "N1",
-     "url": "https://n1info.rs/vesti/usvojen-leks-specijalis-za-generalstab/",
-     "published": "2025-11-07"
+     "id": "kurir-2026-11-18-van-snage",
+     "title": "Studentska lista traži da se leks specijalis za Generalštab stavi van snage",
+     "publisher": "Kurir",
+     "url": "https://www.kurir.rs/vesti/politika/10166297/studentska-lista-trazi-da-se-leks-specijalis-za-generalstab-stavi-van-snage",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "vreme-2026-11-19-studenti",
+     "title": "Generalštab: Studenti traže ukidanje leks specijalisa",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/drustvo/studenti-generalstab-ukidanje-leks-specijalisa-kusner/",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "insajder-2026-11-16-raskid",
+     "title": "Sofronijević za Insajder: Danas potpisan Ugovor o raskidu za Generalštab, ugovorne strane nemaju nikakva uzajamna potraživanja",
+     "publisher": "Insajder",
+     "url": "https://insajder.net/teme/sofronijevic-za-insajder-danas-potpisan-ugovor-o-raskidu-za-generalstab-ugovorne-strane-nemaju-nikakva-uzajamna-potrazivanja",
+     "published": "2026-11-16"
     },
     {
      "id": "vreme-en-2026-11-14-raskid",
@@ -1919,13 +2031,6 @@
      "publisher": "Vreme (English)",
      "url": "https://vreme.com/en/vesti/generalstab-raskid-ugovor-dzared-kusner-srbija-penali/",
      "published": "2026-11-14"
-    },
-    {
-     "id": "n1-2026-11-plan-studentske-liste",
-     "title": "Kandidatkinja Studentske liste Radonjić Živkov objašnjava kakav je plan buduće vlasti za Generalštab",
-     "publisher": "N1",
-     "url": "https://n1info.rs/vesti/kandidatkinja-studentske-liste-radonjic-zivkov-objasnjava-kakav-je-plan-buduce-vlasti-za-generalstab",
-     "published": "2026-11"
     }
    ],
    "variants": [],
@@ -1937,17 +2042,24 @@
    "group": "planning",
    "core": false,
    "label": "Intentions of the new majority",
-   "text": "The Student List says its priority is to repeal the special law urgently, restore protection and raise the complex to a cultural property of exceptional importance, then restore it, possibly for museum or cultural use. A request filed with the Constitutional Court almost two years earlier is still undecided.",
+   "text": "The Student List calls repealing the special law one of the first tasks of the new Assembly and wants full legal protection for the complex. Its candidate Estela Radonjić Živkov says restoring the monument status is urgent, a proposal to make it a cultural property of exceptional importance will follow, and restoration is possible; museum and other cultural uses are being considered. A Constitutional Court initiative filed almost two years earlier is still undecided.",
    "value": null,
-   "asOf": "2026-11",
+   "asOf": "2026-11-18",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": "Estela Radonjić Živkov, conservator, Student List",
-   "note": "A stated intention, not a decision. Confirmed means only that the statement was published.",
+   "note": "A stated intention, not a decision. The museum and cultural uses come from Kurir's sources close to the Student List, not from a direct quotation.",
    "sources": [
+    {
+     "id": "kurir-2026-11-18-van-snage",
+     "title": "Studentska lista traži da se leks specijalis za Generalštab stavi van snage",
+     "publisher": "Kurir",
+     "url": "https://www.kurir.rs/vesti/politika/10166297/studentska-lista-trazi-da-se-leks-specijalis-za-generalstab-stavi-van-snage",
+     "published": "2026-11-18"
+    },
     {
      "id": "n1-2026-11-plan-studentske-liste",
      "title": "Kandidatkinja Studentske liste Radonjić Živkov objašnjava kakav je plan buduće vlasti za Generalštab",
@@ -2012,16 +2124,16 @@
    "group": "planning",
    "core": false,
    "label": "Student competition, 2022",
-   "text": "A student competition of the Faculty of Architecture and SANU for the reconstruction announced its results on 17 May 2022. The proposed uses were administration, culture and communications, and a memorial.",
+   "text": "The Faculty of Architecture of the University of Belgrade and SANU, with BINA, held a student competition for an outline design for the reconstruction, asking for a concept for a new use of building A. The final results were scheduled for 17 May 2022.",
    "value": null,
-   "asOf": "2022-05-17",
+   "asOf": "2022-03-10/2022-05-17",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "The source is the competition announcement. The proposed uses (administration, culture and communications, a memorial) were not found in it and are left out.",
    "sources": [
     {
      "id": "gradnja-2022-konkurs",
@@ -2114,7 +2226,7 @@
    "group": "dispute",
    "core": true,
    "label": "Dispute",
-   "text": "Active and in court: criminal proceedings over the 2024 delisting continue before the Special Department of the Higher Court in Belgrade, and an initiative before the Constitutional Court is undecided. The investor contract has ended, but the protection has not been restored.",
+   "text": "Active and in court: the criminal case over the 2024 delisting is before the Special Department of the Higher Court in Belgrade (sixth hearing on 23 November 2026, next on 21 December), and a Constitutional Court initiative filed almost two years earlier is undecided. The investor contract has been terminated, but protection has not been restored.",
    "value": {
     "level": "in-court"
    },
@@ -2123,7 +2235,7 @@
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -2135,11 +2247,25 @@
      "published": "2026-11-23"
     },
     {
+     "id": "birn-2026-02-04-pocelo-sudjenje",
+     "title": "Počelo suđenje za Generalštab: Selaković negira krivicu",
+     "publisher": "BIRN Srbija",
+     "url": "https://birn.rs/pocelo-sudjenje-za-generalstab-selakovic-negira-krivicu/",
+     "published": "2026-02-04"
+    },
+    {
      "id": "n1-2026-11-plan-studentske-liste",
      "title": "Kandidatkinja Studentske liste Radonjić Živkov objašnjava kakav je plan buduće vlasti za Generalštab",
      "publisher": "N1",
      "url": "https://n1info.rs/vesti/kandidatkinja-studentske-liste-radonjic-zivkov-objasnjava-kakav-je-plan-buduce-vlasti-za-generalstab",
      "published": "2026-11"
+    },
+    {
+     "id": "vreme-2026-11-19-studenti",
+     "title": "Generalštab: Studenti traže ukidanje leks specijalisa",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/drustvo/studenti-generalstab-ukidanje-leks-specijalisa-kusner/",
+     "published": "2026-11-19"
     }
    ],
    "variants": [],
@@ -2151,16 +2277,16 @@
    "group": "dispute",
    "core": false,
    "label": "The 2024 investor contract",
-   "text": "Announced and then approved between March and May 2024: a contract with Atlantic Incubation Partners LLC, linked to Jared Kushner's Affinity Partners, for a 99-year lease without a fee. The State undertook to remove the protection and demolish the buildings by May 2026, or pay damages of up to €50 million.",
+   "text": "In March 2024 plans were reported to lease the complex for 99 years to Atlantic Incubation Partners LLC, linked to Jared Kushner (whose Affinity Partners later withdrew); the contract was signed in May 2024 after Government approval. Serbia undertook to remove the protection, demolish the buildings at its own expense and cede the land free of charge for 99 years by May 2026, or face compensation of up to €50 million.",
    "value": null,
    "asOf": "2024-03/2024-05",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note marks the terms as confirmed by two or more sources, without naming them.",
+   "note": "Terms and deadline: Vreme (English, 2026). March 2024 and the 99-year lease: Wikipedia. Affinity Partners: Radio Slobodna Evropa (2025).",
    "sources": [
     {
      "id": "wiki-en-general-staff",
@@ -2175,6 +2301,13 @@
      "publisher": "Vreme (English)",
      "url": "https://vreme.com/en/vesti/generalstab-raskid-ugovor-dzared-kusner-srbija-penali/",
      "published": "2026-11-14"
+    },
+    {
+     "id": "rse-2025-12-22-sta-dalje",
+     "title": "Šta dalje sa Generalštabom",
+     "publisher": "Radio Slobodna Evropa",
+     "url": "https://www.slobodnaevropa.org/a/generalstab-srbija-plan/33630192.html",
+     "published": "2025-12-22"
     }
    ],
    "variants": [],
@@ -2221,17 +2354,24 @@
    "group": "dispute",
    "core": false,
    "label": "Criminal case",
-   "text": "On 13–14 May 2025 the Prosecutor's Office for Organised Crime detained Goran Vasić, acting director of the Republic Institute, on suspicion of forging the proposal to end the monument status without the conservators; the prosecution said he admitted it. On 15 December 2025 it filed an indictment proposal against minister of culture Nikola Selaković, Slavica Jelača, Vasić and Aleksandar Ivanović. At the sixth hearing, on 23 November 2026, all the accused denied the charges, Vasić included; the next hearing is on 21 December 2026.",
+   "text": "After searches on 12 May 2025 the Prosecutor's Office for Organised Crime arrested Goran Vasić, acting director of the Republic Institute, on suspicion of forging the proposal to end the monument status, which according to the prosecution was drawn up without the Institute's conservators; after questioning on 14 May the prosecution said he admitted it. On 15 December 2025 it filed an indictment proposal against Nikola Selaković, Slavica Jelača, Vasić and Aleksandar Ivanović. Before the Special Department of the Higher Court all four pleaded not guilty and Vasić denied having confessed; the sixth hearing was on 23 November 2026 and the next is on 21 December 2026.",
    "value": null,
    "asOf": "2026-11-23",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "Aleksandar Vučić said in May 2025 that there was “no forgery”. All named persons are accused, not convicted.",
+   "note": "All named persons are accused, not convicted. Aleksandar Vučić's May 2025 remark that there was “no forgery” was not checked in this pass.",
    "sources": [
+    {
+     "id": "nedeljnik-2025-05-13-hapsenje-vasic",
+     "title": "Uhapšen direktor Zavoda za zaštitu kulturnih spomenika: Osumnjičen da je falsifikovao dokument na osnovu kojeg je Generalštab skinut sa liste zaštićenih objekata",
+     "publisher": "Nedeljnik",
+     "url": "https://www.nedeljnik.rs/uhapsen-direktor-zavoda-za-zastitu-kulturnih-spomenika-osumnjicen-da-je-falsifikovao-dokument-na-osnovu-kojeg-je-generalstab-skinut-sa-liste-zasticenih-objekata/",
+     "published": "2025-05-13"
+    },
     {
      "id": "n1-2025-05-14-vasic",
      "title": "Završeno saslušanje Gorana Vasića u TOK (Vasić admitted, according to the prosecution)",
@@ -2240,11 +2380,18 @@
      "published": "2025-05-14"
     },
     {
-     "id": "rse-2025-12-22-sta-dalje",
-     "title": "Šta dalje sa Generalštabom",
-     "publisher": "Radio Slobodna Evropa",
-     "url": "https://www.slobodnaevropa.org/a/generalstab-srbija-plan/33630192.html",
-     "published": "2025-12-22"
+     "id": "birn-2026-02-04-pocelo-sudjenje",
+     "title": "Počelo suđenje za Generalštab: Selaković negira krivicu",
+     "publisher": "BIRN Srbija",
+     "url": "https://birn.rs/pocelo-sudjenje-za-generalstab-selakovic-negira-krivicu/",
+     "published": "2026-02-04"
+    },
+    {
+     "id": "birn-2026-06-10-odbrana",
+     "title": "Suđenje za Generalštab: Jelača i Vasić izneli odbranu",
+     "publisher": "BIRN Srbija",
+     "url": "https://birn.rs/generalstab-sudjenje-jelaca-vasic-odbrana",
+     "published": "2026-06-10"
     },
     {
      "id": "srpske-2026-11-23-rociste",
@@ -2365,17 +2512,31 @@
    "group": "context",
    "core": false,
    "label": "Europa Nostra 7 Most Endangered",
-   "text": "Europa Nostra Serbia nominated the complex in October 2024. On 18 March 2025 it was placed on the final list of the Europa Nostra and EIB Institute 7 Most Endangered programme for 2025, and an expert mission visited Belgrade on 23–27 June 2025.",
+   "text": "Europa Nostra Serbia nominated the complex (reported on 5 November 2024). On 18 March 2025 Europa Nostra and the EIB Institute named it one of Europe's 7 Most Endangered heritage sites for 2025, and a mission visited Belgrade on 23–27 June 2025.",
    "value": null,
    "asOf": "2025-06-27",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
+    {
+     "id": "vreme-en-2024-11-05-nominacija",
+     "title": "The General Staff is a candidate for the \"7 Most Threatened\" program of Europa Nostra",
+     "publisher": "Vreme (English)",
+     "url": "https://vreme.com/en/kultura/generalstab-je-kandidat-za-program-7-najugrozenijih-evrope-nostre/",
+     "published": "2024-11-05"
+    },
+    {
+     "id": "europanostra-2025-03-18-lista",
+     "title": "Europa Nostra and EIB Institute announce Europe’s 7 Most Endangered Heritage Sites for 2025",
+     "publisher": "Europa Nostra",
+     "url": "https://www.europanostra.org/europa-nostra-and-eib-institute-announce-europe-7-most-endangered-heritage-sites-for-2025/",
+     "published": "2025-03-18"
+    },
     {
      "id": "7me-2025-03-18-generalstab",
      "title": "7 Most Endangered 2025: Generalštab modernist complex in Belgrade, Serbia",
@@ -2400,14 +2561,14 @@
    "group": "context",
    "core": false,
    "label": "Change of majority",
-   "text": "In the parliamentary elections of 25 October 2026 the Student List won 140 of 250 seats and United Serbia 103. The Assembly was constituted on 17 November 2026; a new government had not yet been elected, with a 90-day deadline.",
+   "text": "In the parliamentary elections of 25 October 2026 the Student List won 140 of 250 seats and “Aleksandar Vučić – United Serbia” 103. On 17 November 2026 the mandates of all 250 deputies were verified and the Assembly was constituted, which started the 90-day deadline for forming a new government.",
    "value": null,
    "asOf": "2026-11-17",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -2417,6 +2578,13 @@
      "publisher": "CRTA",
      "url": "https://crta.plus/sr/updates/konacni-rezultati-parlamentarnih-izbora-2026/",
      "published": "2026-11"
+    },
+    {
+     "id": "b92-2026-11-22-konstitutivna",
+     "title": "Nastavak konstitutivne sednice Skupštine Srbije u utorak od 10 časova",
+     "publisher": "B92",
+     "url": "https://www.b92.net/info/politika/287175/nastavak-konstitutivne-sednice-skupstine-srbije-u-utorak-od-10-casova/vest",
+     "published": "2026-11-22"
     }
    ],
    "variants": [],
@@ -2505,14 +2673,14 @@
    "group": "access",
    "core": false,
    "label": "Photography",
-   "text": "In 2025 a soldier interrupted a Nova.rs news crew filming the building.",
+   "text": "In May 2025 a member of the Serbian Army approached a Nova.rs crew photographing the building and forbade further filming.",
    "value": null,
-   "asOf": "2025",
+   "asOf": "2025-05-18",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -2622,7 +2790,7 @@
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -2761,22 +2929,36 @@
    "group": "origin",
    "core": true,
    "label": "Authors",
-   "text": "The competition was won by Vladeta Maksimović and Milorad Pantović; the city wanted a more modern expression, and Pantović was given a free hand. The structure was designed by Branko Žeželj and Milan Krstić of the IMS Institute, and Olga Divac led the construction.",
+   "text": "The 1953 competition was won by Vladeta Maksimović and Milorad Pantović; in the executed design Pantović appears as sole author, with a substantially changed scheme. Olga Divac, who led the company “Belgrade Fair in Construction”, gave him a free hand; the engineers Branko Žeželj (structure, at the IMS Institute) and Milan Krstić joined the design and construction team.",
    "value": null,
    "asOf": "1954/1957",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The guide text names only Pantović, Žeželj and Krstić. Maksimović and Olga Divac appear only in the research note.",
+   "note": "The earlier text said the city wanted a more modern expression; Gradnja.rs (24 Feb 2023) says only that the competition was for a new, larger and more modern complex and does not explain why the design changed, so that part was dropped. Žeželj at IMS is from the Guinness entry; a tie of Krstić to IMS was not found. A Danas column (not opened) reportedly lists Krstić among the winning architects.",
    "sources": [
     {
-     "id": "wiki-en-hall-1",
-     "title": "Belgrade Fair – Hall 1",
+     "id": "wiki-en-belgrade-fair",
+     "title": "Belgrade Fair",
      "publisher": "Wikipedia (English)",
-     "url": "https://en.wikipedia.org/wiki/Belgrade_Fair_%E2%80%93_Hall_1",
+     "url": "https://en.wikipedia.org/wiki/Belgrade_Fair",
+     "published": null
+    },
+    {
+     "id": "gradnja-2023-02-24-rusenje",
+     "title": "Rušenje Sajma: Provokacija ili neprijatna realnost?",
+     "publisher": "Gradnja.rs",
+     "url": "https://www.gradnja.rs/rusenje-beogradski-sajam-beograd-na-vodi/",
+     "published": "2023-02-24"
+    },
+    {
+     "id": "guinness-dome-record",
+     "title": "Largest prestressed concrete dome",
+     "publisher": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/world-records/404505-largest-prestressed-concrete-dome",
      "published": null
     }
    ],
@@ -2789,16 +2971,16 @@
    "group": "origin",
    "core": true,
    "label": "Original purpose",
-   "text": "The main exhibition hall of the new Belgrade Fair on the right bank of the Sava. With Halls 2 and 3 it formed the first phase of 1957, the trio of “three domes”.",
+   "text": "The main hall of the new Belgrade Fair on the right bank of the Sava, a complex of three large domes (Halls 1, 2 and 3) and a dozen smaller halls; the first exhibition opened on 23 August 1957.",
    "value": null,
    "asOf": "1957",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The trio of Halls 1, 2 and 3 is marked as verified in the research note, but the source was not recorded.",
+   "note": "“Main hall” is from Gradnja.rs (“glavnu halu 1”); the three domes, the right bank and the opening date are from English Wikipedia. The earlier wording “first phase of 1957” is not stated in either source and was dropped; Hall 4 was added later (Gradnja.rs).",
    "sources": [
     {
      "id": "wiki-en-belgrade-fair",
@@ -2806,6 +2988,13 @@
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Belgrade_Fair",
      "published": null
+    },
+    {
+     "id": "gradnja-2023-02-24-rusenje",
+     "title": "Rušenje Sajma: Provokacija ili neprijatna realnost?",
+     "publisher": "Gradnja.rs",
+     "url": "https://www.gradnja.rs/rusenje-beogradski-sajam-beograd-na-vodi/",
+     "published": "2023-02-24"
     }
    ],
    "variants": [],
@@ -2995,16 +3184,16 @@
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": "The 70th Book Fair is announced for Surčin; the source of that announcement was not recorded.",
    "sources": [
     {
-     "id": "sajam-calendar-2026",
-     "title": "Calendar 2026",
+     "id": "sajam-2026-10-23-sajam-knjiga",
+     "title": "Počeo 69. Međunarodni beogradski sajam knjiga",
      "publisher": "Belgrade Fair",
-     "url": "https://sajam.rs/en/calendar-2026/",
-     "published": null
+     "url": "https://sajam.rs/en/the-69th-international-belgrade-book-fair-commences/",
+     "published": "2026-10-23"
     }
    ],
    "variants": [],
@@ -3016,16 +3205,16 @@
    "group": "use",
    "core": false,
    "label": "Events on 2 December 2026",
-   "text": "On 2 December 2026 Hall 1 has no event. The Water Fair and Forum (Sajam/Forum Voda) runs in Hall 3 from 2 to 4 December. The next programme, the New Year Fair of 11–30 December, has no hall announced yet.",
+   "text": "On 2 December 2026 the only event in the Belgrade Fair calendar is the Water Exhibition and Forum (Sajam/Forum Voda), in Hall 3 from 2 to 4 December. The 64th New Year Fair runs in Hall 1 from 11 to 30 December 2026.",
    "value": null,
    "asOf": "2026-12-02",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note confirms the hall of the Water Fair; its entry conditions (free for professionals with registration) are unconfirmed.",
+   "note": "The old text said the New Year Fair had no hall announced; its page on sajam.rs names Hall 1. That Hall 1 is unused on 2 December is read from the calendar, which lists no other event that day. Entry conditions of the Water Fair are not given on its site.",
    "sources": [
     {
      "id": "sajamvoda-2026",
@@ -3040,6 +3229,13 @@
      "publisher": "Belgrade Fair",
      "url": "https://sajam.rs/en/calendar-2026/",
      "published": null
+    },
+    {
+     "id": "sajam-2026-novogodisnji-sajam",
+     "title": "64th New Year’s Fair",
+     "publisher": "Belgrade Fair",
+     "url": "https://sajam.rs/en/calendar-2026/new-years-fair/",
+     "published": null
     }
    ],
    "variants": [],
@@ -3051,16 +3247,16 @@
    "group": "planning",
    "core": true,
    "label": "Plan in force",
-   "text": "By a Government decree of 6 October 2025 (Official Gazette 86/2025) the Belgrade Waterfront area grew from 177 to 329 ha, taking in the Fair, the Terazije terrace and the left bank. After the public review, Halls 1, 2 and 3 and the administration building are to be kept, with public uses (education, health, social care, culture). Other halls, including Hall 4, are not on the list of buildings kept.",
+   "text": "By an amending decree published in the Official Gazette on 6 October 2025, the Belgrade Waterfront plan area grew from 177.27 to 328.96 ha, taking in the Fair, the Terazije terrace park, Čukarički rukavac and the Topčider river corridor on the right bank, and part of the left bank. Hall 1 becomes a cultural building as a protected property; Halls 2 and 3, kept after the review of the draft, form with it and the administration building the core complex, of public use (education, health, social care, culture).",
    "value": null,
    "asOf": "2025-10-08",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The decree itself was not read. Its review was announced after the elections of October 2026; see planning.politicalReview.",
+   "note": "The decree itself was not read. The gazette issue 86/2025 appears only in the index of the state legal information system (the page renders by script and could not be read), so it is left out of the text. The Beta report does not mention Hall 4 or list buildings to be demolished, so the earlier sentence about Hall 4 was dropped. Its review was announced after the elections of October 2026; see planning.politicalReview.",
    "sources": [
     {
      "id": "beta-2025-10-08-uredba",
@@ -3079,16 +3275,16 @@
    "group": "planning",
    "core": false,
    "label": "Opera concept",
-   "text": "A concept by WilkinsonEyre, published in August 2024 without a competition, would place a “box in a box” in Hall 1. In February 2026 Belgrade Waterfront announced opera, theatre and ballet, and cabaret stages with a food hall, under the name “Belgrade Waterfront Marina”; in August 2026 the minister of culture called Hall 1 “the home of Serbian opera”, with a new square, an underground garage and a marina of 117 berths.",
+   "text": "A concept by WilkinsonEyre, published in August 2024 with no trace of a public competition, would place a “box in a box” in Hall 1: an opera, a lyric theatre and a black box, with markets on the ground floor and park space. In February 2026 Belgrade Waterfront announced opera, theatre and ballet, and cabaret stages, with a food hall on the cabaret roof, in a new quarter named “Belgrade Waterfront Marina”. On 31 August 2026 the minister of culture said Hall 1 would be “the home of Serbian opera”; on 11 September 2026 the deputy director of Belgrade Waterfront announced a new square, an underground garage and a marina of 117 berths.",
    "value": null,
    "asOf": "2026-09-11",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
-   "attributedTo": "WilkinsonEyre; Belgrade Waterfront; Nikola Selaković, minister of culture",
-   "note": "This is a concept and a set of announcements, not a project. The note describes the 2024 concept as lyric theatre, opera and a black box, with a market on the ground floor and a park by the Sava; the 2026 announcements speak of opera, theatre/ballet and cabaret.",
+   "basis": "cited",
+   "attributedTo": "WilkinsonEyre; Belgrade Waterfront (Aleksandar Trifunović, deputy director); Nikola Selaković, minister of culture",
+   "note": "This is a concept and a set of announcements, not a project. The earlier text gave the square, garage and marina to the minister; RTS of 11 Sep 2026 gives them to Trifunović. The competition Belgrade Waterfront announced in February 2026 is for Halls 2 and 3 only. Domus (15 Sep 2024) returned 403 and was dropped from this claim.",
    "sources": [
     {
      "id": "archdaily-2024-08-29-wilkinsoneyre",
@@ -3098,11 +3294,11 @@
      "published": "2024-08-29"
     },
     {
-     "id": "domus-2024-09-15-wilkinsoneyre",
-     "title": "Renovation of a constructivist pavilion in Belgrade, WilkinsonEyre",
-     "publisher": "Domus",
-     "url": "https://www.domusweb.it/en/sustainable-cities/gallery/2024/09/15/renovation-constructivist-pavilion-belgrade-wilkinsoneyre.html",
-     "published": "2024-09-15"
+     "id": "vreme-2024-09-16-wilkinsoneyre",
+     "title": "Zašto Halu 1 Beogradskog sajma projektuje britanska firma",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/mozaik/zasto-halu-1-beogradskog-sajma-projektuje-britanska-firma/",
+     "published": "2024-09-16"
     },
     {
      "id": "danas-2026-02-02-konkurs",
@@ -3124,6 +3320,13 @@
      "publisher": "RTS",
      "url": "https://www.rts.rs/vesti/drustvo/6030212/beogradski-sajam-opera-hala-1-nikola-selakovic-arheoloski-muzej.html",
      "published": "2026-08-31"
+    },
+    {
+     "id": "rts-2026-09-11-dom-opere",
+     "title": "Hala 1 Beogradskog sajma postaje Dom srpske opere",
+     "publisher": "RTS",
+     "url": "https://www.rts.rs/vesti/drustvo/6037990/beogradski-sajam-hala-1-opera-beograd-na-vodi.html",
+     "published": "2026-09-11"
     },
     {
      "id": "naslovi-2026-09-11-rts",
@@ -3162,16 +3365,16 @@
    "group": "planning",
    "core": false,
    "label": "Move of the Fair to Surčin",
-   "text": "After EXPO 2027 at Surčin (15 May–15 August 2027), its zone of international participants is meant to become the new Belgrade Fair, with seven halls: six of 90 × 130 m and 10 m high, and a universal hall of 90 × 140 m. The Fair would operate there from 2028.",
+   "text": "After EXPO 2027 at Surčin (15 May–15 August 2027), its zone of international participants is meant to become the new Belgrade Fair, with seven halls joined by annexes: six of 90 × 130 m and 10 m high, and a universal hall of 90 × 140 m and 13 m high. The Fair would operate there from 2028.",
    "value": null,
    "asOf": "2026",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": "D. Jerinić, director of EXPO 2027",
-   "note": "The note adds that a feasibility study puts the payback at no less than 27.4 years; the source of that figure was not recorded.",
+   "note": "The N1 interview with Danilo Jerinić is of 6 August 2025 (seven halls, from 2028); the hall sizes are from Kurir (21 Jan 2026), the zone and dates from Exponews (23 Oct 2026). A Kurir piece of 5 Dec 2025 says the new fair would be ready in 2027. The feasibility-study payback of no less than 27.4 years was not checked.",
    "sources": [
     {
      "id": "n1-2026-expo-surcin",
@@ -3179,6 +3382,20 @@
      "publisher": "N1",
      "url": "https://n1info.rs/biznis/direktor-expo-2027-beogradski-sajam-od-2028-nastavlja-poslovanje-u-sedam-novih-hala-u-surcinu/",
      "published": "2026"
+    },
+    {
+     "id": "kurir-2026-01-21-expo-hale",
+     "title": "Ovo Srbija nikada nije imala: Najveći projekat u istoriji koji pomera granice – EXPO je ekonomska prekretnica za našu zemlju",
+     "publisher": "Kurir",
+     "url": "https://biznis.kurir.rs/info-biz/9890268/expo-2027-u-beogradu-ekonomska-prekretnica-za-srbiju",
+     "published": "2026-01-21"
+    },
+    {
+     "id": "exponews-2026-10-23-expo",
+     "title": "EXPO 2027 Beograd: datumi, lokacija i ulaznice",
+     "publisher": "Exponews",
+     "url": "https://exponews.rs/sr/expo-beograd-datumi-lokacija-ulaznice-ocekivati",
+     "published": "2026-10-23"
     }
    ],
    "variants": [],
@@ -3217,7 +3434,7 @@
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": "Student List; Zoran Đajić",
    "note": "The composition and decisions of the new government were not checked.",
    "sources": [
@@ -3252,7 +3469,7 @@
    "group": "condition",
    "core": true,
    "label": "Condition",
-   "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.",
+   "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 1 (dangerous) to 6 (good), “less damaged”: damaged concrete cover down to the cables and reinforcement, inadequate fire resistance of the whole ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a main column footing, and radial cracks through the full depth of the ground-floor slab. Of the main V-columns, settlement has stabilised at seven and still grows at one; five have settled no more than 25 mm, one tends to stop at about 50 mm, and one, at 83 mm, shows no sign of stopping.",
    "value": {
     "grade": 4,
     "scale": 6,
@@ -3264,9 +3481,9 @@
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note names the IMS study of 2023 (Ivanković, Aranđelović, Petrović); the Gradnja report of 13 September 2023 in the source list covers it. Carbonation depth was also assessed. The force measured in the ring cables (tensofrequency meter) was about 20% above the design value. The recommendation was monitoring, without urgent repair. No newer survey was found. The settlement counts (7 + 5 + 1 + 1) add up to 14 columns, while the note elsewhere gives twelve main V-columns; neither input explains the difference.",
+   "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found.",
    "sources": [
     {
      "id": "gradnja-2023-09-13-ims",
@@ -3285,16 +3502,16 @@
    "group": "condition",
    "core": false,
    "label": "Condition of Halls 2 and 3",
-   "text": "In the same IMS assessment of 2023, Hall 2 was rated 4 of 6 and Hall 3 3 of 6, with radial cracks of about 1 mm in the ring beams.",
+   "text": "In the same IMS assessment of 2023, Hall 2 was rated 4 of 6, with damage of minor extent; Hall 3 was rated 3 of 6, with radial cracks about 1 mm wide on the underside of the circular ring slabs, between the middle and outer beams.",
    "value": null,
    "asOf": "2023-09-13",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The dimensions and structural data of Halls 2 and 3 were not checked. The guide text calls them “the two smaller domes”; the research note does not give their size.",
+   "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked.",
    "sources": [
     {
      "id": "gradnja-2023-09-13-ims",
@@ -4112,16 +4329,16 @@
    "group": "origin",
    "core": true,
    "label": "Original purpose",
-   "text": "A racecourse for the riders' association Dunavsko kolo jahača “Knez Mihailo” (founded 1890), succeeding earlier racecourses: races on the modern model from 1842 (organised by the British consul Hodges), a first racecourse between today's Bulevar kralja Aleksandra and Kraljice Marije streets with first races on 14 April 1863, under Prince Mihailo, then Bara Venecija and Banjica (until 1906).",
+   "text": "Built as a permanent racecourse for the riders' association Dunavsko kolo jahača “Knez Mihailo” (founded 1890), whose member Vladislav Ribnikar pressed for it. Earlier: races on the West European model from 1842, organised by the former British consul George Lloyd Hodges; a first racecourse of 1863 between today's Bulevar kralja Aleksandra and Kraljice Marije streets, where Prince Mihailo and the government organised the first gallop races on 14 April 1863; later Bara Venecija and Banjica.",
    "value": null,
    "asOf": "1842/1914",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. Sources differ on the moves: Danas (2018) says the 1863 course stayed until 1906 and then moved to Bara Venecija and Banjica; the operator ties the move to Bara Venecija to the club's founding in 1890 and the move to Banjica to a season later. English Wikipedia names Marinkova Bara from the 1890s and dates regular annual races from 1862.",
    "sources": [
     {
      "id": "hipodrom-istorijat",
@@ -4154,16 +4371,16 @@
    "group": "origin",
    "core": false,
    "label": "The land at Careva ćuprija",
-   "text": "In 1912 the Ministry of National Economy, under minister Jaša Prodanović, allocated the land to the riders' association on the initiative of Vladislav Ribnikar, founder of Politika. Sima Lozanić disputed the allocation, wanting the Topčider valley for the experimental fields of the Faculty of Agriculture. A royal decree of 15 November 1920 (Službene novine 272/1921) then gave the land to the association for 75 years without rent, and a decree of 1934 renewed the lease for 75 years at 1 dinar a year.",
+   "text": "In 1912 the Ministry of National Economy, under minister Jaša Prodanović, ceded the land at Careva ćuprija to the riders' association; Vladislav Ribnikar, founder of Politika, had pressed for a permanent racecourse. Ribnikar argued over the land with Sima Lozanić, dean of the Faculty of Agriculture, who wanted the whole Topčider valley for the faculty's experimental needs. A decree of King Aleksandar of 15 November 1920 gave the state land to the association rent-free for 75 years, and a decree of the Council of Ministers of 3 September 1934 leased it for 75 years at 1 dinar a year.",
    "value": null,
    "asOf": "1912/1934",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. The gazette reference “Službene novine 272/1921” was not found in any opened source and was dropped. Serbo-Croatian Wikipedia gives the 1920 lease as 100 years; Politika (2017), English Wikipedia and Belgrade Beat give 75 years. The 1934 decree is stated only by Serbo-Croatian Wikipedia.",
    "sources": [
     {
      "id": "hipodrom-istorijat",
@@ -4178,6 +4395,27 @@
      "publisher": "Danas",
      "url": "https://www.danas.rs/beograd/hipodrom-duga-istorija-konjickih-trka/",
      "published": "2018-02-25"
+    },
+    {
+     "id": "belgradebeat-hipodrom",
+     "title": "Znamenitosti Beograda: Hipodrom Beograd",
+     "publisher": "Belgrade Beat",
+     "url": "https://belgrade-beat.rs/lat/znamenitosti/hipodrom-beograd",
+     "published": null
+    },
+    {
+     "id": "politika-2017-04-08-trka-zasad-nema",
+     "title": "Trka zasad nema, Hipodrom ostaje na Carevoj ćupriji",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/377972",
+     "published": "2017-04-08"
+    },
+    {
+     "id": "wiki-sh-hipodrom-beograd",
+     "title": "Hipodrom Beograd",
+     "publisher": "Wikipedia (Serbo-Croatian)",
+     "url": "https://sh.wikipedia.org/wiki/Hipodrom_Beograd",
+     "published": null
     }
    ],
    "variants": [],
@@ -4189,7 +4427,7 @@
    "group": "protection",
    "core": true,
    "label": "Protection",
-   "text": "The Hippodrome lies inside the Topčider spatial cultural-historical ensemble, a cultural property of exceptional importance (Službeni glasnik SRS 47/87, institute code PKIC016). The reasons for protection list “the Hippodrome with the old grandstand and the monument to Vladislav Ribnikar”.",
+   "text": "The Hippodrome lies inside the Topčider spatial cultural-historical ensemble, a cultural property of exceptional importance (Službeni glasnik SRS 47/87; register code PKIC 16). The listed features of the ensemble include “the Hippodrome with the old grandstand and the monument to Vladislav Ribnikar”.",
    "value": {
     "level": "within-ensemble",
     "since": "1987"
@@ -4199,9 +4437,9 @@
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The research note names a blog (a secondary source) as the basis; the primary text of the 1987 decision was not seen. The kultura.rs entry is assigned by topic.",
+   "note": "Checked 2026-12-02. The blog (a secondary source) quotes the decision's list of features, including “Sportski objekti: Hipodrom sa starom tribinom i spomenikom Vladislavu Ribnikaru”; the register code comes from the Serbian Wikipedia list. The primary text of the 1987 decision was not seen; kultura.rs refused the connection and was dropped from this claim.",
    "sources": [
     {
      "id": "markomilpopovic-2026-02-topcider",
@@ -4211,10 +4449,10 @@
      "published": "2026-02"
     },
     {
-     "id": "kultura-rs-topcider",
-     "title": "Prostorna kulturno-istorijska celina Topčider",
-     "publisher": "kultura.rs",
-     "url": "https://kultura.rs/objekat/2121",
+     "id": "wiki-sr-pkic-izuzetni",
+     "title": "Prostorno kulturno-istorijske celine od izuzetnog značaja",
+     "publisher": "Wikipedia (Serbian)",
+     "url": "https://sr.wikipedia.org/sr-el/Prostorno_kulturno-istorijske_celine_od_izuzetnog_značaja",
      "published": null
     }
    ],
@@ -4255,20 +4493,20 @@
    "group": "ownership",
    "core": true,
    "label": "Owner",
-   "text": "The land belongs to the City of Belgrade, which is also the founder and owner of the public company JP “Hipodrom Beograd” that runs the site.",
+   "text": "The City of Belgrade owns the land and is the founder and owner of the public company JP “Hipodrom Beograd”, a city company since February 2008. Politika (2017) calls the City the owner of the land in Paštrovićeva street “since last year”, i.e. 2016.",
    "value": {
     "name": "City of Belgrade",
     "kind": "city",
-    "since": null
+    "since": "2016"
    },
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The date from which the City holds the land is not given. No land-register entry was read.",
+   "note": "Checked 2026-12-02. The operator's site states only that the company has been owned by the City since February 2008. Vreme (2007) already treats the land as the City's (city attorney's suit to return the land to its owner). “Since 2016” rests on one Politika sentence; no land-register entry was read.",
    "sources": [
     {
      "id": "hipodrom-istorijat",
@@ -4276,6 +4514,20 @@
      "publisher": "JP Hipodrom Beograd",
      "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
      "published": null
+    },
+    {
+     "id": "politika-2017-04-08-trka-zasad-nema",
+     "title": "Trka zasad nema, Hipodrom ostaje na Carevoj ćupriji",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/377972",
+     "published": "2017-04-08"
+    },
+    {
+     "id": "vreme-2007-03-22-grad-konja",
+     "title": "I grad konja za trku ima",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/vreme/i-grad-konja-za-trku-ima/",
+     "published": "2007-03-22"
     }
    ],
    "variants": [],
@@ -4287,23 +4539,30 @@
    "group": "ownership",
    "core": false,
    "label": "Ownership and tenure after 1945",
-   "text": "Nationalised in 1948/49 and made a state enterprise. From 1980 part of the City Institute for Physical Culture. In 1988 the City gave the land for 30 years to the socially owned enterprise DP “Hipodrom Beograd”; the contract expired in 2018.",
+   "text": "The Hippodrome became a state enterprise in 1948 (nationalisation in 1949 by other sources). From 1980 it was part of the City Institute for Physical Culture. In 1988 the City Assembly leased the land for 30 years to the socially owned enterprise “Hipodrom Beograd”; the contract expired in spring 2018.",
    "value": null,
    "asOf": "1948/2018",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. Danas (2018) gives 1948, 1980 (Gradski zavod za fizičku kulturu) and the 1988 lease; Politika (2014) calls the 1980 body Gradski centar za fizičku kulturu. Politika (2018) and English Wikipedia (1949, contract of 1988 for 30 years, expiring 2018) confirm the rest; English Wikipedia and N1 (2017) describe the 1988 contract as one with a French partner.",
    "sources": [
     {
-     "id": "hipodrom-istorijat",
-     "title": "Istorijat",
-     "publisher": "JP Hipodrom Beograd",
-     "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
-     "published": null
+     "id": "danas-2018-02-25-istorija",
+     "title": "Hipodrom: Duga istorija konjičkih trka",
+     "publisher": "Danas",
+     "url": "https://www.danas.rs/beograd/hipodrom-duga-istorija-konjickih-trka/",
+     "published": "2018-02-25"
+    },
+    {
+     "id": "politika-2018-protest",
+     "title": "Protest za spas hipodroma",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/398725",
+     "published": "2018"
     },
     {
      "id": "wiki-en-belgrade-hippodrome",
@@ -4322,17 +4581,31 @@
    "group": "use",
    "core": true,
    "label": "In use",
-   "text": "The racecourse works. In 2026 the public company and the Serbian Gallop Federation ran four race days with free entry: 26 April (opening, Ribnikar Memorial), 24 May, 27 September and 18 October (closing). On 5 September 2026 the grounds hosted an obstacle (OCR) race. There is no decision to relocate.",
+   "text": "The racecourse works. The 2026 season had six gallop race days: 26 April, 24 May, 14 June, 12 July, 27 September and 18 October. The opening day, run with the Serbian Gallop Federation, had a main race dedicated to Vladislav Ribnikar; entry was free at the opening and closing days. On 5 September 2026 the grounds hosted an obstacle (OCR) race.",
    "value": null,
    "asOf": "2026-10-18",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note marks “there is no decision to relocate” as [P/I].",
+   "note": "Checked 2026-12-02. The earlier text gave four race days; the operator's calendar lists six. The Kurir link returned 404 and was dropped. The beograd.rs item a116225 is titled “Hipodrom Beograd zatvara galopsku sezonu 2026” (15 October 2026). The earlier sentence “there is no decision to relocate” ([P/I] in the note) has no 2026 source and was removed.",
    "sources": [
+    {
+     "id": "hipodrom-sezona-2026",
+     "title": "Sezona 2026",
+     "publisher": "JP Hipodrom Beograd",
+     "url": "https://www.hipodrombeograd.rs/trke/sezona-2026",
+     "published": null
+    },
+    {
+     "id": "beograd-2026-04-23-otvaranje",
+     "title": "Otvaranje galopske sezone na hipodromu",
+     "publisher": "Grad Beograd (beograd.rs)",
+     "url": "https://www.beograd.rs/lat/beoinfo-vesti/a113389/Otvaranje-galopske-sezone-na-hipodromu.html",
+     "published": "2026-04-23"
+    },
     {
      "id": "beograd-2026-galopska-sezona",
      "title": "Galopska sezona 2026",
@@ -4341,11 +4614,11 @@
      "published": "2026"
     },
     {
-     "id": "kurir-2026-10-18-sezona",
-     "title": "Report on the closing of the 2026 season (title not recorded)",
-     "publisher": "Kurir",
-     "url": "https://www.kurir.rs/vesti/beograd/10137322/",
-     "published": "2026-10-18"
+     "id": "beograd-2026-06-05-ocr",
+     "title": "OCR na Beogradskom hipodromu",
+     "publisher": "Grad Beograd (beograd.rs)",
+     "url": "https://www.beograd.rs/cir/beoinfo-vesti/a114149/OCR-na-Beogradskom-hipodromu.html",
+     "published": "2026-06-05"
     }
    ],
    "variants": [],
@@ -4357,16 +4630,16 @@
    "group": "use",
    "core": false,
    "label": "Operator",
-   "text": "Since 29 February 2008 the site has been run by the public company JP “Hipodrom Beograd”, after bankruptcy proceedings that began in 2006 and were suspended in 2008.",
+   "text": "Since February 2008 the site has been run by the public company JP “Hipodrom Beograd”, set up by a decision of the City Assembly of 29 February 2008, after bankruptcy proceedings that began in 2006 and were ended in 2008.",
    "value": null,
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. The exact date 29 February 2008 is given only by Serbo-Croatian Wikipedia (citing the operator's “O nama” page); the operator's own pages say “from February 2008”.",
    "sources": [
     {
      "id": "hipodrom-istorijat",
@@ -4374,6 +4647,27 @@
      "publisher": "JP Hipodrom Beograd",
      "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
      "published": null
+    },
+    {
+     "id": "wiki-sh-hipodrom-beograd",
+     "title": "Hipodrom Beograd",
+     "publisher": "Wikipedia (Serbo-Croatian)",
+     "url": "https://sh.wikipedia.org/wiki/Hipodrom_Beograd",
+     "published": null
+    },
+    {
+     "id": "wiki-en-belgrade-hippodrome",
+     "title": "Belgrade Hippodrome",
+     "publisher": "Wikipedia (English)",
+     "url": "https://en.wikipedia.org/wiki/Belgrade_Hippodrome",
+     "published": null
+    },
+    {
+     "id": "politika-2014-06-26-galop",
+     "title": "Galop u susret Velikom ratu",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/297465",
+     "published": "2014-06-26"
     }
    ],
    "variants": [],
@@ -4413,17 +4707,31 @@
    "group": "use",
    "core": false,
    "label": "Other uses",
-   "text": "Besides racing there are a manège and show-jumping ground, accommodation for competition horses, therapeutic riding and hippotherapy, restaurants and cafés.",
+   "text": "Besides racing there are a sand manège (72 × 36 m) and show-jumping ground (96 × 72 m), accommodation for competition horses (72 stalls and 35 outdoor boxes), riding school and hippotherapy, and restaurants and cafés.",
    "value": null,
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. The park page alone names only restaurants and cafés; manège, jumping ground and stalls are on “Resursi”, hippotherapy and riding school on “Hipodrom danas”.",
    "sources": [
+    {
+     "id": "hipodrom-resursi",
+     "title": "Resursi",
+     "publisher": "JP Hipodrom Beograd",
+     "url": "https://www.hipodrombeograd.rs/o-nama/resursi",
+     "published": null
+    },
+    {
+     "id": "hipodrom-danas",
+     "title": "Hipodrom danas",
+     "publisher": "JP Hipodrom Beograd",
+     "url": "https://www.hipodrombeograd.rs/o-nama/hipodrom-danas",
+     "published": null
+    },
     {
      "id": "hipodrom-park",
      "title": "Hippodrome park",
@@ -4496,16 +4804,16 @@
    "group": "planning",
    "core": false,
    "label": "Relocation to Ovča in the draft GUP 2041",
-   "text": "The draft General Urban Plan 2041, on early public review in June 2022, proposes a new hippodrome at Ovča (Palilula, on the left bank of the Danube), on the grounds that the present one lacks the infrastructure for international races. The relocation exists only in this draft.",
+   "text": "The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility.",
    "value": null,
    "asOf": "2022-06",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. The listed eKapija URL returned 403/404; the same article opened at its full address (…/news/3730432/autodrom-kod-aerodroma-velodrom-na-cukarici-i-hipodrom-u-ovci-generalni-urbanisticki, 11 June 2022). No opened source gives the reason (lack of infrastructure for international races), so it was dropped. Whether the plan as later adopted keeps the relocation was not checked here.",
    "sources": [
     {
      "id": "ekapija-2022-gup-2041",
@@ -4513,6 +4821,13 @@
      "publisher": "eKapija",
      "url": "https://www.ekapija.com/news/3730432/",
      "published": "2022"
+    },
+    {
+     "id": "nova-2022-06-29-gup-2041",
+     "title": "Ekskluzivno: Beograd 2041 – šta sve krije novi Generalni urbanistički plan",
+     "publisher": "Nova.rs",
+     "url": "https://nova.rs/vesti/drustvo/ekskluzivno-beograd-2041-sta-sve-krije-novi-generalni-urbanisticki-plan/",
+     "published": "2022-06-29"
     }
    ],
    "variants": [],
@@ -4524,16 +4839,16 @@
    "group": "planning",
    "core": false,
    "label": "Urban design competition, 2017",
-   "text": "A competition run by the Land Development Agency and the Association of Belgrade Architects barred any change of use or reduction of sports area and asked for enlarged stands, new stables and a training centre, removal of unauthorised structures, a footbridge to Topčider and new buildings of at most one upper floor. The winning scheme (September 2017; Marija Krsmanović Stringeta, Anđelka Badnjar, Milena Kordić) keeps the racecourse at 27.4 ha within a 55 ha competition area, renews the main grandstand, leaves the honorary stand unchanged, triples the eastern stands, adds a “green amphitheatre” and places a hotel and sports centre on the Jugopetrol site. It has not been built.",
+   "text": "A competition published by the City's construction directorate and run by the Association of Architects of Serbia covered about 55 ha (Hippodrome, Old Sugar Refinery, Jugopetrol site). It barred any change of use of the 27.4 ha racecourse or reduction of sports areas, and asked for enlarged stands, buildings for administration and horses, a training centre, removal of illegal structures, a footbridge over the Topčiderka and buildings of at most one floor. The winning scheme (September 2017; Marija Krsmanović Stringeta, Anđelka Badnjar, Milena Kordić) keeps the racecourse at 27.4 ha, renews the main grandstand, keeps the honorary stand unchanged, triples the seating east of it, adds a “green amphitheatre” and places a hotel and sports centre on the Jugopetrol site.",
    "value": null,
    "asOf": "2017-09",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "Its status in 2026 is not confirmed. In the research note the footbridge to Topčider is a competition requirement; the guide text (hipodrom.js) presents it as part of the winning scheme.",
+   "note": "Checked 2026-12-02. N1 (15 May 2017) names Direkcija za izgradnju Grada Beograda and Udruženje arhitekata Srbije, not the Land Development Agency and the Association of Belgrade Architects, and gives 54.6 ha. Politika (23 May 2017) describes the footbridge over the Topčider river as a competition requirement. The earlier sentence “it has not been built” has no opened source and was removed; the scheme's status in 2026 is not confirmed.",
    "sources": [
     {
      "id": "n1-2017-konkurs",
@@ -4541,6 +4856,20 @@
      "publisher": "N1",
      "url": "https://n1info.rs/biznis/a248857-Urbanisticko-arhitektonski-konkurs-za-podrucje-oko-Hipodroma/",
      "published": "2017"
+    },
+    {
+     "id": "politika-2017-05-23-konkurs",
+     "title": "Konjički sport na Hipodromu, pozorište u Staroj šećerani",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/381279",
+     "published": "2017-05-23"
+    },
+    {
+     "id": "politika-2017-09-29-pobednice",
+     "title": "Hipodrom će povezati Adu i Košutnjak",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/389829",
+     "published": "2017-09-29"
     }
    ],
    "variants": [],
@@ -4580,16 +4909,16 @@
    "group": "planning",
    "core": false,
    "label": "Relation to Belgrade Waterfront",
-   "text": "Belgrade Waterfront bought the Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, in 2021 for €27 million. Amendments to its spatial plan widened its area by about 327 ha, including the Belgrade Fair. The Hippodrome is formally outside the Belgrade Waterfront area, but is expected to be surrounded by it.",
+   "text": "Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, widened the area by about 327 ha, including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Hippodrome itself is not included; N1 (2025) writes that the two are to become neighbours.",
    "value": null,
    "asOf": "2025-05-28",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The date of the spatial-plan amendment was not checked again. “Expected to be surrounded” is a projection; the note names no one who expects it.",
+   "note": "Checked 2026-12-02. The N1 2026 article does not mention Jugopetrol or the Hippodrome and was dropped from this claim. “Expected to be surrounded” was replaced by N1's “neighbours”. A Politika search result (not opened) dates BW's acquisition of the Jugopetrol site to a 2018 swap with NIS.",
    "sources": [
     {
      "id": "n1-2025-05-28-kule",
@@ -4599,11 +4928,11 @@
      "published": "2025-05-28"
     },
     {
-     "id": "n1-2026-bnv-plan",
-     "title": "Beograd na vodi: novi plan (Sajam, Gazela–Most na Adi)",
-     "publisher": "N1",
-     "url": "https://n1info.rs/biznis/beograd-na-vodi-novi-beograd-plan/",
-     "published": "2026"
+     "id": "bonitet-2024-04-12-bnv-sirenje",
+     "title": "„Beograd na vodi“ se širi na Novi Beograd i dolazi do Hipodroma",
+     "publisher": "Bonitet",
+     "url": "https://bonitet.com/beograd-na-vodi-se-siri-na-novi-beograd-i-dolazi-do-hipodroma/",
+     "published": "2024-04-12"
     }
    ],
    "variants": [],
@@ -4720,16 +5049,16 @@
    "group": "condition",
    "core": false,
    "label": "Condition of the stables",
-   "text": "Most stables were in poor condition, some improvised in the 1990s, according to a source of 2007. No newer survey was found.",
+   "text": "In 2007 most stables were in a wretched state; some newer ones had been put up in the 1990s in an ad hoc style, and the deputy mayor doubted they had permits. No newer survey was found.",
    "value": null,
    "asOf": "2007-03-22",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The note marks this [P, S 2007] without naming the source; the Vreme article of 2007 is the only 2007 source in its list.",
+   "note": "Checked 2026-12-02. Vreme: “većina štala je u jadnom stanju … mada ima i novih, izgrađenih tokom devedesetih, u ‘ima-se-može-se’ stilu”.",
    "sources": [
     {
      "id": "vreme-2007-03-22-grad-konja",
@@ -4792,29 +5121,29 @@
    "group": "dimensions",
    "core": false,
    "label": "Tracks",
-   "text": "The main gallop track is sand, 1,500 m long and 20 m wide, with three bends (not an ellipse), and has a 5 m training track alongside. The trotting track is a 1,000 m ellipse, 30 m wide, surfaced with white stone dust.",
+   "text": "The main gallop track is sand, 1,500 m long and 20 m wide, with three bends (a triangle, not an ellipse), and has a 5 m sand training track alongside. The trotting track is a 1,000 m ellipse, 30 m wide, surfaced with white stone grit, re-laid in 2008.",
    "value": null,
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. Neither English Wikipedia nor the “Istorijat” page gives these figures; they are on “Hipodrom danas” and “Resursi”, which were cited instead. “Resursi” also lists a 1,000 m × 6 m trotting training track.",
    "sources": [
     {
-     "id": "wiki-en-belgrade-hippodrome",
-     "title": "Belgrade Hippodrome",
-     "publisher": "Wikipedia (English)",
-     "url": "https://en.wikipedia.org/wiki/Belgrade_Hippodrome",
+     "id": "hipodrom-danas",
+     "title": "Hipodrom danas",
+     "publisher": "JP Hipodrom Beograd",
+     "url": "https://www.hipodrombeograd.rs/o-nama/hipodrom-danas",
      "published": null
     },
     {
-     "id": "hipodrom-istorijat",
-     "title": "Istorijat",
+     "id": "hipodrom-resursi",
+     "title": "Resursi",
      "publisher": "JP Hipodrom Beograd",
-     "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
+     "url": "https://www.hipodrombeograd.rs/o-nama/resursi",
      "published": null
     }
    ],
@@ -4827,26 +5156,69 @@
    "group": "dimensions",
    "core": false,
    "label": "Grandstand capacity",
-   "text": "The main grandstand has 2,260 seats, with the King's box for VIP guests. The auxiliary stands, about 860 seats, were later sold as scrap metal.",
+   "text": "The operator's pages disagree on the grandstand: “Resursi” gives 2,260 seats in the main grandstand, a King's box for VIP guests and two auxiliary stands with 860 seats; “Hipodrom danas” gives 960 seats and says the auxiliary stands were written off. Politika (2014) counted about 400 temporary plastic chairs on the remains of the burnt stand, against about 600 seats before the 1999 fire.",
    "value": null,
    "asOf": "2007-03-22",
    "checked": "2026-12-02",
-   "status": "confirmed",
+   "status": "disputed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": null,
    "attributedTo": null,
-   "note": "When the auxiliary stands were sold is not given.",
-   "sources": [
+   "note": "Checked 2026-12-02. Vreme (2007) gives none of these figures and was dropped. The scrap-metal sale is HUG's claim as reported by Politika (20 February 2018); its date is not given.",
+   "sources": [],
+   "variants": [
     {
-     "id": "vreme-2007-03-22-grad-konja",
-     "title": "I grad konja za trku ima",
-     "publisher": "Vreme",
-     "url": "https://vreme.com/vreme/i-grad-konja-za-trku-ima/",
-     "published": "2007-03-22"
+     "text": "Main grandstand 2,260 seats, King's (VIP) box and two auxiliary stands with 860 seats (operator's “Resursi” page; also Serbo-Croatian Wikipedia).",
+     "sources": [
+      {
+       "id": "hipodrom-resursi",
+       "title": "Resursi",
+       "publisher": "JP Hipodrom Beograd",
+       "url": "https://www.hipodrombeograd.rs/o-nama/resursi",
+       "published": null
+      },
+      {
+       "id": "wiki-sh-hipodrom-beograd",
+       "title": "Hipodrom Beograd",
+       "publisher": "Wikipedia (Serbo-Croatian)",
+       "url": "https://sh.wikipedia.org/wiki/Hipodrom_Beograd",
+       "published": null
+      }
+     ]
+    },
+    {
+     "text": "Main grandstand 960 seats and King's (VIP) box; the two auxiliary stands put up after the fire were written off (operator's “Hipodrom danas” page). HUG said in 2018 that they were sold as scrap metal.",
+     "sources": [
+      {
+       "id": "hipodrom-danas",
+       "title": "Hipodrom danas",
+       "publisher": "JP Hipodrom Beograd",
+       "url": "https://www.hipodrombeograd.rs/o-nama/hipodrom-danas",
+       "published": null
+      },
+      {
+       "id": "politika-2018-protest",
+       "title": "Protest za spas hipodroma",
+       "publisher": "Politika",
+       "url": "https://www.politika.rs/sr/clanak/398725",
+       "published": "2018"
+      }
+     ]
+    },
+    {
+     "text": "About 400 temporary plastic chairs on the remains of the stand in 2014, against about 600 seats before the 1999 fire.",
+     "sources": [
+      {
+       "id": "politika-2014-06-26-galop",
+       "title": "Galop u susret Velikom ratu",
+       "publisher": "Politika",
+       "url": "https://www.politika.rs/sr/clanak/297465",
+       "published": "2014-06-26"
+      }
+     ]
     }
    ],
-   "variants": [],
    "crossChecked": false
   },
   {
@@ -5009,17 +5381,24 @@
    "group": "dispute",
    "core": false,
    "label": "Relocation talk and campaign, 2017",
-   "text": "In March 2017 the city manager Goran Vesić spoke of the Hippodrome's debts and of the need to find a “new location”; the trigger was the interchange on Radnička street, on the route of the inner ring road (UMP). The 2017 season was cancelled, the first time after 94 seasons. The petition “Spasimo Beogradski hipodrom” (A. Stevanović, opened 30 March 2017) gathered about 10,100 signatures, and the association HUG, “Hipodrom u (Beo)gradu”, sent open letters and organised protests. On 8 April 2017 Politika reported “No races for now, the Hippodrome stays at Careva ćuprija”.",
+   "text": "In spring 2017 city manager Goran Vesić called the loss-making company unsustainable and said a place should be found where the Hippodrome would develop best, here or elsewhere, while denying plans for housing; petitioners pointed to the Ada Bridge access roads (inner ring road) that had already cut the grounds. The 2017 season was not held, the first time after 94 seasons, though enthusiasts later ran three race days. The petition “Spasimo Beogradski hipodrom” (Aleksandar Stevanović) gathered 10,137 signatures, and the association HUG, “Hipodrom u (Beo)gradu”, sent open letters in December 2017 and held a protest with horses before the City Assembly on 24 February 2018. On 8 April 2017 Politika headlined “Trka za sad nema, Hipodrom ostaje na Carevoj ćupriji”.",
    "value": null,
    "asOf": "2017-03/2018",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
-   "attributedTo": "Goran Vesić, city manager, March 2017 (the “new location” statement)",
-   "note": "Only the Politika headline of 8 April 2017 is named in the note next to the statement; the other sources are linked by topic.",
+   "basis": "cited",
+   "attributedTo": "Goran Vesić, city manager, to N1, 1 April 2017 (the “find a place” statement)",
+   "note": "Checked 2026-12-02. No opened source names the Radnička interchange as the trigger; N1 quotes a petitioner on the Ada Bridge access roads and the petition page links the threat to the inner ring road. The petition page does not show its opening date (earliest update 14 May 2017). Politika (2017) quotes the company: the season “was not cancelled because it was never scheduled”.",
    "sources": [
+    {
+     "id": "n1-2017-04-01-vesic",
+     "title": "Građani tvrde niču zgrade na Hipodromu, Vesić kaže glupost",
+     "publisher": "N1",
+     "url": "https://n1info.rs/vesti/a239279-Gradjani-tvrde-nicu-zgrade-na-Hipodromu-Vesic-kaze-glupost/",
+     "published": "2017-04-01"
+    },
     {
      "id": "novosti-2017-ko-merka",
      "title": "Ko merka hipodrom?",
@@ -5095,23 +5474,23 @@
    "group": "memory",
    "core": false,
    "label": "The interwar “golden age”",
-   "text": "The first full season was 1921, with 16 race days, the first derby and the City of Belgrade Race. Trotting races began in September 1930. A bust of Vladislav Ribnikar by the sculptor Dušan M. Jovanović was put up in 1940.",
+   "text": "The first full season was 1921, with 16 race days, the first gallop derby and the first City of Belgrade Race. The first trotting races, of exhibition character, were held in September 1930. A memorial bust of Vladislav Ribnikar by the sculptor Dušan M. Jovanović was put up in 1940, for the 50th anniversary of the riders' association.",
    "value": null,
    "asOf": "1921/1940",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. The operator's “Istorijat” page covers none of this and was dropped. Politika (2014) dates the first derby to 1920; Danas, Politika (2017, 2018) and both Wikipedias give 1921.",
    "sources": [
     {
-     "id": "hipodrom-istorijat",
-     "title": "Istorijat",
-     "publisher": "JP Hipodrom Beograd",
-     "url": "https://www.hipodrombeograd.rs/o-nama/istorijat",
-     "published": null
+     "id": "danas-2018-02-25-istorija",
+     "title": "Hipodrom: Duga istorija konjičkih trka",
+     "publisher": "Danas",
+     "url": "https://www.danas.rs/beograd/hipodrom-duga-istorija-konjickih-trka/",
+     "published": "2018-02-25"
     },
     {
      "id": "wiki-sh-hipodrom-beograd",
@@ -5119,6 +5498,13 @@
      "publisher": "Wikipedia (Serbo-Croatian)",
      "url": "https://sh.wikipedia.org/wiki/Hipodrom_Beograd",
      "published": null
+    },
+    {
+     "id": "ekspres-2018-02-26-apel",
+     "title": "Apel za očuvanje hipodroma u Beogradu: održan protest na konjima ispred Skupštine grada",
+     "publisher": "Ekspres (Beta, Danas)",
+     "url": "https://ekspres.net/drustvo/apel-za-ocuvanje-hipodroma-u-beogradu-odrzan-protest-na-konjima-ispred-skupstine-grada",
+     "published": "2018-02-26"
     }
    ],
    "variants": [],
@@ -5137,9 +5523,9 @@
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The 2005 figure is given as reported, not as a count.",
+   "note": "Checked 2026-12-02. English Wikipedia gives 36,000 for “Hipodrom '81” (citing Politika, 2022); Serbo-Croatian Wikipedia gives “preko 220 hiljada” for Bijelo dugme in 2005 (citing Novosti, 2017). The 2005 figure is given as reported, not as a count.",
    "sources": [
     {
      "id": "wiki-en-belgrade-hippodrome",
@@ -5241,17 +5627,24 @@
    "group": "context",
    "core": false,
    "label": "Belgrade Waterfront projects, 2026",
-   "text": "In May 2026 a BW Marina plan for the Belgrade Fair was published, with a 120 m tower and an opera in Hall 1. In August 2026 towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges were on public review.",
+   "text": "In May 2026 Belgrade Waterfront announced BW Marina on the Belgrade Fair site, with a 120 m tower and an opera of about 1,500 seats in a rebuilt Hall 1. In August 2026 amendments to the spatial plan providing for towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges were on public review until 28 August.",
    "value": null,
    "asOf": "2026-08",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Checked 2026-12-02. N1 (16 August 2026) gives no date for the BW Marina plan; the May date comes from Vreme (5 May 2026).",
    "sources": [
+    {
+     "id": "vreme-2026-05-05-bnv-sajam",
+     "title": "Metastaze Beograda na vodi: Umesto Sajma, oblakoder od 120 metara",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/vesti/beograd-na-vodi-sirenje-ada-ciganlija-sajam-kula-marina/",
+     "published": "2026-05-05"
+    },
     {
      "id": "n1-2026-bnv-plan",
      "title": "Beograd na vodi: novi plan (Sajam, Gazela–Most na Adi)",
@@ -5364,14 +5757,14 @@
    "group": "identity",
    "core": false,
    "label": "Address",
-   "text": "Radnička 3 and 3a, Čukarica, across the road from Ada Ciganlija and beside the Ada Mall.",
+   "text": "Radnička 3 and 3a, Čukarica. Across Radnička street lie the Bay of Čukarica and Ada Ciganlija, and the Ada Mall shopping centre stands right across from the complex.",
    "value": null,
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -5392,7 +5785,7 @@
    "group": "origin",
    "core": true,
    "label": "Built",
-   "text": "Built 1899–1901 under a concession of 1898. Sources differ on whether production began in 1900 or 1901.",
+   "text": "Built 1899–1901 by a German consortium that received privileges under the 1898 law on promoting domestic industry. Sources differ on whether production began in 1900 or 1901.",
    "value": {
     "from": "1899",
     "to": "1901"
@@ -5402,15 +5795,36 @@
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Vreme (2024) says the factory started work in 1900; Beogradski izlet says it officially began operating in 1901; both Wikipedias give construction 1899–1901.",
    "sources": [
     {
      "id": "wiki-en-sugar-refinery",
      "title": "Sugar Refinery, Čukarica",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica",
+     "published": null
+    },
+    {
+     "id": "wiki-sr-fabrika-secera",
+     "title": "Fabrika šećera (spomenik)",
+     "publisher": "Wikipedia (srpski)",
+     "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
+     "published": null
+    },
+    {
+     "id": "vreme-2024-06-13-istorija",
+     "title": "Beogradska šećerana kroz istoriju: Da li će završiti kao stambeno-poslovni kompleks ili kulturni centar",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/mozaik/beogradska-secerana-kroz-istoriju-da-li-ce-zavrsti-kao-stambeno-poslovni-kompleks-ili-kulturni-centar/",
+     "published": "2024-06-13"
+    },
+    {
+     "id": "beogradskiizlet-fabrika-secera",
+     "title": "Fabrika šećera",
+     "publisher": "Beogradski izlet",
+     "url": "https://beogradskiizlet.com/tour/fabrika-secera/",
      "published": null
     }
    ],
@@ -5458,7 +5872,7 @@
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -5467,6 +5881,13 @@
      "title": "Sugar Refinery, Čukarica",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica",
+     "published": null
+    },
+    {
+     "id": "wiki-sr-fabrika-secera",
+     "title": "Fabrika šećera (spomenik)",
+     "publisher": "Wikipedia (srpski)",
+     "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
      "published": null
     }
    ],
@@ -5517,7 +5938,7 @@
    "group": "ownership",
    "core": true,
    "label": "Owner",
-   "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.",
+   "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
    "value": {
     "name": "Vrenje d.o.o.",
     "kind": "private",
@@ -5528,23 +5949,30 @@
    "status": "confirmed",
    "current": true,
    "stale": true,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": "No register entry from 2025 or 2026 was read. The current ownership should be checked in the business register (APR) and the cadastre.",
    "sources": [
+    {
+     "id": "insajder-2024-06-11-prodaja",
+     "title": "Kompleks Stare šećerane prodat za 5,9 miliona evra, Vesić: Stečajni upravnik žurio, država ima pravo preče kupovine",
+     "publisher": "Insajder",
+     "url": "https://www.insajder.net/vesti/kompleks-stare-secerane-prodat-za-59-miliona-evra-vesic-stecajni-upravnik-zurio-drzava-ima-pravo-prece-kupovine",
+     "published": "2024-06-11"
+    },
+    {
+     "id": "bonitet-2024-07-24-prodata",
+     "title": "Zvanično prodata Stara šećerana: Država nije iskoristila pravo preče kupovine",
+     "publisher": "Bonitet",
+     "url": "https://bonitet.com/zvanicno-prodata-stara-secerana-drzava-nije-iskoristila-pravo-prece-kupovine/",
+     "published": "2024-07-24"
+    },
     {
      "id": "n1-2024-07-vrenje-vlasnik",
      "title": "Firma Vrenje postala vlasnik Stare šećerane u Beogradu",
      "publisher": "N1",
      "url": "https://n1info.rs/biznis/firma-vrenje-postala-vlasnik-stare-secerane-u-beogradu/",
      "published": "2024-07"
-    },
-    {
-     "id": "ekapija-2024-06-sold",
-     "title": "Stara šećerana sold for RSD 690 million to anonymous buyer",
-     "publisher": "eKapija",
-     "url": "https://www.ekapija.com/en/news/4736277/stara-secerana-sold-for-rsd-690-million-to-anonymous-buyer",
-     "published": "2024-06"
     },
     {
      "id": "bif-2024-06-prodaja",
@@ -5563,17 +5991,31 @@
    "group": "ownership",
    "core": false,
    "label": "The 2024 sale",
-   "text": "The seller was the Bankruptcy Supervision Agency, as administrator of the bankrupt Dimitrije Tucović 1898. The starting price was RSD 680.6 million and three bidders took part. The State did not use its right of pre-emption, although two ministers had announced the day before that it would.",
+   "text": "The seller was the Bankruptcy Supervision Agency (Agencija za licenciranje stečajnih upravnika), selling the property of the bankrupt Prva srpska fabrika šećera Dimitrije Tucović 1898. The starting price was RSD 680.6 million and three bidders took part. Shortly before the auction, ministers Selaković and Vesić visited KPGT and Vesić said the State would find a way to buy or take over the site; the State did not bid and let its 30-day right of pre-emption lapse.",
    "value": null,
    "asOf": "2024-06-11",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "The ministers’ visit is dated 9 June 2024 by the Ministry of Culture and “the day before the auction” (10 June) by Vreme. Some reports round the starting price to RSD 680 million.",
    "sources": [
+    {
+     "id": "vreme-2024-06-11-prodaja",
+     "title": "Stara šećerana prodata na javnom nadmetanju za 690 miliona dinara",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/ekonomija/stara-secerana-na-javnom-nadmetanju-prodata-za-690-miliona-dinara/",
+     "published": "2024-06-11"
+    },
+    {
+     "id": "ekapija-2024-06-sold",
+     "title": "Stara šećerana sold for RSD 690 million to anonymous buyer",
+     "publisher": "eKapija",
+     "url": "https://www.ekapija.com/en/news/4736277/stara-secerana-sold-for-rsd-690-million-to-anonymous-buyer",
+     "published": "2024-06"
+    },
     {
      "id": "vreme-2024-06-11-obecanje",
      "title": "Stara šećerana: zašto nije poštovano obećanje ministara Selakovića i Vesića",
@@ -5587,6 +6029,20 @@
      "publisher": "Biznis i finansije",
      "url": "https://bif.rs/2024/06/stara-secerana-prodata-za-690-miliona-dinara-sta-sve-dobijaju-za-te-pare/",
      "published": "2024-06"
+    },
+    {
+     "id": "kultura-2024-06-09-obilazak",
+     "title": "Vesić i Selaković obišli KPGT: Država će naći način da sačuva prostor Šećerane",
+     "publisher": "Ministarstvo kulture Republike Srbije",
+     "url": "https://kultura.gov.rs/vest/sr/14970/vesic-i-selakovic-obisli-kpgt-drzava-ce-naci-nacin-da-sacuva-prostor-secerane.php",
+     "published": "2024-06-09"
+    },
+    {
+     "id": "vreme-2024-07-12-otkup",
+     "title": "Država ipak nije otkupila kompleks Stare šećerane",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/kultura/drzava-ipak-nije-otkupila-kompleks-stare-secerane/",
+     "published": "2024-07-12"
     }
    ],
    "variants": [],
@@ -5678,14 +6134,14 @@
    "group": "use",
    "core": true,
    "label": "In use by",
-   "text": "KPGT theatre, a city cultural institution, plays in part of the halls. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
+   "text": "KPGT plays at Radnička 3 (Stara šećerana); since 2021 it has worked with Pozorište KPGT, a cultural institution founded by the City of Belgrade. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
    "value": null,
    "asOf": "2026-11-08",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -5695,6 +6151,27 @@
      "publisher": "Dan u Beogradu",
      "url": "https://www.danubeogradu.rs/2026/10/pozorisni-repertoari-novembar-2026/",
      "published": "2026-10"
+    },
+    {
+     "id": "danubeogradu-2026-11-repertoar",
+     "title": "Pozorišni repertoari, decembar 2026",
+     "publisher": "Dan u Beogradu",
+     "url": "https://www.danubeogradu.rs/2026/11/pozorisni-repertoari-decembar-2026/",
+     "published": "2026-11"
+    },
+    {
+     "id": "novosti-2021-10-24-kpgt",
+     "title": "„Strah i nada sada vlada“: KPGT u novu sezonu ulazi kao gradska ustanova kulture",
+     "publisher": "Večernje novosti",
+     "url": "https://www.novosti.rs/kultura/vesti/1047733/strah-nada-sada-vlada-kpgt-novu-sezonu-ulazi-kao-gradska-ustanova-kulture-komadom-kreca",
+     "published": "2021-10-24"
+    },
+    {
+     "id": "bif-2024-06-prodaja",
+     "title": "Stara šećerana prodata za 690 miliona dinara: šta sve dobijaju za te pare",
+     "publisher": "Biznis i finansije",
+     "url": "https://bif.rs/2024/06/stara-secerana-prodata-za-690-miliona-dinara-sta-sve-dobijaju-za-te-pare/",
+     "published": "2024-06"
     }
    ],
    "variants": [],
@@ -6029,17 +6506,24 @@
    "group": "fabric",
    "core": false,
    "label": "Machine hall",
-   "text": "The central machine hall is the most valuable building architecturally: pointed brickwork with an arched corbel frieze (a Lombard band) under the eaves.",
+   "text": "The central machine hall is the most notable building architecturally: pointed brickwork with a characteristic arched frieze (bogen-friz, a Lombard band) under the roof.",
    "value": null,
    "asOf": "1899/1901",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
+    {
+     "id": "wiki-sr-fabrika-secera",
+     "title": "Fabrika šećera (spomenik)",
+     "publisher": "Wikipedia (srpski)",
+     "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
+     "published": null
+    },
     {
      "id": "wiki-en-sugar-refinery",
      "title": "Sugar Refinery, Čukarica",
@@ -6057,23 +6541,51 @@
    "group": "fabric",
    "core": false,
    "label": "The complex",
-   "text": "Around the hall stand the drying house, the administration, housing for clerks and workers, warehouses, a garage, the 1940 spirits and yeast plant, a chimney and silos. Additions between the wars and after 1945 changed the original composition.",
+   "text": "The original complex had the machine hall, a drying house, clerks’ flats, an administration building and a building with workers’ flats. A spirits and yeast plant began operating in 1940. New machines and buildings added between the wars and after 1945 changed the original composition. The 18 properties sold in 2024 included the administration building, a residential building, warehouses and a garage; rusted silos stand in the central building.",
    "value": null,
    "asOf": "1899/1945",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The number of chimneys is not confirmed.",
+   "note": "No opened source mentions a chimney of the refinery itself; English Wikipedia mentions only the chimney of the former heating plant on the neighbouring Jugopetrol lot.",
    "sources": [
+    {
+     "id": "wiki-sr-fabrika-secera",
+     "title": "Fabrika šećera (spomenik)",
+     "publisher": "Wikipedia (srpski)",
+     "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
+     "published": null
+    },
     {
      "id": "wiki-en-sugar-refinery",
      "title": "Sugar Refinery, Čukarica",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica",
      "published": null
+    },
+    {
+     "id": "rts-2024-06-11-prodaja",
+     "title": "Stara šećerana prodata na licitaciji, država bi ipak mogla da iskoristi pravo preče kupovine",
+     "publisher": "RTS",
+     "url": "https://www.rts.rs/lat/vesti/drustvo/5464390/prodata-stara-secerana-drzava-pravo-prece-kupovine.html",
+     "published": "2024-06-11"
+    },
+    {
+     "id": "bonitet-2024-07-24-prodata",
+     "title": "Zvanično prodata Stara šećerana: Država nije iskoristila pravo preče kupovine",
+     "publisher": "Bonitet",
+     "url": "https://bonitet.com/zvanicno-prodata-stara-secerana-drzava-nije-iskoristila-pravo-prece-kupovine/",
+     "published": "2024-07-24"
+    },
+    {
+     "id": "n1-2022-08-04-urusavanje",
+     "title": "Urušavanje centralne zgrade bivše Šećerane",
+     "publisher": "N1",
+     "url": "https://n1info.rs/vesti/urusavanje-centralne-zgrade-bivse-secerane/",
+     "published": "2022-08-04"
     }
    ],
    "variants": [],
@@ -6198,23 +6710,37 @@
    "group": "dispute",
    "core": false,
    "label": "Protest at the auction",
-   "text": "Aleksandar Jovanović Ćuta and activists protested at the auction, and Beograd u pokretu called for the sale to be stopped.",
+   "text": "At the auction on 11 June 2024, MPs Aleksandar Jovanović Ćuta and Danijela Nestorović and a group of activists tried to stop the sale. A month earlier, on 13 May 2024, Beograd u pokretu had called on the Government to stop the sale and use its right of pre-emption.",
    "value": null,
    "asOf": "2024-06-11",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
     {
-     "id": "vreme-2024-06-11-obecanje",
-     "title": "Stara šećerana: zašto nije poštovano obećanje ministara Selakovića i Vesića",
+     "id": "vreme-2024-06-11-prodaja",
+     "title": "Stara šećerana prodata na javnom nadmetanju za 690 miliona dinara",
      "publisher": "Vreme",
-     "url": "https://vreme.com/kultura/stara-secerana-zasto-nije-postovano-obecanje-ministara-selakovica-i-vesica/",
+     "url": "https://vreme.com/ekonomija/stara-secerana-na-javnom-nadmetanju-prodata-za-690-miliona-dinara/",
      "published": "2024-06-11"
+    },
+    {
+     "id": "rts-2024-06-11-prodaja",
+     "title": "Stara šećerana prodata na licitaciji, država bi ipak mogla da iskoristi pravo preče kupovine",
+     "publisher": "RTS",
+     "url": "https://www.rts.rs/lat/vesti/drustvo/5464390/prodata-stara-secerana-drzava-pravo-prece-kupovine.html",
+     "published": "2024-06-11"
+    },
+    {
+     "id": "masina-2024-05-13-apel",
+     "title": "„Beograd u pokretu“ apeluje da se zaustavi prodaja „Stare Šećerane“",
+     "publisher": "Mašina",
+     "url": "https://www.masina.rs/beograd-u-pokretu-apeluje-da-se-zaustavi-prodaja-stare-secerane/",
+     "published": "2024-05-13"
     }
    ],
    "variants": [],
@@ -6305,7 +6831,7 @@
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
    "note": null,
    "sources": [
@@ -6314,6 +6840,13 @@
      "title": "Sugar Refinery, Čukarica",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica",
+     "published": null
+    },
+    {
+     "id": "wiki-sr-fabrika-secera",
+     "title": "Fabrika šećera (spomenik)",
+     "publisher": "Wikipedia (srpski)",
+     "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
      "published": null
     }
    ],
@@ -6326,16 +6859,16 @@
    "group": "memory",
    "core": false,
    "label": "Workforce",
-   "text": "At its peak the factory employed about 500 workers in three shifts.",
+   "text": "In its heyday the factory employed 500 people in three shifts.",
    "value": null,
    "asOf": "1948/1982",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "The source does not date the heyday.",
    "sources": [
     {
      "id": "wiki-en-sugar-refinery",
@@ -6862,22 +7395,36 @@
    "group": "memory",
    "core": false,
    "label": "Database of names",
-   "text": "The Centre for Public History keeps a database of the names of the victims, who were all men, Jews and Roma.",
+   "text": "The Centre for Public History’s project site topovskesupe.rs publishes a database of 3,665 names of Jews and Roma who passed through Topovske Šupe and were killed in the mass shootings of autumn 1941; it is incomplete and updated continuously. The camp held men: Jewish men from Banat and Belgrade, and from late October Roma men from Belgrade.",
    "value": null,
    "asOf": "2026-12",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "The database page itself says only “CPI”; the project page names the Centre for Public History. That the camp held men (women and children stayed in Belgrade Jewish homes) comes from the camp page, not from the database page.",
    "sources": [
     {
      "id": "cpi-topovskesupe-database",
      "title": "Topovske šupe: database of names",
      "publisher": "Centre for Public History (topovskesupe.rs)",
      "url": "https://topovskesupe.rs/en/baza_podataka/",
+     "published": null
+    },
+    {
+     "id": "cpi-topovskesupe-project",
+     "title": "Topovske šupe: about the project",
+     "publisher": "Centre for Public History (topovskesupe.rs)",
+     "url": "https://topovskesupe.rs/en/projekat/",
+     "published": null
+    },
+    {
+     "id": "cpi-topovskesupe-camp",
+     "title": "Topovske šupe: about the camp",
+     "publisher": "Centre for Public History (topovskesupe.rs)",
+     "url": "https://topovskesupe.rs/en/o_logoru/",
      "published": null
     }
    ],
@@ -6890,15 +7437,15 @@
    "group": "memory",
    "core": false,
    "label": "Roma Holocaust Memorial Day 2026",
-   "text": "On 2 August 2026 the European Roma Holocaust Memorial Day was marked on the site itself by ERIAC Serbia, RROMA, Tačka gledišta, the Staro Sajmište Memorial Centre, Terraforming and Igor Jovanović, deputy president of the City Assembly. They asked for a museum and education centre that also focuses on the Roma victims.",
+   "text": "On 2 August 2026 the European Roma Holocaust Memorial Day was marked at Topovske Šupe, organised by ERIAC Serbia with RROMA (North Macedonia), Tačka gledišta, the Staro Sajmište Memorial Centre and Terraforming; Igor Jovanović, deputy president of the Belgrade City Assembly, spoke. A message from Terraforming’s director Miško Stanišić said the site must not stay as it is while there is no museum and education centre dedicated specifically to Roma suffering.",
    "value": null,
    "asOf": "2026-08-02",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
-   "attributedTo": "ERIAC Serbia, RROMA, Tačka gledišta, Staro Sajmište Memorial Centre, Terraforming",
+   "basis": "cited",
+   "attributedTo": "ERIAC Serbia (organiser); the museum demand: Miško Stanišić, Terraforming",
    "note": null,
    "sources": [
     {
@@ -6918,16 +7465,16 @@
    "group": "memory",
    "core": false,
    "label": "Roma memory and joint decisions",
-   "text": "The heritage belongs to both Jewish and Roma communities, and Roma memory is persistently marginalised. At Cambridge on 7–8 September 2026 Terraforming called for the Roma and Jewish communities to decide about the site together.",
+   "text": "At the conference “Holocaust Heritage in the 21st Century” in Cambridge on 7–8 September 2026, Terraforming’s director Miško Stanišić said that in Serbia “Jewish and particularly Roma experiences remain at the margins” and that Roma and Jewish communities must share authority over research, interpretation and decision-making. At the 2 August 2026 commemoration Terraforming wrote that the memory of the site has been sustained above all by Roma and Jewish communities.",
    "value": null,
    "asOf": "2026-09",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
    "stale": false,
-   "basis": "matched",
-   "attributedTo": "Terraforming",
-   "note": "The research note cites “Terraforming” without naming the article.",
+   "basis": "cited",
+   "attributedTo": "Terraforming (Miško Stanišić)",
+   "note": "Neither article says in so many words that the heritage “belongs to both” communities; the earlier wording was a paraphrase and was replaced by what the sources state.",
    "sources": [
     {
      "id": "terraforming-2026-09-cambridge",
@@ -7414,16 +7961,16 @@
    "group": "planning",
    "core": false,
    "label": "The Delta Planet plan",
-   "text": "From 2007 to 2013 Delta planned Delta Planet, about 200,000 m² and €200 million, with two 40-storey towers; the height was reduced in 2007. The Israeli firm MYS (Ami Mur) proposed a memorial at the entrance of the shopping centre. Ruben Fuks and the Federation of Jewish Communities of Serbia opposed the memorial in the shopping centre. The public campaign “A History Lesson” (Čas istorije) followed in 2013.",
+   "text": "Delta Holding, which bought the lot in 2005, announced the Delta Planet shopping centre and two 40-storey business towers; in 2007 new regulation plans cut the allowed height to 20 floors. In 2013 the project was given as 200,000 m² and a €200 million investment. MYS Architects (Ami Mur), on the project since 2005, proposed a memorial on Autokomanda square as part of the shopping centre’s main entrance; the Jewish community rejected building part of the camp wall into the mall, and in March 2013 the Federation of Jewish Communities (Ruben Fuks) said two meetings with Delta had brought no agreement and that the site’s authenticity must be preserved. On 2 June 2013 about fifty people held a public “history lesson” (Čas istorije) at the site.",
    "value": null,
-   "asOf": "2007/2013",
+   "asOf": "2005/2013",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "Marked [V [S]] in the research note without a named source; matched to the 2013 OBCT article.",
+   "note": "Towers and the 2007 cut to 20 floors: Wikipedia (Autokomanda); Politika (2010s, “Autokomanda između dva para večitih rivala”, 403, not opened) reportedly gives 21 storeys. Area and €200 million: OBCT 2013. Entrance memorial: Ami Mur’s letter in Vreme, 11 Sept 2013. Rejection of the wall in the mall: Wikipedia and Gradnja 2019 (“Jewish organisations/community”, Fuks not named). Fuks: RSE, 26 March 2013. No source names Fuks as opposing the entrance memorial specifically. “Čas istorije” was a single gathering on 2 June 2013 (OBCT), not a campaign.",
    "sources": [
     {
      "id": "obct-2013-06-19-memory-at-stake",
@@ -7431,6 +7978,41 @@
      "publisher": "Osservatorio Balcani e Caucaso Transeuropa",
      "url": "https://www.balcanicaucaso.org/en/cp_article/topovske-supe-memory-of-the-holocaust-at-stake/",
      "published": "2013-06-19"
+    },
+    {
+     "id": "wiki-en-autokomanda",
+     "title": "Autokomanda",
+     "publisher": "Wikipedia (English)",
+     "url": "https://en.wikipedia.org/wiki/Autokomanda",
+     "published": null
+    },
+    {
+     "id": "vreme-2013-09-11-nase-smrti",
+     "title": "Naše smrti i vaš život",
+     "publisher": "Vreme (Ivan Ivanji; pismo Amija Mura, MYS Architects)",
+     "url": "https://vreme.com/vreme/nase-smrti-i-vas-zivot/",
+     "published": "2013-09-11"
+    },
+    {
+     "id": "rse-2013-03-26-ambasador-izraela",
+     "title": "Ambasador Izraela: Neophodno sačuvati autentičnost logora Topovske šupe",
+     "publisher": "Radio Slobodna Evropa",
+     "url": "https://www.slobodnaevropa.org/a/24939065.html",
+     "published": "2013-03-26"
+    },
+    {
+     "id": "wiki-en-topovske-supe-camp",
+     "title": "Topovske Šupe concentration camp",
+     "publisher": "Wikipedia (English)",
+     "url": "https://en.wikipedia.org/wiki/Topovske_%C5%A0upe_concentration_camp",
+     "published": null
+    },
+    {
+     "id": "gradnja-2019-02-01-istorija-zakocila",
+     "title": "Istorija zakočila izgradnju Delta planeta",
+     "publisher": "Gradnja (Marko Stojanović)",
+     "url": "https://www.gradnja.rs/istorija-zakocila-izgradnju-novog-delta-planeta/",
+     "published": "2019-02-01"
     }
    ],
    "variants": [],
@@ -7726,16 +8308,16 @@
    "group": "dispute",
    "core": false,
    "label": "The 2018 consent to relocation",
-   "text": "In 2018 a vice-president of the Federation of Jewish Communities, without the board's knowledge, signed consent to relocating a camp building and fitting it into the shopping centre. The board condemned it.",
+   "text": "On 25 January 2018 Danilo Medić, as vice-president of the Federation of Jewish Communities of Serbia, signed on Jewish Community of Belgrade letterhead a letter consenting to moving a preserved camp building from its original position and incorporating it into the future commercial building of the investor Autokomanda d.o.o.; it was done without the knowledge of members of the Executive Board, and the Board sharply condemned it on 22 April 2018.",
    "value": null,
-   "asOf": "2018",
+   "asOf": "2018-01-25/2018-04-22",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The research note cites “SJOS” without naming the article; the only SJOS text in the source list is of March 2021.",
+   "note": "SJOS, 14 March 2021: the letter surfaced in March 2018 at the City Institute for the Protection of Cultural Monuments; the text speaks of eight of the 23 Executive Board members present who had not known of it.",
    "sources": [
     {
      "id": "savezjos-2021-03-14-obnova",
@@ -7875,22 +8457,29 @@
    "group": "context",
    "core": false,
    "label": "Surroundings",
-   "text": "The site lies beside the Autokomanda interchange (1967–74, twelve bridges and loops on the E-75 motorway), Bulevar oslobođenja and Tabanovačka street. The Partizan and Crvena zvezda stadiums are to the south.",
+   "text": "The site lies at the Autokomanda interchange on the Belgrade–Niš motorway (built 1967–74; 12 bridges, all rebuilt in 2006–07), within the complex by Tabanovačka street; Bulevar oslobođenja is one of the area’s main streets, and the Partizan and Crvena zvezda stadiums are nearby.",
    "value": null,
    "asOf": "1974",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": false,
    "stale": false,
-   "basis": "matched",
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The research note cites “en.wikipedia” without naming the article.",
+   "note": "The Autokomanda article gives no E-route number and no direction for the stadiums; “E-75” and “to the south” were removed. Tabanovačka: Wikipedia (camp article).",
    "sources": [
     {
      "id": "wiki-en-autokomanda",
      "title": "Autokomanda",
      "publisher": "Wikipedia (English)",
      "url": "https://en.wikipedia.org/wiki/Autokomanda",
+     "published": null
+    },
+    {
+     "id": "wiki-en-topovske-supe-camp",
+     "title": "Topovske Šupe concentration camp",
+     "publisher": "Wikipedia (English)",
+     "url": "https://en.wikipedia.org/wiki/Topovske_%C5%A0upe_concentration_camp",
      "published": null
     }
    ],
@@ -12850,6 +13439,28 @@
  ],
  "sources": [
   {
+   "url": "https://www.021.rs/info/srbija/427392/autenticno-tumacenje-zakona-o-generalstabu-trostruko-pravno-nasilje",
+   "title": "Autentično tumačenje zakona o Generalštabu: „Trostruko pravno nasilje“",
+   "publisher": "021.rs",
+   "published": "2025-11-21",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
+   "url": "https://www.021.rs/info/srbija/428497/skupstina-usvojila-autenticno-tumacenje-leks-specijalisa-za-generalstab",
+   "title": "Skupština usvojila autentično tumačenje leks specijalisa za Generalštab",
+   "publisher": "021.rs",
+   "published": "2025-12-03",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://www.021.rs/info/srbija/462594/slucaj-generalstab-poznato-sta-tacno-pise-u-sporazumu-o-raskidu-ugovora-sa-kusnerovom-firmom",
    "title": "Slučaj Generalštab: poznato šta tačno piše u sporazumu o raskidu ugovora sa Kušnerovom firmom",
    "publisher": "021.rs",
@@ -12949,6 +13560,17 @@
    ]
   },
   {
+   "url": "https://www.b92.net/info/politika/287175/nastavak-konstitutivne-sednice-skupstine-srbije-u-utorak-od-10-casova/vest",
+   "title": "Nastavak konstitutivne sednice Skupštine Srbije u utorak od 10 časova",
+   "publisher": "B92",
+   "published": "2026-11-22",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://www.b92.net/lokal/beograd/ekonomija/279748/nova-sansa-za-industrijskog-giganta-naslednik-prve-srpske-secerane-na-prodaju-za-vise-od-milijardu-dinara/vest",
    "title": "Nova šansa za industrijskog giganta: naslednik prve srpske šećerane na prodaju",
    "publisher": "B92",
@@ -12960,10 +13582,43 @@
    ]
   },
   {
+   "url": "https://belgrade-beat.rs/lat/znamenitosti/hipodrom-beograd",
+   "title": "Znamenitosti Beograda: Hipodrom Beograd",
+   "publisher": "Belgrade Beat",
+   "published": null,
+   "kind": "other",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://sajam.rs/en/calendar-2026/new-years-fair/",
+   "title": "64th New Year’s Fair",
+   "publisher": "Belgrade Fair",
+   "published": null,
+   "kind": "institution",
+   "lang": "en",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://sajam.rs/en/calendar-2026/",
    "title": "Calendar 2026",
    "publisher": "Belgrade Fair",
    "published": null,
+   "kind": "institution",
+   "lang": "en",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
+   "url": "https://sajam.rs/en/the-69th-international-belgrade-book-fair-commences/",
+   "title": "Počeo 69. Međunarodni beogradski sajam knjiga",
+   "publisher": "Belgrade Fair",
+   "published": "2026-10-23",
    "kind": "institution",
    "lang": "en",
    "sites": [
@@ -12987,6 +13642,17 @@
    "publisher": "Beogradske.rs",
    "published": "2024-05-11",
    "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://beogradskiizlet.com/tour/fabrika-secera/",
+   "title": "Fabrika šećera",
+   "publisher": "Beogradski izlet",
+   "published": null,
+   "kind": "other",
    "lang": "sr",
    "sites": [
     "stara-secerana"
@@ -13026,6 +13692,28 @@
    ]
   },
   {
+   "url": "https://birn.rs/pocelo-sudjenje-za-generalstab-selakovic-negira-krivicu/",
+   "title": "Počelo suđenje za Generalštab: Selaković negira krivicu",
+   "publisher": "BIRN Srbija",
+   "published": "2026-02-04",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
+   "url": "https://birn.rs/generalstab-sudjenje-jelaca-vasic-odbrana",
+   "title": "Suđenje za Generalštab: Jelača i Vasić izneli odbranu",
+   "publisher": "BIRN Srbija",
+   "published": "2026-06-10",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://bif.rs/2024/06/stara-secerana-prodata-za-690-miliona-dinara-sta-sve-dobijaju-za-te-pare/",
    "title": "Stara šećerana prodata za 690 miliona dinara: šta sve dobijaju za te pare",
    "publisher": "Biznis i finansije",
@@ -13041,6 +13729,28 @@
    "title": "Beograd na vodi dobija još milion kvadrata",
    "publisher": "Bloomberg Adria",
    "published": "2024-08-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://bonitet.com/beograd-na-vodi-se-siri-na-novi-beograd-i-dolazi-do-hipodroma/",
+   "title": "„Beograd na vodi“ se širi na Novi Beograd i dolazi do Hipodroma",
+   "publisher": "Bonitet",
+   "published": "2024-04-12",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://bonitet.com/zvanicno-prodata-stara-secerana-drzava-nije-iskoristila-pravo-prece-kupovine/",
+   "title": "Zvanično prodata Stara šećerana: Država nije iskoristila pravo preče kupovine",
+   "publisher": "Bonitet",
+   "published": "2024-07-24",
    "kind": "press",
    "lang": "sr",
    "sites": [
@@ -13126,6 +13836,17 @@
    ]
   },
   {
+   "url": "https://www.danubeogradu.rs/2026/11/pozorisni-repertoari-decembar-2026/",
+   "title": "Pozorišni repertoari, decembar 2026",
+   "publisher": "Dan u Beogradu",
+   "published": "2026-11",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
    "url": "https://www.danubeogradu.rs/2026/10/pozorisni-repertoari-novembar-2026/",
    "title": "Pozorišni repertoari, novembar 2026",
    "publisher": "Dan u Beogradu",
@@ -13203,6 +13924,17 @@
    ]
   },
   {
+   "url": "https://www.danas.rs/kultura/otvara-se-pitanje-nezaustavljivog-bezvlasca-strucna-sluzba-republickog-zavoda-za-zastitu-spomenika-kulture-povodom-odluke-vlade-da-ukine-status-kulturnog-dobra-generalstabu/",
+   "title": "Otvara se pitanje nezaustavljivog bezvlašća: Stručna služba Republičkog zavoda za zaštitu spomenika kulture povodom odluke Vlade da ukine status kulturnog dobra Generalštabu",
+   "publisher": "Danas",
+   "published": "2024-11-19",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://www.danas.rs/vesti/drustvo/sanu-beogradski-sajam-proglasiti-za-spomenik-kulture-kompleks-generalstaba-za-kulturno-dobro/",
    "title": "SANU: Beogradski sajam proglasiti za spomenik kulture, kompleks Generalštaba za kulturno dobro",
    "publisher": "Danas",
@@ -13255,6 +13987,17 @@
    "lang": "sr",
    "sites": [
     "hala-1"
+   ]
+  },
+  {
+   "url": "http://www.docomomo-serbia.org/registar/generalstab-kompleks-zgrada-saveznog-sekretarijata-za-narodnu-odbranu-ssno/",
+   "title": "Generalštab – kompleks zgrada Saveznog sekretarijata za narodnu odbranu (SSNO)",
+   "publisher": "DOCOMOMO Srbija",
+   "published": null,
+   "kind": "institution",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
    ]
   },
   {
@@ -13313,6 +14056,17 @@
    ]
   },
   {
+   "url": "https://ekspres.net/drustvo/apel-za-ocuvanje-hipodroma-u-beogradu-odrzan-protest-na-konjima-ispred-skupstine-grada",
+   "title": "Apel za očuvanje hipodroma u Beogradu: održan protest na konjima ispred Skupštine grada",
+   "publisher": "Ekspres (Beta, Danas)",
+   "published": "2018-02-26",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://eriac.org/eriac-serbia/",
    "title": "ERIAC Serbia (events, incl. the 2 August 2026 commemoration)",
    "publisher": "ERIAC",
@@ -13346,6 +14100,17 @@
    ]
   },
   {
+   "url": "https://www.europanostra.org/europa-nostra-and-eib-institute-announce-europe-7-most-endangered-heritage-sites-for-2025/",
+   "title": "Europa Nostra and EIB Institute announce Europe’s 7 Most Endangered Heritage Sites for 2025",
+   "publisher": "Europa Nostra",
+   "published": "2025-03-18",
+   "kind": "ngo",
+   "lang": "en",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://www.europanostra.org/europa-nostra-and-eib-institute-mission-to-belgrade-united-in-safeguarding-the-generalstab-modernist-complex/",
    "title": "Europa Nostra and EIB Institute mission to Belgrade: united in safeguarding the Generalštab modernist complex",
    "publisher": "Europa Nostra",
@@ -13365,6 +14130,17 @@
    "lang": "en",
    "sites": [
     "generalstab"
+   ]
+  },
+  {
+   "url": "https://exponews.rs/sr/expo-beograd-datumi-lokacija-ulaznice-ocekivati",
+   "title": "EXPO 2027 Beograd: datumi, lokacija i ulaznice",
+   "publisher": "Exponews",
+   "published": "2026-10-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
    ]
   },
   {
@@ -13423,6 +14199,28 @@
    ]
   },
   {
+   "url": "https://www.beograd.rs/cir/beoinfo-vesti/a114149/OCR-na-Beogradskom-hipodromu.html",
+   "title": "OCR na Beogradskom hipodromu",
+   "publisher": "Grad Beograd (beograd.rs)",
+   "published": "2026-06-05",
+   "kind": "official",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://www.beograd.rs/lat/beoinfo-vesti/a113389/Otvaranje-galopske-sezone-na-hipodromu.html",
+   "title": "Otvaranje galopske sezone na hipodromu",
+   "publisher": "Grad Beograd (beograd.rs)",
+   "published": "2026-04-23",
+   "kind": "official",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://sajt.beoland.com/images/planovi/pgr-beograda/izmene_dopune_36_26/IZMENA_PGR_-_Sl.list_36-2026.pdf",
    "title": "Izmene i dopune Plana generalne regulacije Beograda, Službeni list Grada Beograda 36/2026",
    "publisher": "Grad Beograd / Beoland",
@@ -13467,6 +14265,17 @@
    ]
   },
   {
+   "url": "https://www.gradnja.rs/istorija-zakocila-izgradnju-novog-delta-planeta/",
+   "title": "Istorija zakočila izgradnju Delta planeta",
+   "publisher": "Gradnja (Marko Stojanović)",
+   "published": "2019-02-01",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "topovske-supe"
+   ]
+  },
+  {
    "url": "https://www.gradnja.rs/ada-mall-beograd-gtc/",
    "title": "Ada Mall: Otvaramo vrata novog tržnog centra u Beogradu",
    "publisher": "Gradnja.rs",
@@ -13475,6 +14284,17 @@
    "lang": "sr",
    "sites": [
     "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://www.gradnja.rs/rusenje-beogradski-sajam-beograd-na-vodi/",
+   "title": "Rušenje Sajma: Provokacija ili neprijatna realnost?",
+   "publisher": "Gradnja.rs",
+   "published": "2023-02-24",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
    ]
   },
   {
@@ -13530,6 +14350,17 @@
    "lang": "en",
    "sites": [
     "topovske-supe"
+   ]
+  },
+  {
+   "url": "https://www.insajder.net/vesti/kompleks-stare-secerane-prodat-za-59-miliona-evra-vesic-stecajni-upravnik-zurio-drzava-ima-pravo-prece-kupovine",
+   "title": "Kompleks Stare šećerane prodat za 5,9 miliona evra, Vesić: Stečajni upravnik žurio, država ima pravo preče kupovine",
+   "publisher": "Insajder",
+   "published": "2024-06-11",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
    ]
   },
   {
@@ -13654,6 +14485,17 @@
    ]
   },
   {
+   "url": "https://www.hipodrombeograd.rs/trke/sezona-2026",
+   "title": "Sezona 2026",
+   "publisher": "JP Hipodrom Beograd",
+   "published": null,
+   "kind": "institution",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://www.hipodrombeograd.rs/tekuca-sezona",
    "title": "Tekuća sezona",
    "publisher": "JP Hipodrom Beograd",
@@ -13695,6 +14537,17 @@
    "lang": "sr",
    "sites": [
     "hipodrom"
+   ]
+  },
+  {
+   "url": "https://biznis.kurir.rs/info-biz/9890268/expo-2027-u-beogradu-ekonomska-prekretnica-za-srbiju",
+   "title": "Ovo Srbija nikada nije imala: Najveći projekat u istoriji koji pomera granice – EXPO je ekonomska prekretnica za našu zemlju",
+   "publisher": "Kurir",
+   "published": "2026-01-21",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
    ]
   },
   {
@@ -13742,6 +14595,17 @@
    ]
   },
   {
+   "url": "https://www.kurir.rs/vesti/politika/10166297/studentska-lista-trazi-da-se-leks-specijalis-za-generalstab-stavi-van-snage",
+   "title": "Studentska lista traži da se leks specijalis za Generalštab stavi van snage",
+   "publisher": "Kurir",
+   "published": "2026-11-18",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00939/",
    "title": "Ippodromo di San Siro (scheda LMD80-00939)",
    "publisher": "Lombardia Beni Culturali",
@@ -13761,6 +14625,17 @@
    "lang": "sr",
    "sites": [
     "hipodrom"
+   ]
+  },
+  {
+   "url": "https://www.masina.rs/beograd-u-pokretu-apeluje-da-se-zaustavi-prodaja-stare-secerane/",
+   "title": "„Beograd u pokretu“ apeluje da se zaustavi prodaja „Stare Šećerane“",
+   "publisher": "Mašina",
+   "published": "2024-05-13",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
    ]
   },
   {
@@ -13871,6 +14746,17 @@
    "lang": "sr",
    "sites": [
     "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://n1info.rs/vesti/a239279-Gradjani-tvrde-nicu-zgrade-na-Hipodromu-Vesic-kaze-glupost/",
+   "title": "Građani tvrde niču zgrade na Hipodromu, Vesić kaže glupost",
+   "publisher": "N1",
+   "published": "2017-04-01",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
    ]
   },
   {
@@ -14017,6 +14903,17 @@
    ]
   },
   {
+   "url": "https://www.nedeljnik.rs/uhapsen-direktor-zavoda-za-zastitu-kulturnih-spomenika-osumnjicen-da-je-falsifikovao-dokument-na-osnovu-kojeg-je-generalstab-skinut-sa-liste-zasticenih-objekata/",
+   "title": "Uhapšen direktor Zavoda za zaštitu kulturnih spomenika: Osumnjičen da je falsifikovao dokument na osnovu kojeg je Generalštab skinut sa liste zaštićenih objekata",
+   "publisher": "Nedeljnik",
+   "published": "2025-05-13",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
    "url": "https://nclurbandesign.org/the-urban-regeneration-project-f1963/",
    "title": "The urban regeneration project F1963",
    "publisher": "Newcastle University Urban Design",
@@ -14025,6 +14922,17 @@
    "lang": "en",
    "sites": [
     "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://nova.rs/vesti/drustvo/ekskluzivno-beograd-2041-sta-sve-krije-novi-generalni-urbanisticki-plan/",
+   "title": "Ekskluzivno: Beograd 2041 – šta sve krije novi Generalni urbanistički plan",
+   "publisher": "Nova.rs",
+   "published": "2022-06-29",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
    ]
   },
   {
@@ -14138,6 +15046,39 @@
    ]
   },
   {
+   "url": "https://www.politika.rs/sr/clanak/297465",
+   "title": "Galop u susret Velikom ratu",
+   "publisher": "Politika",
+   "published": "2014-06-26",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://www.politika.rs/sr/clanak/389829",
+   "title": "Hipodrom će povezati Adu i Košutnjak",
+   "publisher": "Politika",
+   "published": "2017-09-29",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://www.politika.rs/sr/clanak/381279",
+   "title": "Konjički sport na Hipodromu, pozorište u Staroj šećerani",
+   "publisher": "Politika",
+   "published": "2017-05-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://www.politika.rs/sr/clanak/421619/neizvesna-sudbina-topovskih-supa",
    "title": "Neizvesna sudbina Topovskih šupa",
    "publisher": "Politika",
@@ -14226,6 +15167,17 @@
    ]
   },
   {
+   "url": "https://www.slobodnaevropa.org/a/24939065.html",
+   "title": "Ambasador Izraela: Neophodno sačuvati autentičnost logora Topovske šupe",
+   "publisher": "Radio Slobodna Evropa",
+   "published": "2013-03-26",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "topovske-supe"
+   ]
+  },
+  {
    "url": "https://www.slobodnaevropa.org/a/generalstab-srbija-plan/33630192.html",
    "title": "Šta dalje sa Generalštabom",
    "publisher": "Radio Slobodna Evropa",
@@ -14270,6 +15222,17 @@
    ]
   },
   {
+   "url": "https://www.rts.rs/vesti/drustvo/6037990/beogradski-sajam-hala-1-opera-beograd-na-vodi.html",
+   "title": "Hala 1 Beogradskog sajma postaje Dom srpske opere",
+   "publisher": "RTS",
+   "published": "2026-09-11",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://www.rts.rs/page/stories/sr/story/125/drustvo/4364518/hipodrom-beograd-nova-sezona.html",
    "title": "Povratak sa ruba provalije",
    "publisher": "RTS",
@@ -14278,6 +15241,17 @@
    "lang": "sr",
    "sites": [
     "hipodrom"
+   ]
+  },
+  {
+   "url": "https://www.rts.rs/lat/vesti/drustvo/5464390/prodata-stara-secerana-drzava-pravo-prece-kupovine.html",
+   "title": "Stara šećerana prodata na licitaciji, država bi ipak mogla da iskoristi pravo preče kupovine",
+   "publisher": "RTS",
+   "published": "2024-06-11",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
    ]
   },
   {
@@ -14468,6 +15442,17 @@
    ]
   },
   {
+   "url": "https://www.novosti.rs/kultura/vesti/1047733/strah-nada-sada-vlada-kpgt-novu-sezonu-ulazi-kao-gradska-ustanova-kulture-komadom-kreca",
+   "title": "„Strah i nada sada vlada“: KPGT u novu sezonu ulazi kao gradska ustanova kulture",
+   "publisher": "Večernje novosti",
+   "published": "2021-10-24",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
    "url": "https://www.novosti.rs/vesti/beograd.74.html:658855-Ko-merka-hipodrom",
    "title": "Ko merka hipodrom?",
    "publisher": "Večernje novosti",
@@ -14476,6 +15461,17 @@
    "lang": "sr",
    "sites": [
     "hipodrom"
+   ]
+  },
+  {
+   "url": "https://vreme.com/mozaik/beogradska-secerana-kroz-istoriju-da-li-ce-zavrsti-kao-stambeno-poslovni-kompleks-ili-kulturni-centar/",
+   "title": "Beogradska šećerana kroz istoriju: Da li će završiti kao stambeno-poslovni kompleks ili kulturni centar",
+   "publisher": "Vreme",
+   "published": "2024-06-13",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
    ]
   },
   {
@@ -14501,10 +15497,32 @@
    ]
   },
   {
+   "url": "https://vreme.com/kultura/drzava-ipak-nije-otkupila-kompleks-stare-secerane/",
+   "title": "Država ipak nije otkupila kompleks Stare šećerane",
+   "publisher": "Vreme",
+   "published": "2024-07-12",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
    "url": "https://vreme.com/kultura/dubravka-djukanovic-u-prisustvu-vucica-mi-trazili-da-sa-generalstaba-skinem-status-zastite/",
    "title": "Dubravka Đukanović: U prisustvu Vučića mi tražili da sa Generalštaba skinem status zaštite",
    "publisher": "Vreme",
    "published": "2026",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
+   "url": "https://vreme.com/drustvo/studenti-generalstab-ukidanje-leks-specijalisa-kusner/",
+   "title": "Generalštab: Studenti traže ukidanje leks specijalisa",
+   "publisher": "Vreme",
+   "published": "2026-11-19",
    "kind": "press",
    "lang": "sr",
    "sites": [
@@ -14531,6 +15549,17 @@
    "lang": "sr",
    "sites": [
     "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://vreme.com/vesti/beograd-na-vodi-sirenje-ada-ciganlija-sajam-kula-marina/",
+   "title": "Metastaze Beograda na vodi: Umesto Sajma, oblakoder od 120 metara",
+   "publisher": "Vreme",
+   "published": "2026-05-05",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
    ]
   },
   {
@@ -14622,6 +15651,17 @@
    ]
   },
   {
+   "url": "https://vreme.com/mozaik/zasto-halu-1-beogradskog-sajma-projektuje-britanska-firma/",
+   "title": "Zašto Halu 1 Beogradskog sajma projektuje britanska firma",
+   "publisher": "Vreme",
+   "published": "2024-09-16",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://vreme.com/en/vesti/generalstab-raskid-ugovor-dzared-kusner-srbija-penali/",
    "title": "Termination of the Generalštab contract with Jared Kushner's company",
    "publisher": "Vreme (English)",
@@ -14630,6 +15670,28 @@
    "lang": "en",
    "sites": [
     "generalstab"
+   ]
+  },
+  {
+   "url": "https://vreme.com/en/kultura/generalstab-je-kandidat-za-program-7-najugrozenijih-evrope-nostre/",
+   "title": "The General Staff is a candidate for the \"7 Most Threatened\" program of Europa Nostra",
+   "publisher": "Vreme (English)",
+   "published": "2024-11-05",
+   "kind": "press",
+   "lang": "en",
+   "sites": [
+    "generalstab"
+   ]
+  },
+  {
+   "url": "https://vreme.com/vreme/nase-smrti-i-vas-zivot/",
+   "title": "Naše smrti i vaš život",
+   "publisher": "Vreme (Ivan Ivanji; pismo Amija Mura, MYS Architects)",
+   "published": "2013-09-11",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "topovske-supe"
    ]
   },
   {
@@ -14754,6 +15816,17 @@
    ]
   },
   {
+   "url": "https://sr.wikipedia.org/sr-el/Prostorno_kulturno-istorijske_celine_od_izuzetnog_značaja",
+   "title": "Prostorno kulturno-istorijske celine od izuzetnog značaja",
+   "publisher": "Wikipedia (Serbian)",
+   "published": null,
+   "kind": "encyclopedia",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://sr.wikipedia.org/sr-el/%D0%A0%D0%BE%D1%92%D0%B5%D0%BD_%D0%BA%D0%B0%D0%BE_%D1%80%D0%B0%D1%82%D0%BD%D0%B8%D0%BA",
    "title": "Rođen kao ratnik",
    "publisher": "Wikipedia (Serbian)",
@@ -14806,6 +15879,17 @@
    "lang": "sl",
    "sites": [
     "hipodrom"
+   ]
+  },
+  {
+   "url": "https://sr.wikipedia.org/sr-el/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D1%88%D0%B5%D1%9B%D0%B5%D1%80%D0%B0_(%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA)",
+   "title": "Fabrika šećera (spomenik)",
+   "publisher": "Wikipedia (srpski)",
+   "published": null,
+   "kind": "encyclopedia",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
    ]
   },
   {

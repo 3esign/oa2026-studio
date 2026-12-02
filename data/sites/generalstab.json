@@ -60,42 +60,45 @@
     {
       "key": "origin.authors",
       "label": "Architect",
-      "text": "Nikola Dobrović (1897–1967), who won the competition in 1953.",
+      "text": "Nikola Dobrović (12 February 1897 – 11 January 1967), whose design won the 1953 competition.",
       "asOf": "1953",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "naslede-2012-matejic-generalstab",
         "danas-2024-naziv-dobrovic",
         "nova-dobrovic"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "origin.purpose",
       "label": "Original purpose",
-      "text": "Headquarters of the State Secretariat of National Defence (DSNO) and the General Staff of the Yugoslav People's Army (JNA).",
+      "text": "Built in 1956–1965 for the State Secretariat for National Defence (DSZPNO, abbreviated DSNO; later the Federal Secretariat, SSNO), as the seat of the defence ministry and of the General Staff of the Yugoslav People's Army (JNA).",
       "asOf": "1956/1965",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "danas-2024-naziv-dobrovic",
-        "wiki-en-general-staff"
+        "naslede-2012-matejic-generalstab",
+        "wiki-en-general-staff",
+        "docomomo-generalstab"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "fabric.gateConcept",
       "label": "The “city gate”",
-      "text": "Two cascading masses, stepping down on either side of Nemanjina street, form a symbolic city gate when seen from the main railway station below, looking up towards Kneza Miloša. Each is entered through a monumental portico, and the wings are set slightly back from the building line.",
+      "text": "Two dominant, stepped tracts cascade down towards Nemanjina street, which runs between them, and form an urban symbol of a city gate. Both are set back from the building line and entered through two dominant porticos.",
       "asOf": "1956/1965",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "gradjevinarstvo-2009-03-23-nebriga",
+        "docomomo-generalstab",
         "wiki-en-general-staff"
       ],
-      "basis": "matched",
-      "note": "The note marks this reading as confirmed by two or more sources, without naming them."
+      "basis": "cited",
+      "note": "DOCOMOMO Serbia gives the cascades, the gate, the setback and the porticos; Wikipedia gives the street dividing the two parts and the “symbolic gate”. The earlier wording about the view from the railway station is left out: it was only seen in a search snippet of a Peščanik text that returned 403."
     },
     {
       "key": "memory.sutjeskaLegend",
@@ -114,15 +117,17 @@
     {
       "key": "fabric.facade",
       "label": "Facade",
-      "text": "Rough, dark red-brown stone from the Kosjerić area combined with smooth white marble from the island of Brač. Bands and grids of windows, in the spirit of late modernism, are the dominant motif.",
+      "text": "Rough, dark red-brown stone from the Kosjerić area combined with smooth white marble slabs from the island of Brač. Window bands on the façades, shaped in the spirit of late modernism, are the dominant visual motif.",
       "asOf": "1956/1965",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "gradjevinarstvo-2009-03-23-nebriga"
+        "gradjevinarstvo-2009-03-23-nebriga",
+        "nova-dobrovic",
+        "docomomo-generalstab"
       ],
-      "basis": "matched",
-      "note": "The note says the stones were checked in more than one source. A reader's comment naming stone from Tanda near Majdanpek is marked unconfirmed in the note and is left out."
+      "basis": "cited",
+      "note": "The stones are named in Građevinarstvo/Blic (2009), Nova.rs and DOCOMOMO Serbia; the window bands and late modernism in DOCOMOMO Serbia. A reader's comment naming stone from Tanda near Majdanpek is unconfirmed and left out."
     },
     {
       "key": "fabric.structure",
@@ -196,56 +201,62 @@
     {
       "key": "condition.warDamage1999",
       "label": "NATO bombing, 1999",
-      "text": "Hit on the night of 29/30 April 1999, by two strikes about 15 minutes apart, and again on the night of 7/8 May 1999. The buildings were empty. Building A was damaged worst, with its central part collapsed.",
-      "asOf": "1999-04-29/1999-05-08",
+      "text": "Bombed twice within fifteen minutes on 29 April 1999 and again around midnight on 7 May 1999; the complex was empty at the time. Building A suffered most: a 2003 army survey counted 3,497 of its 12,653 m² as totally destroyed, while building B lost about five per cent of its floor area.",
+      "asOf": "1999-04-29/1999-05-07",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-general-staff"
+        "wiki-en-general-staff",
+        "naslede-2012-matejic-generalstab",
+        "gradjevinarstvo-2009-03-23-nebriga"
       ],
-      "basis": "matched",
-      "note": "The note says the dates were checked in more than one source, without naming them."
+      "basis": "cited",
+      "note": "Dates and the empty buildings: Wikipedia. Destroyed area of A: Matejić (2012), after the 2003 army survey. Building B: Građevinarstvo/Blic (2009). The earlier “nights of 29/30 April and 7/8 May” and “central part collapsed” were not found in an opened source."
     },
     {
       "key": "condition.buildingB",
       "label": "Damage to building B",
-      "text": "Building B lost about 5% of its floor area: about one and a half storeys are missing in the damaged section and one column is broken. According to D. Najdanović it is repairable.",
+      "text": "Building B lost about five per cent of its floor area (2009). According to D. Najdanović (2025), about one and a half storeys are missing in the hit section and one column is broken, but the building is mostly stable and the damage is repairable.",
       "attributedTo": "D. Najdanović, Faculty of Civil Engineering, University of Belgrade",
-      "asOf": "2009-03-23",
-      "checked": "2026-12-02",
-      "status": "confirmed",
-      "sources": [
-        "gradjevinarstvo-2009-03-23-nebriga"
-      ],
-      "basis": "matched",
-      "note": "The note marks the source as older than 18 months (state of 2009). Repairability is an expert assessment."
-    },
-    {
-      "key": "condition.interventions",
-      "label": "Interventions after 1999",
-      "text": "In 2006 a technical review by M. Muravljov and D. Najdanović of the Faculty of Civil Engineering approved the IMS Institute's stabilisation designs. The entrance annex of building B was removed at the end of 2013 or in 2014. In 2015–2017 the central part of building A was demolished, new cast slabs were made towards Nemanjina and steel bracing was added. A reconstruction of A “in its original form”, announced in 2017, was not carried out.",
-      "asOf": "2006/2017",
+      "asOf": "2009-03-23/2025-11-08",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "gradjevinarstvo-2009-03-23-nebriga",
-        "wiki-en-general-staff"
+        "forbes-2025-11-08-gf-dokument"
       ],
-      "basis": "matched",
-      "note": "The 2006 review is assigned to the 2009 Građevinarstvo article and the later works to the Wikipedia overview by topic only."
+      "basis": "cited",
+      "note": "The five per cent comes from Građevinarstvo/Blic (2009); the missing storeys, the broken column and repairability are Najdanović's statement to Forbes Srbija (2025). Repairability is an expert assessment."
+    },
+    {
+      "key": "condition.interventions",
+      "label": "Interventions after 1999",
+      "text": "In May 2006 a technical review by M. Muravljov and D. Najdanović, former professors of the Faculty of Civil Engineering, gave a positive opinion on the IMS Institute's designs for removing the damaged parts. The entrance in front of building B was removed in 2013 (Forbes) or 2014 (Wikipedia). From late 2015 to 2017 the central part of building A was demolished, missing concrete elements towards Nemanjina were cast and steel bracing was fitted to the cantilevered bay above the street. A rebuilding of A to its original appearance was planned but not carried out.",
+      "asOf": "2006/2017",
+      "checked": "2026-12-02",
+      "status": "confirmed",
+      "sources": [
+        "forbes-2025-11-08-gf-dokument",
+        "wiki-en-general-staff",
+        "narodnaskupstina-2025-predlog-lex-specialis"
+      ],
+      "basis": "cited",
+      "note": "The 2006 review and the 2015–2017 works: Forbes Srbija (2025). The 2014 annex removal and the plan to rebuild: Wikipedia. Casting and steel bracing (2015–2016): explanatory memorandum of the 2025 law proposal. The 2009 Građevinarstvo article does not mention the 2006 review and was removed from this claim."
     },
     {
       "key": "condition.overall",
       "label": "Condition",
-      "text": "Building A is a partly demolished ruin held by steel bracing. Building B is largely stable, with a damaged section towards Nemanjina. Since the army billboard was removed in December 2025 the ruin is fully exposed to view. In January 2026 the Ministry of Defence itself cited a risk of further collapse onto traffic and pedestrians.",
+      "text": "Building A is a partly demolished ruin; its cantilevered section above Nemanjina was held with steel bracing in 2015–2016. Building B is, according to D. Najdanović (2025), mostly stable. The army billboard along the façade was removed on 18 December 2025, and the President said it had hidden how much of the building was destroyed. In January 2026 the Ministry of Defence warned that further collapse could endanger traffic and the lives of passers-by.",
       "asOf": "2026-01-29",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "021-2026-01-29-stabilnost",
-        "n1-2025-12-pano"
+        "n1-2025-12-pano",
+        "forbes-2025-11-08-gf-dokument",
+        "narodnaskupstina-2025-predlog-lex-specialis"
       ],
-      "basis": "matched",
+      "basis": "cited",
       "note": "No source records any demolition after 2017; the note concludes that the complex was still standing on 2 December 2026."
     },
     {
@@ -286,61 +297,67 @@
     {
       "key": "dispute.unlawfulDelisting",
       "label": "Legality of the delisting",
-      "text": "The professional staff of the Republic Institute and the legal NGO RERI call the 2024 delisting unlawful, because Article 61 of the heritage law allows only a property that has been “destroyed or has disappeared” to be removed from the register. At the same session the Government also changed the protection of the Kneza Miloša spatial ensemble.",
+      "text": "The professional staff of the Republic Institute (statement of 18 November 2024) say the Government grossly violated the Law on Cultural Heritage by deciding without the prior steps the law requires, and that the buildings do not meet Article 61, which covers a property that has been “destroyed or has disappeared”. RERI finds the delisting very probably unlawful. At the same session the Government also removed parcels 804/2 and 969/1 from the Kneza Miloša spatial cultural-historical ensemble.",
       "attributedTo": "RERI; professional staff of the Republic Institute for the Protection of Cultural Monuments",
-      "asOf": "2024-11-15",
+      "asOf": "2024-11-19",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "danas-2024-11-19-strucna-sluzba",
         "reri-2024-brisanje"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "RERI says “with a high degree of probability” unlawful and quotes the Institute's deputy director that no case on the change of status reached the Institute. The Kneza Miloša amendment is in the Danas text of the staff statement, not in RERI."
     },
     {
       "key": "planning.lexSpecialis",
       "label": "Special law",
       "current": true,
-      "text": "On 7 November 2025 the National Assembly adopted, by 130 votes to 40, the “Law on special procedures for the realisation of the project of revitalisation and development of the location in Belgrade between Kneza Miloša, Masarikova, Birčaninova and Resavska streets”. It came into force on 8 November 2025; Article 9 declares the 2005 decision void. On 3 December 2025 an “authentic interpretation” extended the removal of protection to the whole surrounding zone.",
+      "text": "On 7 November 2025 the National Assembly adopted, with 130 of 171 deputies present in favour and 40 against, the “Law on special procedures for the realisation of the project of revitalisation and development of the location in Belgrade between Kneza Miloša, Masarikova, Birčaninova and Resavska streets”. It came into force the next day; the law ended the 2005 protection decision, and its Article 9 orders the heritage institute and the cadastre to delete the buildings from their registers within 15 days. On 3 December 2025 the Assembly adopted, 140 to 30, an “authentic interpretation” meant to lift also the 2020 protection of the Kneza Miloša area from the site.",
       "asOf": "2025-12-03",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "n1-2025-11-07-lex-specialis",
+        "021-2025-12-03-tumacenje",
+        "021-2025-11-21-ts-tumacenje",
         "wiki-en-general-staff"
       ],
-      "basis": "matched",
-      "note": "The note cites the authentic interpretation through English Wikipedia, which in turn cites Danas and Forbes. Transparency Serbia called it “triple legal violence”."
+      "basis": "cited",
+      "note": "Vote and title: N1. Entry into force, Article 9 and the interpretation: 021.rs (3 December 2025). Transparency Serbia said the Assembly had declared an individual administrative act void and called the interpretation “triple legal violence” (021.rs, 21 November 2025). Opposition deputies said the interpretation reaches a much wider zone."
     },
     {
       "key": "planning.status",
       "label": "Planning framework",
-      "text": "The special law of November 2025, written for the investor's project, is still in force. The investor has left and the contract has been terminated; no new project has been announced.",
-      "asOf": "2026-11",
+      "text": "The special law of November 2025 is still in force: on 18–19 November 2026 the Student List and the student movement demanded that the new Assembly repeal it. The contract with the investor was terminated on 16 November 2026 with no mutual claims, and the ministry said it knew of no new partner or project.",
+      "asOf": "2026-11-19",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "n1-2025-11-07-lex-specialis",
-        "vreme-en-2026-11-14-raskid",
-        "n1-2026-11-plan-studentske-liste"
+        "kurir-2026-11-18-van-snage",
+        "vreme-2026-11-19-studenti",
+        "insajder-2026-11-16-raskid",
+        "vreme-en-2026-11-14-raskid"
       ],
-      "basis": "matched",
-      "note": "No detailed regulation plan for the block is mentioned in the research note."
+      "basis": "cited",
+      "note": "No opened source says in so many words that the law is in force; it follows from the demands for its repeal. No detailed regulation plan for the block is known. The date of the termination agreement is disputed (see dispute.contractTermination)."
     },
     {
       "key": "planning.newMajorityIntent",
       "label": "Intentions of the new majority",
       "current": true,
-      "text": "The Student List says its priority is to repeal the special law urgently, restore protection and raise the complex to a cultural property of exceptional importance, then restore it, possibly for museum or cultural use. A request filed with the Constitutional Court almost two years earlier is still undecided.",
+      "text": "The Student List calls repealing the special law one of the first tasks of the new Assembly and wants full legal protection for the complex. Its candidate Estela Radonjić Živkov says restoring the monument status is urgent, a proposal to make it a cultural property of exceptional importance will follow, and restoration is possible; museum and other cultural uses are being considered. A Constitutional Court initiative filed almost two years earlier is still undecided.",
       "attributedTo": "Estela Radonjić Živkov, conservator, Student List",
-      "asOf": "2026-11",
+      "asOf": "2026-11-18",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "kurir-2026-11-18-van-snage",
         "n1-2026-11-plan-studentske-liste",
         "kurir-2026-11-17-muzej"
       ],
-      "basis": "matched",
-      "note": "A stated intention, not a decision. Confirmed means only that the statement was published."
+      "basis": "cited",
+      "note": "A stated intention, not a decision. The museum and cultural uses come from Kurir's sources close to the Student List, not from a direct quotation."
     },
     {
       "key": "planning.repealBill",
@@ -366,14 +383,15 @@
     {
       "key": "planning.studentCompetition2022",
       "label": "Student competition, 2022",
-      "text": "A student competition of the Faculty of Architecture and SANU for the reconstruction announced its results on 17 May 2022. The proposed uses were administration, culture and communications, and a memorial.",
-      "asOf": "2022-05-17",
+      "text": "The Faculty of Architecture of the University of Belgrade and SANU, with BINA, held a student competition for an outline design for the reconstruction, asking for a concept for a new use of building A. The final results were scheduled for 17 May 2022.",
+      "asOf": "2022-03-10/2022-05-17",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "gradnja-2022-konkurs"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "The source is the competition announcement. The proposed uses (administration, culture and communications, a memorial) were not found in it and are left out."
     },
     {
       "key": "ownership.owner",
@@ -411,7 +429,7 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "Active and in court: criminal proceedings over the 2024 delisting continue before the Special Department of the Higher Court in Belgrade, and an initiative before the Constitutional Court is undecided. The investor contract has ended, but the protection has not been restored.",
+      "text": "Active and in court: the criminal case over the 2024 delisting is before the Special Department of the Higher Court in Belgrade (sixth hearing on 23 November 2026, next on 21 December), and a Constitutional Court initiative filed almost two years earlier is undecided. The investor contract has been terminated, but protection has not been restored.",
       "value": {
         "level": "in-court"
       },
@@ -420,23 +438,26 @@
       "status": "confirmed",
       "sources": [
         "srpske-2026-11-23-rociste",
-        "n1-2026-11-plan-studentske-liste"
+        "birn-2026-02-04-pocelo-sudjenje",
+        "n1-2026-11-plan-studentske-liste",
+        "vreme-2026-11-19-studenti"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "dispute.investorContract2024",
       "label": "The 2024 investor contract",
-      "text": "Announced and then approved between March and May 2024: a contract with Atlantic Incubation Partners LLC, linked to Jared Kushner's Affinity Partners, for a 99-year lease without a fee. The State undertook to remove the protection and demolish the buildings by May 2026, or pay damages of up to €50 million.",
+      "text": "In March 2024 plans were reported to lease the complex for 99 years to Atlantic Incubation Partners LLC, linked to Jared Kushner (whose Affinity Partners later withdrew); the contract was signed in May 2024 after Government approval. Serbia undertook to remove the protection, demolish the buildings at its own expense and cede the land free of charge for 99 years by May 2026, or face compensation of up to €50 million.",
       "asOf": "2024-03/2024-05",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "wiki-en-general-staff",
-        "vreme-en-2026-11-14-raskid"
+        "vreme-en-2026-11-14-raskid",
+        "rse-2025-12-22-sta-dalje"
       ],
-      "basis": "matched",
-      "note": "The note marks the terms as confirmed by two or more sources, without naming them."
+      "basis": "cited",
+      "note": "Terms and deadline: Vreme (English, 2026). March 2024 and the 99-year lease: Wikipedia. Affinity Partners: Radio Slobodna Evropa (2025)."
     },
     {
       "key": "dispute.directorResignation",
@@ -457,17 +478,19 @@
       "key": "dispute.criminalCase",
       "label": "Criminal case",
       "current": true,
-      "text": "On 13–14 May 2025 the Prosecutor's Office for Organised Crime detained Goran Vasić, acting director of the Republic Institute, on suspicion of forging the proposal to end the monument status without the conservators; the prosecution said he admitted it. On 15 December 2025 it filed an indictment proposal against minister of culture Nikola Selaković, Slavica Jelača, Vasić and Aleksandar Ivanović. At the sixth hearing, on 23 November 2026, all the accused denied the charges, Vasić included; the next hearing is on 21 December 2026.",
+      "text": "After searches on 12 May 2025 the Prosecutor's Office for Organised Crime arrested Goran Vasić, acting director of the Republic Institute, on suspicion of forging the proposal to end the monument status, which according to the prosecution was drawn up without the Institute's conservators; after questioning on 14 May the prosecution said he admitted it. On 15 December 2025 it filed an indictment proposal against Nikola Selaković, Slavica Jelača, Vasić and Aleksandar Ivanović. Before the Special Department of the Higher Court all four pleaded not guilty and Vasić denied having confessed; the sixth hearing was on 23 November 2026 and the next is on 21 December 2026.",
       "asOf": "2026-11-23",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "nedeljnik-2025-05-13-hapsenje-vasic",
         "n1-2025-05-14-vasic",
-        "rse-2025-12-22-sta-dalje",
+        "birn-2026-02-04-pocelo-sudjenje",
+        "birn-2026-06-10-odbrana",
         "srpske-2026-11-23-rociste"
       ],
-      "basis": "matched",
-      "note": "Aleksandar Vučić said in May 2025 that there was “no forgery”. All named persons are accused, not convicted."
+      "basis": "cited",
+      "note": "All named persons are accused, not convicted. Aleksandar Vučić's May 2025 remark that there was “no forgery” was not checked in this pass."
     },
     {
       "key": "dispute.investorContractEnded",
@@ -516,28 +539,31 @@
     {
       "key": "context.endangeredList",
       "label": "Europa Nostra 7 Most Endangered",
-      "text": "Europa Nostra Serbia nominated the complex in October 2024. On 18 March 2025 it was placed on the final list of the Europa Nostra and EIB Institute 7 Most Endangered programme for 2025, and an expert mission visited Belgrade on 23–27 June 2025.",
+      "text": "Europa Nostra Serbia nominated the complex (reported on 5 November 2024). On 18 March 2025 Europa Nostra and the EIB Institute named it one of Europe's 7 Most Endangered heritage sites for 2025, and a mission visited Belgrade on 23–27 June 2025.",
       "asOf": "2025-06-27",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "vreme-en-2024-11-05-nominacija",
+        "europanostra-2025-03-18-lista",
         "7me-2025-03-18-generalstab",
         "europanostra-2025-06-misija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "context.elections2026",
       "label": "Change of majority",
       "current": true,
-      "text": "In the parliamentary elections of 25 October 2026 the Student List won 140 of 250 seats and United Serbia 103. The Assembly was constituted on 17 November 2026; a new government had not yet been elected, with a 90-day deadline.",
+      "text": "In the parliamentary elections of 25 October 2026 the Student List won 140 of 250 seats and “Aleksandar Vučić – United Serbia” 103. On 17 November 2026 the mandates of all 250 deputies were verified and the Assembly was constituted, which started the 90-day deadline for forming a new government.",
       "asOf": "2026-11-17",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "crta-2026-11-rezultati"
+        "crta-2026-11-rezultati",
+        "b92-2026-11-22-konstitutivna"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "memory.symbolism",
@@ -578,14 +604,14 @@
     {
       "key": "access.photography",
       "label": "Photography",
-      "text": "In 2025 a soldier interrupted a Nova.rs news crew filming the building.",
-      "asOf": "2025",
+      "text": "In May 2025 a member of the Serbian Army approached a Nova.rs crew photographing the building and forbade further filming.",
+      "asOf": "2025-05-18",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "nova-2025-fotografisanje"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "access.fence",
@@ -1709,6 +1735,126 @@
       "publisher": "Danas",
       "url": "https://www.danas.rs/vesti/ekonomija/investitor-beograd-na-vodi-kusner/",
       "published": "2025-12",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "docomomo-generalstab",
+      "title": "Generalštab – kompleks zgrada Saveznog sekretarijata za narodnu odbranu (SSNO)",
+      "publisher": "DOCOMOMO Srbija",
+      "url": "http://www.docomomo-serbia.org/registar/generalstab-kompleks-zgrada-saveznog-sekretarijata-za-narodnu-odbranu-ssno/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2024-11-19-strucna-sluzba",
+      "title": "Otvara se pitanje nezaustavljivog bezvlašća: Stručna služba Republičkog zavoda za zaštitu spomenika kulture povodom odluke Vlade da ukine status kulturnog dobra Generalštabu",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/kultura/otvara-se-pitanje-nezaustavljivog-bezvlasca-strucna-sluzba-republickog-zavoda-za-zastitu-spomenika-kulture-povodom-odluke-vlade-da-ukine-status-kulturnog-dobra-generalstabu/",
+      "published": "2024-11-19",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "021-2025-11-21-ts-tumacenje",
+      "title": "Autentično tumačenje zakona o Generalštabu: „Trostruko pravno nasilje“",
+      "publisher": "021.rs",
+      "url": "https://www.021.rs/info/srbija/427392/autenticno-tumacenje-zakona-o-generalstabu-trostruko-pravno-nasilje",
+      "published": "2025-11-21",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "021-2025-12-03-tumacenje",
+      "title": "Skupština usvojila autentično tumačenje leks specijalisa za Generalštab",
+      "publisher": "021.rs",
+      "url": "https://www.021.rs/info/srbija/428497/skupstina-usvojila-autenticno-tumacenje-leks-specijalisa-za-generalstab",
+      "published": "2025-12-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "kurir-2026-11-18-van-snage",
+      "title": "Studentska lista traži da se leks specijalis za Generalštab stavi van snage",
+      "publisher": "Kurir",
+      "url": "https://www.kurir.rs/vesti/politika/10166297/studentska-lista-trazi-da-se-leks-specijalis-za-generalstab-stavi-van-snage",
+      "published": "2026-11-18",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2026-11-19-studenti",
+      "title": "Generalštab: Studenti traže ukidanje leks specijalisa",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/drustvo/studenti-generalstab-ukidanje-leks-specijalisa-kusner/",
+      "published": "2026-11-19",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "nedeljnik-2025-05-13-hapsenje-vasic",
+      "title": "Uhapšen direktor Zavoda za zaštitu kulturnih spomenika: Osumnjičen da je falsifikovao dokument na osnovu kojeg je Generalštab skinut sa liste zaštićenih objekata",
+      "publisher": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/uhapsen-direktor-zavoda-za-zastitu-kulturnih-spomenika-osumnjicen-da-je-falsifikovao-dokument-na-osnovu-kojeg-je-generalstab-skinut-sa-liste-zasticenih-objekata/",
+      "published": "2025-05-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "birn-2026-02-04-pocelo-sudjenje",
+      "title": "Počelo suđenje za Generalštab: Selaković negira krivicu",
+      "publisher": "BIRN Srbija",
+      "url": "https://birn.rs/pocelo-sudjenje-za-generalstab-selakovic-negira-krivicu/",
+      "published": "2026-02-04",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "birn-2026-06-10-odbrana",
+      "title": "Suđenje za Generalštab: Jelača i Vasić izneli odbranu",
+      "publisher": "BIRN Srbija",
+      "url": "https://birn.rs/generalstab-sudjenje-jelaca-vasic-odbrana",
+      "published": "2026-06-10",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-en-2024-11-05-nominacija",
+      "title": "The General Staff is a candidate for the \"7 Most Threatened\" program of Europa Nostra",
+      "publisher": "Vreme (English)",
+      "url": "https://vreme.com/en/kultura/generalstab-je-kandidat-za-program-7-najugrozenijih-evrope-nostre/",
+      "published": "2024-11-05",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "europanostra-2025-03-18-lista",
+      "title": "Europa Nostra and EIB Institute announce Europe’s 7 Most Endangered Heritage Sites for 2025",
+      "publisher": "Europa Nostra",
+      "url": "https://www.europanostra.org/europa-nostra-and-eib-institute-announce-europe-7-most-endangered-heritage-sites-for-2025/",
+      "published": "2025-03-18",
+      "accessed": "2026-12-02",
+      "kind": "ngo",
+      "lang": "en"
+    },
+    {
+      "id": "b92-2026-11-22-konstitutivna",
+      "title": "Nastavak konstitutivne sednice Skupštine Srbije u utorak od 10 časova",
+      "publisher": "B92",
+      "url": "https://www.b92.net/info/politika/287175/nastavak-konstitutivne-sednice-skupstine-srbije-u-utorak-od-10-casova/vest",
+      "published": "2026-11-22",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"

@@ -52,7 +52,7 @@
       "sources": [
         "guinness-dome-record"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "identity.largestDome",
@@ -113,28 +113,31 @@
     {
       "key": "origin.authors",
       "label": "Authors",
-      "text": "The competition was won by Vladeta Maksimović and Milorad Pantović; the city wanted a more modern expression, and Pantović was given a free hand. The structure was designed by Branko Žeželj and Milan Krstić of the IMS Institute, and Olga Divac led the construction.",
+      "text": "The 1953 competition was won by Vladeta Maksimović and Milorad Pantović; in the executed design Pantović appears as sole author, with a substantially changed scheme. Olga Divac, who led the company “Belgrade Fair in Construction”, gave him a free hand; the engineers Branko Žeželj (structure, at the IMS Institute) and Milan Krstić joined the design and construction team.",
       "asOf": "1954/1957",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-hall-1"
+        "wiki-en-belgrade-fair",
+        "gradnja-2023-02-24-rusenje",
+        "guinness-dome-record"
       ],
-      "basis": "matched",
-      "note": "The guide text names only Pantović, Žeželj and Krstić. Maksimović and Olga Divac appear only in the research note."
+      "basis": "cited",
+      "note": "The earlier text said the city wanted a more modern expression; Gradnja.rs (24 Feb 2023) says only that the competition was for a new, larger and more modern complex and does not explain why the design changed, so that part was dropped. Žeželj at IMS is from the Guinness entry; a tie of Krstić to IMS was not found. A Danas column (not opened) reportedly lists Krstić among the winning architects."
     },
     {
       "key": "origin.purpose",
       "label": "Original purpose",
-      "text": "The main exhibition hall of the new Belgrade Fair on the right bank of the Sava. With Halls 2 and 3 it formed the first phase of 1957, the trio of “three domes”.",
+      "text": "The main hall of the new Belgrade Fair on the right bank of the Sava, a complex of three large domes (Halls 1, 2 and 3) and a dozen smaller halls; the first exhibition opened on 23 August 1957.",
       "asOf": "1957",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-belgrade-fair"
+        "wiki-en-belgrade-fair",
+        "gradnja-2023-02-24-rusenje"
       ],
-      "basis": "matched",
-      "note": "The trio of Halls 1, 2 and 3 is marked as verified in the research note, but the source was not recorded."
+      "basis": "cited",
+      "note": "“Main hall” is from Gradnja.rs (“glavnu halu 1”); the three domes, the right bank and the opening date are from English Wikipedia. The earlier wording “first phase of 1957” is not stated in either source and was dropped; Hall 4 was added later (Gradnja.rs)."
     },
     {
       "key": "protection.status",
@@ -218,58 +221,60 @@
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "sajam-calendar-2026"
+        "sajam-2026-10-23-sajam-knjiga"
       ],
-      "basis": "matched",
+      "basis": "cited",
       "note": "The 70th Book Fair is announced for Surčin; the source of that announcement was not recorded."
     },
     {
       "key": "use.fairToday",
       "label": "Events on 2 December 2026",
       "current": true,
-      "text": "On 2 December 2026 Hall 1 has no event. The Water Fair and Forum (Sajam/Forum Voda) runs in Hall 3 from 2 to 4 December. The next programme, the New Year Fair of 11–30 December, has no hall announced yet.",
+      "text": "On 2 December 2026 the only event in the Belgrade Fair calendar is the Water Exhibition and Forum (Sajam/Forum Voda), in Hall 3 from 2 to 4 December. The 64th New Year Fair runs in Hall 1 from 11 to 30 December 2026.",
       "asOf": "2026-12-02",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "sajamvoda-2026",
-        "sajam-calendar-2026"
+        "sajam-calendar-2026",
+        "sajam-2026-novogodisnji-sajam"
       ],
-      "basis": "matched",
-      "note": "The note confirms the hall of the Water Fair; its entry conditions (free for professionals with registration) are unconfirmed."
+      "basis": "cited",
+      "note": "The old text said the New Year Fair had no hall announced; its page on sajam.rs names Hall 1. That Hall 1 is unused on 2 December is read from the calendar, which lists no other event that day. Entry conditions of the Water Fair are not given on its site."
     },
     {
       "key": "planning.status",
       "label": "Plan in force",
-      "text": "By a Government decree of 6 October 2025 (Official Gazette 86/2025) the Belgrade Waterfront area grew from 177 to 329 ha, taking in the Fair, the Terazije terrace and the left bank. After the public review, Halls 1, 2 and 3 and the administration building are to be kept, with public uses (education, health, social care, culture). Other halls, including Hall 4, are not on the list of buildings kept.",
+      "text": "By an amending decree published in the Official Gazette on 6 October 2025, the Belgrade Waterfront plan area grew from 177.27 to 328.96 ha, taking in the Fair, the Terazije terrace park, Čukarički rukavac and the Topčider river corridor on the right bank, and part of the left bank. Hall 1 becomes a cultural building as a protected property; Halls 2 and 3, kept after the review of the draft, form with it and the administration building the core complex, of public use (education, health, social care, culture).",
       "asOf": "2025-10-08",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "beta-2025-10-08-uredba"
       ],
-      "basis": "matched",
-      "note": "The decree itself was not read. Its review was announced after the elections of October 2026; see planning.politicalReview."
+      "basis": "cited",
+      "note": "The decree itself was not read. The gazette issue 86/2025 appears only in the index of the state legal information system (the page renders by script and could not be read), so it is left out of the text. The Beta report does not mention Hall 4 or list buildings to be demolished, so the earlier sentence about Hall 4 was dropped. Its review was announced after the elections of October 2026; see planning.politicalReview."
     },
     {
       "key": "planning.opera",
       "label": "Opera concept",
       "current": true,
-      "text": "A concept by WilkinsonEyre, published in August 2024 without a competition, would place a “box in a box” in Hall 1. In February 2026 Belgrade Waterfront announced opera, theatre and ballet, and cabaret stages with a food hall, under the name “Belgrade Waterfront Marina”; in August 2026 the minister of culture called Hall 1 “the home of Serbian opera”, with a new square, an underground garage and a marina of 117 berths.",
-      "attributedTo": "WilkinsonEyre; Belgrade Waterfront; Nikola Selaković, minister of culture",
+      "text": "A concept by WilkinsonEyre, published in August 2024 with no trace of a public competition, would place a “box in a box” in Hall 1: an opera, a lyric theatre and a black box, with markets on the ground floor and park space. In February 2026 Belgrade Waterfront announced opera, theatre and ballet, and cabaret stages, with a food hall on the cabaret roof, in a new quarter named “Belgrade Waterfront Marina”. On 31 August 2026 the minister of culture said Hall 1 would be “the home of Serbian opera”; on 11 September 2026 the deputy director of Belgrade Waterfront announced a new square, an underground garage and a marina of 117 berths.",
+      "attributedTo": "WilkinsonEyre; Belgrade Waterfront (Aleksandar Trifunović, deputy director); Nikola Selaković, minister of culture",
       "asOf": "2026-09-11",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "archdaily-2024-08-29-wilkinsoneyre",
-        "domus-2024-09-15-wilkinsoneyre",
+        "vreme-2024-09-16-wilkinsoneyre",
         "danas-2026-02-02-konkurs",
         "vreme-2026-02-03-opera",
         "rts-2026-08-31-selakovic",
+        "rts-2026-09-11-dom-opere",
         "naslovi-2026-09-11-rts"
       ],
-      "basis": "matched",
-      "note": "This is a concept and a set of announcements, not a project. The note describes the 2024 concept as lyric theatre, opera and a black box, with a market on the ground floor and a park by the Sava; the 2026 announcements speak of opera, theatre/ballet and cabaret."
+      "basis": "cited",
+      "note": "This is a concept and a set of announcements, not a project. The earlier text gave the square, garage and marina to the minister; RTS of 11 Sep 2026 gives them to Trifunović. The competition Belgrade Waterfront announced in February 2026 is for Halls 2 and 3 only. Domus (15 Sep 2024) returned 403 and was dropped from this claim."
     },
     {
       "key": "planning.operaTerms",
@@ -284,16 +289,18 @@
       "key": "planning.relocation",
       "label": "Move of the Fair to Surčin",
       "current": true,
-      "text": "After EXPO 2027 at Surčin (15 May–15 August 2027), its zone of international participants is meant to become the new Belgrade Fair, with seven halls: six of 90 × 130 m and 10 m high, and a universal hall of 90 × 140 m. The Fair would operate there from 2028.",
+      "text": "After EXPO 2027 at Surčin (15 May–15 August 2027), its zone of international participants is meant to become the new Belgrade Fair, with seven halls joined by annexes: six of 90 × 130 m and 10 m high, and a universal hall of 90 × 140 m and 13 m high. The Fair would operate there from 2028.",
       "attributedTo": "D. Jerinić, director of EXPO 2027",
       "asOf": "2026",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "n1-2026-expo-surcin"
+        "n1-2026-expo-surcin",
+        "kurir-2026-01-21-expo-hale",
+        "exponews-2026-10-23-expo"
       ],
-      "basis": "matched",
-      "note": "The note adds that a feasibility study puts the payback at no less than 27.4 years; the source of that figure was not recorded."
+      "basis": "cited",
+      "note": "The N1 interview with Danilo Jerinić is of 6 August 2025 (seven halls, from 2028); the hall sizes are from Kurir (21 Jan 2026), the zone and dates from Exponews (23 Oct 2026). A Kurir piece of 5 Dec 2025 says the new fair would be ready in 2027. The feasibility-study payback of no less than 27.4 years was not checked."
     },
     {
       "key": "planning.otherHalls",
@@ -320,13 +327,13 @@
         "autonomija-2026-11-03-projekti",
         "danas-2026-12-02-studentska-lista"
       ],
-      "basis": "matched",
+      "basis": "cited",
       "note": "The composition and decisions of the new government were not checked."
     },
     {
       "key": "condition.overall",
       "label": "Condition",
-      "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.",
+      "text": "The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 1 (dangerous) to 6 (good), “less damaged”: damaged concrete cover down to the cables and reinforcement, inadequate fire resistance of the whole ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a main column footing, and radial cracks through the full depth of the ground-floor slab. Of the main V-columns, settlement has stabilised at seven and still grows at one; five have settled no more than 25 mm, one tends to stop at about 50 mm, and one, at 83 mm, shows no sign of stopping.",
       "value": {
         "grade": 4,
         "scale": 6,
@@ -339,22 +346,22 @@
       "sources": [
         "gradnja-2023-09-13-ims"
       ],
-      "basis": "matched",
-      "note": "The note names the IMS study of 2023 (Ivanković, Aranđelović, Petrović); the Gradnja report of 13 September 2023 in the source list covers it. Carbonation depth was also assessed. The force measured in the ring cables (tensofrequency meter) was about 20% above the design value. The recommendation was monitoring, without urgent repair. No newer survey was found. The settlement counts (7 + 5 + 1 + 1) add up to 14 columns, while the note elsewhere gives twelve main V-columns; neither input explains the difference."
+      "basis": "cited",
+      "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found."
     },
     {
       "key": "condition.hallsTwoThree",
       "label": "Condition of Halls 2 and 3",
       "current": true,
-      "text": "In the same IMS assessment of 2023, Hall 2 was rated 4 of 6 and Hall 3 3 of 6, with radial cracks of about 1 mm in the ring beams.",
+      "text": "In the same IMS assessment of 2023, Hall 2 was rated 4 of 6, with damage of minor extent; Hall 3 was rated 3 of 6, with radial cracks about 1 mm wide on the underside of the circular ring slabs, between the middle and outer beams.",
       "asOf": "2023-09-13",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "gradnja-2023-09-13-ims"
       ],
-      "basis": "matched",
-      "note": "The dimensions and structural data of Halls 2 and 3 were not checked. The guide text calls them “the two smaller domes”; the research note does not give their size."
+      "basis": "cited",
+      "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked."
     },
     {
       "key": "condition.leaks",
@@ -1687,6 +1694,76 @@
       "accessed": "2026-12-02",
       "kind": "institution",
       "lang": "en"
+    },
+    {
+      "id": "gradnja-2023-02-24-rusenje",
+      "title": "Rušenje Sajma: Provokacija ili neprijatna realnost?",
+      "publisher": "Gradnja.rs",
+      "url": "https://www.gradnja.rs/rusenje-beogradski-sajam-beograd-na-vodi/",
+      "published": "2023-02-24",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "sajam-2026-10-23-sajam-knjiga",
+      "title": "Počeo 69. Međunarodni beogradski sajam knjiga",
+      "publisher": "Belgrade Fair",
+      "url": "https://sajam.rs/en/the-69th-international-belgrade-book-fair-commences/",
+      "published": "2026-10-23",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "sajam-2026-novogodisnji-sajam",
+      "title": "64th New Year’s Fair",
+      "publisher": "Belgrade Fair",
+      "url": "https://sajam.rs/en/calendar-2026/new-years-fair/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "vreme-2024-09-16-wilkinsoneyre",
+      "title": "Zašto Halu 1 Beogradskog sajma projektuje britanska firma",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/mozaik/zasto-halu-1-beogradskog-sajma-projektuje-britanska-firma/",
+      "published": "2024-09-16",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rts-2026-09-11-dom-opere",
+      "title": "Hala 1 Beogradskog sajma postaje Dom srpske opere",
+      "publisher": "RTS",
+      "url": "https://www.rts.rs/vesti/drustvo/6037990/beogradski-sajam-hala-1-opera-beograd-na-vodi.html",
+      "published": "2026-09-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "kurir-2026-01-21-expo-hale",
+      "title": "Ovo Srbija nikada nije imala: Najveći projekat u istoriji koji pomera granice – EXPO je ekonomska prekretnica za našu zemlju",
+      "publisher": "Kurir",
+      "url": "https://biznis.kurir.rs/info-biz/9890268/expo-2027-u-beogradu-ekonomska-prekretnica-za-srbiju",
+      "published": "2026-01-21",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "exponews-2026-10-23-expo",
+      "title": "EXPO 2027 Beograd: datumi, lokacija i ulaznice",
+      "publisher": "Exponews",
+      "url": "https://exponews.rs/sr/expo-beograd-datumi-lokacija-ulaznice-ocekivati",
+      "published": "2026-10-23",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
     }
   ],
   "provenance": {

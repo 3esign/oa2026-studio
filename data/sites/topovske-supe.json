@@ -184,34 +184,37 @@
       "key": "memory.namesDatabase",
       "label": "Database of names",
       "current": true,
-      "text": "The Centre for Public History keeps a database of the names of the victims, who were all men, Jews and Roma.",
+      "text": "The Centre for Public History’s project site topovskesupe.rs publishes a database of 3,665 names of Jews and Roma who passed through Topovske Šupe and were killed in the mass shootings of autumn 1941; it is incomplete and updated continuously. The camp held men: Jewish men from Banat and Belgrade, and from late October Roma men from Belgrade.",
       "asOf": "2026-12",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "cpi-topovskesupe-database"
+        "cpi-topovskesupe-database",
+        "cpi-topovskesupe-project",
+        "cpi-topovskesupe-camp"
       ],
-      "basis": "matched"
+      "basis": "cited",
+      "note": "The database page itself says only “CPI”; the project page names the Centre for Public History. That the camp held men (women and children stayed in Belgrade Jewish homes) comes from the camp page, not from the database page."
     },
     {
       "key": "memory.romaDay2026",
       "label": "Roma Holocaust Memorial Day 2026",
-      "text": "On 2 August 2026 the European Roma Holocaust Memorial Day was marked on the site itself by ERIAC Serbia, RROMA, Tačka gledišta, the Staro Sajmište Memorial Centre, Terraforming and Igor Jovanović, deputy president of the City Assembly. They asked for a museum and education centre that also focuses on the Roma victims.",
-      "attributedTo": "ERIAC Serbia, RROMA, Tačka gledišta, Staro Sajmište Memorial Centre, Terraforming",
+      "text": "On 2 August 2026 the European Roma Holocaust Memorial Day was marked at Topovske Šupe, organised by ERIAC Serbia with RROMA (North Macedonia), Tačka gledišta, the Staro Sajmište Memorial Centre and Terraforming; Igor Jovanović, deputy president of the Belgrade City Assembly, spoke. A message from Terraforming’s director Miško Stanišić said the site must not stay as it is while there is no museum and education centre dedicated specifically to Roma suffering.",
+      "attributedTo": "ERIAC Serbia (organiser); the museum demand: Miško Stanišić, Terraforming",
       "asOf": "2026-08-02",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "terraforming-2026-08-roma-memorial-day"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "key": "memory.romaMarginalised",
       "label": "Roma memory and joint decisions",
       "current": true,
-      "text": "The heritage belongs to both Jewish and Roma communities, and Roma memory is persistently marginalised. At Cambridge on 7–8 September 2026 Terraforming called for the Roma and Jewish communities to decide about the site together.",
-      "attributedTo": "Terraforming",
+      "text": "At the conference “Holocaust Heritage in the 21st Century” in Cambridge on 7–8 September 2026, Terraforming’s director Miško Stanišić said that in Serbia “Jewish and particularly Roma experiences remain at the margins” and that Roma and Jewish communities must share authority over research, interpretation and decision-making. At the 2 August 2026 commemoration Terraforming wrote that the memory of the site has been sustained above all by Roma and Jewish communities.",
+      "attributedTo": "Terraforming (Miško Stanišić)",
       "asOf": "2026-09",
       "checked": "2026-12-02",
       "status": "confirmed",
@@ -219,8 +222,8 @@
         "terraforming-2026-09-cambridge",
         "terraforming-2026-08-roma-memorial-day"
       ],
-      "basis": "matched",
-      "note": "The research note cites “Terraforming” without naming the article."
+      "basis": "cited",
+      "note": "Neither article says in so many words that the heritage “belongs to both” communities; the earlier wording was a paraphrase and was replaced by what the sources state."
     },
     {
       "key": "use.postwar",
@@ -416,15 +419,20 @@
     {
       "key": "planning.deltaPlanet",
       "label": "The Delta Planet plan",
-      "text": "From 2007 to 2013 Delta planned Delta Planet, about 200,000 m² and €200 million, with two 40-storey towers; the height was reduced in 2007. The Israeli firm MYS (Ami Mur) proposed a memorial at the entrance of the shopping centre. Ruben Fuks and the Federation of Jewish Communities of Serbia opposed the memorial in the shopping centre. The public campaign “A History Lesson” (Čas istorije) followed in 2013.",
-      "asOf": "2007/2013",
+      "text": "Delta Holding, which bought the lot in 2005, announced the Delta Planet shopping centre and two 40-storey business towers; in 2007 new regulation plans cut the allowed height to 20 floors. In 2013 the project was given as 200,000 m² and a €200 million investment. MYS Architects (Ami Mur), on the project since 2005, proposed a memorial on Autokomanda square as part of the shopping centre’s main entrance; the Jewish community rejected building part of the camp wall into the mall, and in March 2013 the Federation of Jewish Communities (Ruben Fuks) said two meetings with Delta had brought no agreement and that the site’s authenticity must be preserved. On 2 June 2013 about fifty people held a public “history lesson” (Čas istorije) at the site.",
+      "asOf": "2005/2013",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "obct-2013-06-19-memory-at-stake"
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-autokomanda",
+        "vreme-2013-09-11-nase-smrti",
+        "rse-2013-03-26-ambasador-izraela",
+        "wiki-en-topovske-supe-camp",
+        "gradnja-2019-02-01-istorija-zakocila"
       ],
-      "basis": "matched",
-      "note": "Marked [V [S]] in the research note without a named source; matched to the 2013 OBCT article."
+      "basis": "cited",
+      "note": "Towers and the 2007 cut to 20 floors: Wikipedia (Autokomanda); Politika (2010s, “Autokomanda između dva para večitih rivala”, 403, not opened) reportedly gives 21 storeys. Area and €200 million: OBCT 2013. Entrance memorial: Ami Mur’s letter in Vreme, 11 Sept 2013. Rejection of the wall in the mall: Wikipedia and Gradnja 2019 (“Jewish organisations/community”, Fuks not named). Fuks: RSE, 26 March 2013. No source names Fuks as opposing the entrance memorial specifically. “Čas istorije” was a single gathering on 2 June 2013 (OBCT), not a campaign."
     },
     {
       "key": "planning.concept2021",
@@ -548,15 +556,15 @@
     {
       "key": "dispute.sjos2018",
       "label": "The 2018 consent to relocation",
-      "text": "In 2018 a vice-president of the Federation of Jewish Communities, without the board's knowledge, signed consent to relocating a camp building and fitting it into the shopping centre. The board condemned it.",
-      "asOf": "2018",
+      "text": "On 25 January 2018 Danilo Medić, as vice-president of the Federation of Jewish Communities of Serbia, signed on Jewish Community of Belgrade letterhead a letter consenting to moving a preserved camp building from its original position and incorporating it into the future commercial building of the investor Autokomanda d.o.o.; it was done without the knowledge of members of the Executive Board, and the Board sharply condemned it on 22 April 2018.",
+      "asOf": "2018-01-25/2018-04-22",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "savezjos-2021-03-14-obnova"
       ],
-      "basis": "matched",
-      "note": "The research note cites “SJOS” without naming the article; the only SJOS text in the source list is of March 2021."
+      "basis": "cited",
+      "note": "SJOS, 14 March 2021: the letter surfaced in March 2018 at the City Institute for the Protection of Cultural Monuments; the text speaks of eight of the 23 Executive Board members present who had not known of it."
     },
     {
       "key": "dispute.romaConsent",
@@ -619,15 +627,16 @@
     {
       "key": "context.setting",
       "label": "Surroundings",
-      "text": "The site lies beside the Autokomanda interchange (1967–74, twelve bridges and loops on the E-75 motorway), Bulevar oslobođenja and Tabanovačka street. The Partizan and Crvena zvezda stadiums are to the south.",
+      "text": "The site lies at the Autokomanda interchange on the Belgrade–Niš motorway (built 1967–74; 12 bridges, all rebuilt in 2006–07), within the complex by Tabanovačka street; Bulevar oslobođenja is one of the area’s main streets, and the Partizan and Crvena zvezda stadiums are nearby.",
       "asOf": "1974",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "wiki-en-autokomanda"
+        "wiki-en-autokomanda",
+        "wiki-en-topovske-supe-camp"
       ],
-      "basis": "matched",
-      "note": "The research note cites “en.wikipedia” without naming the article."
+      "basis": "cited",
+      "note": "The Autokomanda article gives no E-route number and no direction for the stadiums; “E-75” and “to the south” were removed. Tabanovačka: Wikipedia (camp article)."
     },
     {
       "key": "context.entrance",
@@ -1711,6 +1720,36 @@
       "kind": "ngo",
       "lang": "sr",
       "accessed": "2026-12-02"
+    },
+    {
+      "id": "vreme-2013-09-11-nase-smrti",
+      "title": "Naše smrti i vaš život",
+      "publisher": "Vreme (Ivan Ivanji; pismo Amija Mura, MYS Architects)",
+      "url": "https://vreme.com/vreme/nase-smrti-i-vas-zivot/",
+      "published": "2013-09-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "gradnja-2019-02-01-istorija-zakocila",
+      "title": "Istorija zakočila izgradnju Delta planeta",
+      "publisher": "Gradnja (Marko Stojanović)",
+      "url": "https://www.gradnja.rs/istorija-zakocila-izgradnju-novog-delta-planeta/",
+      "published": "2019-02-01",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rse-2013-03-26-ambasador-izraela",
+      "title": "Ambasador Izraela: Neophodno sačuvati autentičnost logora Topovske šupe",
+      "publisher": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/24939065.html",
+      "published": "2013-03-26",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
     }
   ],
   "provenance": {
