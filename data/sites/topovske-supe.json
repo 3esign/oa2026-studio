@@ -838,14 +838,18 @@
       "basis": "cited"
     },
     {
-      "date": "2007/2013",
-      "text": "Delta plans the Delta Planet shopping centre, about 200,000 m² with two 40-storey towers and a memorial at its entrance. Ruben Fuks and the Federation of Jewish Communities object.",
+      "date": "2005/2013",
+      "text": "Delta, which bought the land in 2005, plans the Delta Planet shopping centre of about 200,000 m² and two 40-storey business towers; its architects propose a memorial as part of the main entrance. Jewish organisations object. Ruben Fuks, president of the Federation of Jewish Communities, says in 2013 that no agreement has been reached and the authenticity of the site must be preserved.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "obct-2013-06-19-memory-at-stake"
+        "obct-2013-06-19-memory-at-stake",
+        "wiki-en-autokomanda",
+        "wiki-en-topovske-supe-camp",
+        "vreme-2013-09-11-nase-smrti",
+        "rse-2013-03-26-ambasador-izraela"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2009",
@@ -870,14 +874,14 @@
       "basis": "cited"
     },
     {
-      "date": "2013",
-      "text": "The public campaign “A History Lesson” (Čas istorije).",
+      "date": "2013-06-02",
+      "text": "About fifty people, among them researchers, activists, members of the Jewish community and relatives of victims, hold a “History Lesson” (Čas istorije) on the site against the shopping-centre plans.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
         "obct-2013-06-19-memory-at-stake"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2015",
@@ -912,14 +916,14 @@
       "basis": "cited"
     },
     {
-      "date": "2018",
-      "text": "A vice-president of the Federation of Jewish Communities signs consent to relocating a camp building into the shopping centre without the board's knowledge. The board condemns it.",
+      "date": "2018-01-25/2018-04-22",
+      "text": "On 25 January 2018 Danilo Medić, as vice-president of the Federation of Jewish Communities, signs consent to moving a preserved camp building from its original position and integrating it into the planned commercial building, without the knowledge of eight of the 23 Executive Board members. On 22 April the Federation sharply condemns it.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
         "savezjos-2021-03-14-obnova"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2018-05",
@@ -1037,23 +1041,23 @@
     },
     {
       "date": "2026-08-02",
-      "text": "The European Roma Holocaust Memorial Day is marked on the site, with calls for a museum and education centre.",
+      "text": "The European Roma Holocaust Memorial Day is marked on the site, organised by ERIAC Serbia with partners. Terraforming calls for a functioning museum and education centre dedicated specifically to Roma suffering.",
       "kind": "memory",
       "status": "confirmed",
       "sources": [
         "terraforming-2026-08-roma-memorial-day"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-09-07/2026-09-08",
-      "text": "At Cambridge, Terraforming calls for joint decisions by the Roma and Jewish communities.",
+      "text": "At a Holocaust heritage conference in Cambridge, Terraforming’s director Miško Stanišić says the Roma and Jewish communities must share authority over research, interpretation and decision-making.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
         "terraforming-2026-09-cambridge"
       ],
-      "basis": "matched"
+      "basis": "cited"
     }
   ],
   "actors": [

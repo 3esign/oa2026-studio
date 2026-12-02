@@ -674,21 +674,21 @@
       "kind": "origin",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat",
-        "danas-2018-02-25-istorija"
+        "danas-2018-02-25-istorija",
+        "wiki-en-belgrade-hippodrome"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1863-04-14",
-      "text": "First races on Belgrade's first racecourse, between today's Bulevar kralja Aleksandra and Kraljice Marije streets, under Prince Mihailo.",
+      "text": "First gallop races on Belgrade's first racecourse, organised by Prince Mihailo and the Serbian government, on ground today between Bulevar kralja Aleksandra and Kraljice Marije streets.",
       "kind": "origin",
       "status": "confirmed",
       "sources": [
         "hipodrom-istorijat",
         "danas-2018-02-25-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1890",
@@ -696,31 +696,33 @@
       "kind": "origin",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "hipodrom-istorijat",
+        "wiki-sh-hipodrom-beograd"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "1863/1906",
-      "dateText": "until 1906",
-      "text": "The racecourse moves to Bara Venecija and then to Banjica, where it stays until 1906.",
+      "date": "1890/1906",
+      "dateText": "1890 or after 1906",
+      "text": "Sources differ on when racing leaves the first course for Bara Venecija and then Banjica: the operator says the move to Bara Venecija came with the riders' association in 1890 and to Banjica a season later; Danas says the first course was used until 1906 and only then moved.",
       "kind": "origin",
-      "status": "confirmed",
+      "status": "disputed",
       "sources": [
-        "hipodrom-istorijat"
+        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1912",
-      "text": "The Ministry of National Economy allocates the land at Careva ćuprija to the riders' association, on the initiative of Vladislav Ribnikar.",
+      "text": "The Ministry of National Economy (minister Jaša Prodanović) allocates the land at Careva ćuprija to the riders' association, after Vladislav Ribnikar's campaign for a permanent racecourse.",
       "kind": "origin",
       "status": "confirmed",
       "sources": [
         "hipodrom-istorijat",
         "danas-2018-02-25-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1914",
@@ -742,61 +744,65 @@
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "belgradebeat-hipodrom",
+        "politika-2017-04-08-trka-zasad-nema"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1921",
-      "text": "The first full season: 16 race days, the first derby and the City of Belgrade Race. The royal, or honorary, grandstand dates from this year.",
+      "text": "The first full season after the war: 16 race days, the first gallop derby and the City of Belgrade Race. The royal grandstand is built this year.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat",
+        "danas-2018-02-25-istorija",
+        "wiki-sh-hipodrom-beograd",
         "vreme-2007-03-22-grad-konja"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1930-09",
-      "text": "Trotting races begin.",
+      "text": "The first trotting races, exhibition in character, are held.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "wiki-sh-hipodrom-beograd",
+        "belgradebeat-hipodrom"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "1934",
-      "text": "A decree renews the lease for 75 years at 1 dinar a year.",
+      "date": "1934-09-03",
+      "text": "A decree of the Council of Ministers leases the same land to the riders' association for 75 years at 1 dinar a year.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "wiki-sh-hipodrom-beograd"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1940",
-      "text": "A bust of Vladislav Ribnikar by Dušan M. Jovanović is put up.",
+      "text": "A bust of Vladislav Ribnikar by Dušan M. Jovanović is put up for the 50th anniversary of the riders' association.",
       "kind": "memory",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "danas-2018-02-25-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1948/1949",
-      "text": "Nationalised; it becomes a state enterprise.",
+      "text": "Nationalised. In 1948 the riders' association is dissolved, its property confiscated and the Hippodrome made a state enterprise; other sources date the nationalisation to 1949.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat",
+        "vreme-2007-03-22-grad-konja",
+        "danas-2018-02-25-istorija",
         "wiki-en-belgrade-hippodrome"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1980",
@@ -804,20 +810,20 @@
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "danas-2018-02-25-istorija",
+        "politika-2014-06-26-galop"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "1981",
-      "text": "The festival “Hipodrom '81” draws 36,000 visitors.",
+      "date": "1981-09-05/1981-09-06",
+      "text": "The rock festival “Hipodrom '81” draws 36,000 visitors.",
       "kind": "memory",
       "status": "confirmed",
       "sources": [
-        "wiki-en-belgrade-hippodrome",
-        "wiki-sh-hipodrom-beograd"
+        "wiki-en-belgrade-hippodrome"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1987",
@@ -825,20 +831,19 @@
       "kind": "protection",
       "status": "confirmed",
       "sources": [
-        "markomilpopovic-2026-02-topcider",
-        "kultura-rs-topcider"
+        "markomilpopovic-2026-02-topcider"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1988",
-      "text": "The City gives the land for 30 years to DP “Hipodrom Beograd”.",
+      "text": "The City Assembly gives the land for 30 years to the socially owned company “Hipodrom Beograd”.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "danas-2018-02-25-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1999-10-30",
@@ -859,50 +864,55 @@
       "kind": "memory",
       "status": "confirmed",
       "sources": [
-        "wiki-en-belgrade-hippodrome",
         "wiki-sh-hipodrom-beograd"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2006/2008",
-      "text": "Bankruptcy proceedings begin in 2006 and are suspended in 2008.",
+      "text": "Bankruptcy proceedings begin in 2006 and are lifted in 2008.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat"
+        "wiki-en-belgrade-hippodrome",
+        "politika-2014-06-26-galop"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2008-02-29",
-      "text": "The public company JP “Hipodrom Beograd”, founded and owned by the City of Belgrade, takes over the site.",
+      "text": "By decision of the City Assembly the company becomes the public company JP “Hipodrom Beograd”, owned by the City of Belgrade.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
+        "wiki-sh-hipodrom-beograd",
         "hipodrom-istorijat"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "2017-03",
-      "text": "Goran Vesić speaks of the Hippodrome's debts and of a “new location”. The 2017 season is cancelled, the first time after 94 seasons.",
+      "date": "2017-03/2017-04",
+      "text": "Goran Vesić calls the Hippodrome company loss-making and says a place must be found where it can best develop. In April it is reported that there will be no 2017 season, the first time after 94 seasons.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "n1-2017-04-01-vesic",
         "novosti-2017-ko-merka"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "2017-03-30",
-      "text": "The petition “Spasimo Beogradski hipodrom” opens; it gathers about 10,100 signatures.",
+      "date": "2017-03/2017-04-01",
+      "dateText": "by 1 April 2017",
+      "text": "The petition “Spasimo Beogradski hipodrom” is under way; it gathers 10,137 signatures.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
-        "peticije-2017-spasimo-hipodrom"
+        "peticije-2017-spasimo-hipodrom",
+        "n1-2017-04-01-vesic"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2017-04-08",
@@ -915,45 +925,45 @@
       "basis": "cited"
     },
     {
-      "date": "2017-09",
-      "text": "An urban design competition is won by a scheme that keeps the racecourse at 27.4 ha and renews the main grandstand. It is not built.",
+      "date": "2017-09-28",
+      "text": "An urban design competition for the wider Hippodrome area is decided. The winning scheme keeps the racecourse at 27.4 ha, keeps the honorary grandstand and renews the main one.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "n1-2017-konkurs"
+        "politika-2017-09-29-pobednice"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2018",
-      "text": "The 30-year land contract of 1988 expires. Politika reports a protest to save the Hippodrome.",
+      "text": "The 1988 land-use contract is due to expire in spring 2018 and has not been renewed. In February riders and the association “Hipodrom u Beogradu” protest with horses in front of the City Assembly to save the Hippodrome.",
       "kind": "dispute",
       "status": "confirmed",
       "sources": [
-        "hipodrom-istorijat",
-        "politika-2018-protest"
+        "politika-2018-protest",
+        "ekspres-2018-02-26-apel"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2021",
-      "text": "Belgrade Waterfront buys the neighbouring Jugopetrol land for €27 million.",
+      "text": "Belgrade Waterfront buys the neighbouring Jugopetrol land at public auction for €27 million.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
         "n1-2025-05-28-kule"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2022-06",
-      "text": "The draft General Urban Plan 2041 goes to early public review, with a new hippodrome at Ovča. It has not been adopted.",
+      "text": "The draft General Urban Plan 2041 goes to early public review, with a new hippodrome at Ovča.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
         "ekapija-2022-gup-2041"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2025-05",
@@ -967,23 +977,25 @@
     },
     {
       "date": "2026-04-26",
-      "text": "The 2026 gallop season opens with the Ribnikar Memorial.",
+      "text": "The 2026 gallop season opens; the main race of the day is the Vladislav Ribnikar race.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "beograd-2026-galopska-sezona"
+        "beograd-2026-04-23-otvaranje",
+        "hipodrom-2026-trkacki-dan-1"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-05",
-      "text": "A BW Marina plan for the Belgrade Fair is published, with a 120 m tower and an opera in Hall 1.",
+      "text": "Belgrade Waterfront announces “Marina” on the Belgrade Fair site, with a 120 m tower and an opera in a renovated Hall 1.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
+        "vreme-2026-05-05-bnv-sajam",
         "n1-2026-bnv-plan"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-05-26",
@@ -997,33 +1009,35 @@
     },
     {
       "date": "2026-08",
-      "text": "Towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges go to public review.",
+      "text": "Towers of 85–100 m on the New Belgrade bank between the Gazela and Ada bridges go to public review, until 28 August.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
         "n1-2026-bnv-plan"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-09-05",
-      "text": "The Hippodrome hosts an obstacle (OCR) race.",
+      "text": "The Hippodrome hosts its first team obstacle (OCR) race, with more than 100 competitors.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "beograd-2026-galopska-sezona"
+        "beograd-2026-06-05-ocr",
+        "pink-2026-09-06-ocr"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-10-18",
-      "text": "The 2026 gallop season closes.",
+      "text": "The 2026 gallop season closes with its sixth race day, which includes the City of Belgrade Race.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "kurir-2026-10-18-sezona"
+        "beograd-2026-galopska-sezona",
+        "hipodrom-2026-trkacki-dan-6"
       ],
-      "basis": "matched"
+      "basis": "cited"
     }
   ],
   "actors": [
@@ -1832,6 +1846,36 @@
       "published": null,
       "accessed": "2026-12-02",
       "kind": "encyclopedia",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-2026-trkacki-dan-1",
+      "title": "1. trkački dan, sezona 2026 (rezultati)",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/trke/sezona-2026/1-trkacki-dan",
+      "published": "2026-04-26",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-2026-trkacki-dan-6",
+      "title": "6. trkački dan, sezona 2026 (rezultati)",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/trke/sezona-2026/6-trkacki-dan",
+      "published": "2026-10-18",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "pink-2026-09-06-ocr",
+      "title": "OCR osvojio Beogradski hipodrom: više od 100 takmičara ispisalo novu sportsku stranicu Čukarice",
+      "publisher": "Pink.rs",
+      "url": "https://www.pink.rs/drustvo/810556/ocr-osvojio-beogradski-hipodrom-vise-od-100-takmicara-ispisalo-novu-sportsku-stranicu-cukarice-bulic-na-hipodromu-smo-najbolje-videli-sta-znaci-zaj",
+      "published": "2026-09-06",
+      "accessed": "2026-12-02",
+      "kind": "press",
       "lang": "sr"
     }
   ],

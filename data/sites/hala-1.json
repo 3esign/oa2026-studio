@@ -713,15 +713,15 @@
       "basis": "cited"
     },
     {
-      "date": "2009",
-      "text": "A month later only Hall 1 is declared a cultural monument (Official Gazette of the Republic of Serbia 16/09).",
+      "date": "2009-02-19",
+      "text": "On 19 February 2009, a month after the withdrawn decision, only Hall 1 is declared a cultural monument (Official Gazette of the Republic of Serbia 16/09).",
       "kind": "protection",
       "status": "confirmed",
       "sources": [
-        "wiki-en-hall-1",
-        "bgnasledje-hala-1"
+        "wiki-sr-hala-1",
+        "zzskgb-savski-venac-kd"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2023-03-16",
@@ -748,17 +748,18 @@
       "sources": [
         "gradnja-2023-09-13-ims"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "2024-01/2024-02",
-      "text": "The President announces that the national opera and ballet will move to the Fair; minister Siniša Mali speaks of three opera stages.",
+      "date": "2024-01/2024-02-02",
+      "text": "In January the President announces on TV Pink that Hall 1 will become the home of the National Opera and Ballet. On 2 February the finance minister Siniša Mali publishes drafts with three opera stages.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
+        "n1-2024-01-13-opera-vucic",
         "n1-2024-02-02-opera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2024-06",
@@ -772,14 +773,15 @@
     },
     {
       "date": "2024-08-14/2024-08-29",
-      "text": "WilkinsonEyre publishes its concept for Hall 1, prepared without a competition.",
+      "text": "WilkinsonEyre publishes its concept for Hall 1 (e-architect 14 August, ArchDaily 29 August). Vreme finds no trace of a public competition.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
+        "earchitect-2024-08-14-wilkinsoneyre",
         "archdaily-2024-08-29-wilkinsoneyre",
-        "domus-2024-09-15-wilkinsoneyre"
+        "vreme-2024-09-16-wilkinsoneyre"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2025-05",
@@ -790,33 +792,38 @@
     },
     {
       "date": "2025-07",
-      "text": "The “Slikarnica” is demolished. The Fair says it was an illegal structure on the quay plot, removed by order of the inspectorate. Director D. Selić is replaced by N. Banković.",
+      "text": "The “Slikarnica” is demolished. The Fair says two illegal structures, partly on the plot of the river embankment, were removed under final inspection rulings of the City. According to media reports, director Danka Selić is replaced by Nikola Banković.",
       "kind": "damage",
       "status": "confirmed",
       "sources": [
-        "vreme-2025-07-15-rusenje"
+        "vreme-2025-07-15-rusenje",
+        "sajam-2025-07-17-saopstenje",
+        "beta-2025-07-17-sajam-negira"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2025-07/2025-09",
-      "text": "Public review: 10,386 objections, two petitions and a letter from the SANU Committee for Architecture. The commission keeps Halls 1, 2 and 3 and the administration building, with public uses.",
+      "text": "Public review: 10,386 objections, two petitions and a letter from the SANU Committee for Architecture. The commission keeps Halls 1, 2 and 3, the pedestrian entrance and the administration building, with public uses.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "vreme-2025-08-sanu-hale"
+        "forbesn1-2025-07-30-primedbe",
+        "vreme-2025-08-sanu-hale",
+        "beta-2025-10-08-uredba"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2025-10-06",
-      "text": "The Government adopts the decree (Official Gazette 86/2025) extending Belgrade Waterfront from 177 to 329 ha, including the Fair.",
+      "text": "The Government’s decree extending the Belgrade Waterfront spatial plan from 177 to 329 ha, including the Fair, is published in the Official Gazette.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "beta-2025-10-08-uredba"
+        "beta-2025-10-08-uredba",
+        "danas-2026-12-02-studentska-lista"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-02-02",
@@ -827,28 +834,29 @@
         "danas-2026-02-02-konkurs",
         "vreme-2026-02-03-opera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "2026-08-31",
-      "text": "The minister of culture, Nikola Selaković: “Hall 1, the home of Serbian opera”, with a new square, an underground garage and a marina of 117 berths. RTS repeats it on 11 September.",
+      "date": "2026-08-31/2026-09-11",
+      "text": "The minister of culture, Nikola Selaković, says Hall 1 is to be “the home of Serbian opera”. On 11 September RTS reports three stages (opera, theatre, cabaret), a new square with an underground garage, as described by Aleksandar Trifunović, deputy director of Belgrade Waterfront, and a marina of 117 berths.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
         "rts-2026-08-31-selakovic",
-        "naslovi-2026-09-11-rts"
+        "rts-2026-09-11-dom-opere"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-10-23/2026-10-31",
-      "text": "The 69th Book Fair is held in Halls 1, 1A, 2A and 4. The 70th is announced for Surčin.",
+      "text": "The 69th Book Fair is held in Halls 1, 1A, 2A and 4, opened in Hall 2. The 70th is planned for the new fairground at Surčin.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "sajam-calendar-2026"
+        "sajam-2026-10-23-sajam-knjiga",
+        "rse-2026-10-03-sajam-knjiga"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-10-25",
@@ -858,18 +866,18 @@
       "sources": [
         "crta-2026-izbori"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-11-03/2026-12-02",
-      "text": "The new majority announces a review of the special law for Belgrade Waterfront and of the EXPO contracts. The Fair prepares 2027 as its ninetieth anniversary.",
+      "text": "The Student List announces the suspension of the special laws, including the one for Belgrade Waterfront, or their alignment with ordinary law, and a thorough review of the EXPO contracts. The Fair prepares 2027 as its ninetieth anniversary.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
         "autonomija-2026-11-03-projekti",
         "danas-2026-12-02-studentska-lista"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2026-12-02/2026-12-04",
@@ -879,7 +887,7 @@
       "sources": [
         "sajamvoda-2026"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2027-05-15/2027-08-15",
@@ -887,9 +895,10 @@
       "kind": "planning",
       "status": "confirmed",
       "sources": [
+        "exponews-2026-10-23-expo",
         "n1-2026-expo-surcin"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2028",
@@ -899,7 +908,7 @@
       "sources": [
         "n1-2026-expo-surcin"
       ],
-      "basis": "matched"
+      "basis": "cited"
     }
   ],
   "actors": [
@@ -1761,6 +1770,66 @@
       "publisher": "Exponews",
       "url": "https://exponews.rs/sr/expo-beograd-datumi-lokacija-ulaznice-ocekivati",
       "published": "2026-10-23",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "zzskgb-savski-venac-kd",
+      "title": "Savski venac — spomenici kulture i prostorne celine",
+      "publisher": "Zavod za zaštitu spomenika kulture grada Beograda",
+      "url": "https://beogradskonasledje.rs/skpz-po-opstinama/savski-venac/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "registry",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2024-01-13-opera-vucic",
+      "title": "Od Manježa do Novog Beograda: Gde je sve trebalo da bude opera i šta kažu stručnjaci o novoj ideji Vučića?",
+      "publisher": "N1",
+      "url": "https://n1info.rs/vesti/opera-hala-1-beogradski-sajam/",
+      "published": "2024-01-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "earchitect-2024-08-14-wilkinsoneyre",
+      "title": "Belgrade Fair Hall redesign, Serbia constructivist building",
+      "publisher": "e-architect",
+      "url": "https://www.e-architect.com/serbia/belgrade-fair-hall-redesign-serbia",
+      "published": "2024-08-14",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "sajam-2025-07-17-saopstenje",
+      "title": "Saopštenje Beogradskog sajma",
+      "publisher": "Beogradski sajam",
+      "url": "https://sajam.rs/saopstenje-beogradskog-sajma/",
+      "published": "2025-07-17",
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "beta-2025-07-17-sajam-negira",
+      "title": "Beogradski sajam negira da je počelo rušenje objekata u okviru prostora tog preduzeća",
+      "publisher": "Beta",
+      "url": "https://beta.rs/content/228064-beogradski-sajam-negira-da-je-pocelo-rusenje-objekata-u-okviru-prostora-tog-preduzeca",
+      "published": "2025-07-17",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rse-2026-10-03-sajam-knjiga",
+      "title": "Sajam knjiga u Beogradu – tradicija koja se gasi?",
+      "publisher": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/sajam-knjiga-beograd-izdavaci-preseljenje/33868932.html",
+      "published": "2026-10-03",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"

@@ -8,12 +8,12 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 | Lokacija | Tvrdnji | Potvrđeno | Sporno | Izvedeno | Neprovereno | Nedostaje | Zastarelo | Izvor pripisan po temi | Događaja | Izvora |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 0 | 37 | 50 |
-| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 0 | 26 | 50 |
-| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 7 | 0 | 34 | 50 |
-| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 0 | 30 | 45 |
+| Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 0 | 37 | 52 |
+| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 0 | 26 | 56 |
+| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 7 | 0 | 34 | 53 |
+| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 0 | 30 | 49 |
 | Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 5 | 0 | 35 | 32 |
-| **Ukupno** | **202** | **153** | **4** | **26** | **6** | **13** | **22** | **0** | **162** | **226** |
+| **Ukupno** | **202** | **153** | **4** | **26** | **6** | **13** | **22** | **0** | **162** | **241** |
 
 - **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.
 - **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.

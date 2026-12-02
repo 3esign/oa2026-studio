@@ -537,9 +537,10 @@
       "kind": "construction",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1902",
@@ -549,7 +550,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1907",
@@ -569,7 +570,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1925",
@@ -579,7 +580,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1940",
@@ -589,7 +590,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1941/1944",
@@ -599,17 +600,18 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1948",
-      "text": "Nationalised and renamed the First Serbian Sugar Factory Dimitrije Tucović 1898.",
+      "text": "Nationalised after 1945 and in 1948 named after Dimitrije Tucović. The English Wikipedia gives the 1948 name as First Serbian Sugar Factory Dimitrije Tucović 1898; the Serbian Wikipedia gives it as Industrija šećera i vrenja „Dimitrije Tucović”.",
       "kind": "ownership",
-      "status": "confirmed",
+      "status": "disputed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1952",
@@ -619,7 +621,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1969",
@@ -629,17 +631,18 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1982/1983",
-      "text": "Production moves to Padinska Skela and refining at Čukarica ends. Only the distillery, Vrenje, continues on 2.5 ha.",
+      "text": "Production moves to Padinska Skela and refining at Čukarica ends. Only the fermentation section, Vrenje, continues on 2.5 ha.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "wiki-sr-fabrika-secera"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1984",
@@ -652,34 +655,36 @@
       "basis": "cited"
     },
     {
-      "date": "1987",
+      "date": "1987-07",
       "text": "Included in the Topčider spatial cultural-historical ensemble.",
       "kind": "protection",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "vreme-2024-06-13-istorija",
+        "vreme-2024-08-21-bnv"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1994/1995",
-      "text": "KPGT stages its first performance in the ruins during the BITEF festival and moves in the following year.",
+      "text": "In September 1994, during the BITEF festival, a performance is staged in the ruins. In autumn 1995 KPGT plays its first performance there and moves into one of the buildings.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "vreme-2024-06-13-istorija"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "1997",
-      "text": "The National Assembly sets aside 3 million dinars for adaptation.",
+      "text": "The Ministry of Culture sets aside 2.7 million dinars in the Republic budget to adapt the refinery into a theatre (according to KPGT founder Ljubiša Ristić).",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "danas-2020-11-25-kulturni-centar"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2007/2011",
@@ -689,7 +694,7 @@
       "sources": [
         "wiki-en-sugar-refinery"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2016",
@@ -703,23 +708,25 @@
     },
     {
       "date": "2017",
-      "text": "A competition for the wider Careva ćuprija area (55 ha) is won by a scheme with a hotel, a sports centre, a footbridge to Ada and the restoration of the strikers' memorial. It is not built.",
+      "text": "A competition for the wider Careva ćuprija area (55 ha) is won by a scheme with a hotel and a sports centre on the Jugopetrol site, a footbridge to Ada and the restoration of the monuments to Dimitrije Tucović and the strikers. It is not built.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "politika-2024-05-11-konkurs"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
-      "date": "2018",
+      "date": "2018-10",
       "text": "The City announces that it will buy the complex. It does not.",
       "kind": "planning",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "wiki-en-sugar-refinery",
+        "radar-2024-06-26-sudbina"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2020-11-25",
@@ -733,23 +740,28 @@
     },
     {
       "date": "2020/2021",
-      "text": "The City of Belgrade takes over the founding rights of KPGT, which becomes a city cultural institution.",
+      "text": "The City of Belgrade announces in November 2020 that it will take over the founding rights of KPGT, and does so in April 2021. KPGT becomes the city cultural institution Pozorište KPGT.",
       "kind": "use",
       "status": "confirmed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "danas-2020-11-16-kpgt",
+        "biznis-2021-04-07-kpgt",
+        "novosti-2021-10-24-kpgt"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2022-02",
-      "text": "The City announces that 12 ha will be declared a “space of culture”. The decision is never adopted.",
+      "text": "Deputy Mayor Goran Vesić says that a plan adopted by the city assembly makes the refinery and almost 12 ha around it a cultural centre closed to commercial use. Radar (2024) writes that the announced plan was never adopted and that no such plan type exists in Serbian planning law.",
       "kind": "planning",
-      "status": "confirmed",
+      "status": "disputed",
       "sources": [
-        "wiki-en-sugar-refinery"
+        "politika-2022-02-21-kulturni-centar",
+        "wiki-en-sugar-refinery",
+        "vreme-2024-07-12-otkup",
+        "radar-2024-06-26-sudbina"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2022-08-04",
@@ -769,28 +781,30 @@
       "sources": [
         "vreme-2024-08-21-bnv"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2024-06-11",
-      "text": "Sold at auction to Vrenje d.o.o. for RSD 690 million. The State does not use its right of pre-emption.",
+      "text": "Sold at auction to Vrenje d.o.o. for RSD 690 million; the starting price was about RSD 680 million.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
         "vreme-2024-06-11-obecanje",
-        "ekapija-2024-06-sold"
+        "insajder-2024-06-11-prodaja",
+        "vreme-2024-06-11-prodaja"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2024-07-24",
-      "text": "Vrenje is formally declared the buyer.",
+      "text": "The State does not use its right of pre-emption, and Vrenje is declared the buyer.",
       "kind": "ownership",
       "status": "confirmed",
       "sources": [
-        "n1-2024-07-vrenje-vlasnik"
+        "n1-2024-07-vrenje-vlasnik",
+        "bonitet-2024-07-24-prodata"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "date": "2024-08-21",
@@ -821,7 +835,7 @@
       "sources": [
         "danubeogradu-2026-10-repertoar"
       ],
-      "basis": "matched"
+      "basis": "cited"
     }
   ],
   "actors": [
@@ -1550,6 +1564,46 @@
       "publisher": "Dan u Beogradu",
       "url": "https://www.danubeogradu.rs/2026/11/pozorisni-repertoari-decembar-2026/",
       "published": "2026-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "politika-2022-02-21-kulturni-centar",
+      "title": "Stara šećerana postaje kulturni centar",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/500073/Stara-secerana-postaje-kulturni-centar",
+      "published": "2022-02-21",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "politika-2024-05-11-konkurs",
+      "title": "Stara šećerana odavno viđena kao kulturni centar",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/613902/Stara-secerana-odavno-videna-kao-kulturni-centar",
+      "published": "2024-05-11",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2020-11-16-kpgt",
+      "title": "KPGT Ljubiše Ristića postaje gradsko pozorište",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/kultura/kpgt-ljubise-ristica-postaje-gradsko-pozoriste/",
+      "published": "2020-11-16",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "biznis-2021-04-07-kpgt",
+      "title": "Pozorište KPGT prešlo u gradsko vlasništvo",
+      "publisher": "Biznis.rs",
+      "url": "https://biznis.rs/vesti/pozoriste-kpgt-preslo-u-gradsko-vlasnistvo/",
+      "published": "2021-04-07",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
