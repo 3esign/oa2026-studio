@@ -40,6 +40,28 @@ node tools/query.js actor belgrade-waterfront
 
 Statusi su preneti iz oznaka u beleškama istraživanja od 2. 12. 2026. Pri prevođenju u dosijee izvori nisu ponovo otvarani, osim tri tvrdnje koje su tog dana nezavisno proverene (u dosijeima pod `provenance.crossChecked`). Koordinate su tačka, ne obuhvat: granice parcela nisu ucrtane (`location.geometry` je `null`).
 
+## Studio (put A)
+
+`studio/index.html` je statički studio nad `build/index.json`. Otvara se direktno iz fajla ili sa bilo kog statičkog hostinga, bez servera.
+
+```
+node tools/studio.js --index   # validira, gradi index i studio/data.js
+```
+
+| Pogled | Adresa | Šta pokazuje |
+|---|---|---|
+| Karta | `#/` | Pet tačaka, zbir statusa po lokaciji, zaštita, vlasnik i spor sa statusom |
+| Lokacija | `#/site/<id>` | Ključne tvrdnje, sve tvrdnje po grupama, hronologija, osetljive tačke, otvorena pitanja, akteri, presedani, izvori, fotografije sa licencom |
+| Poređenje | `#/compare?key=<ključ>` | Ključ × lokacija; jedanaest zajedničkih ključeva, ključevi zajednički za bar dve lokacije, ili cela grupa |
+| Vremenska osa | `#/timeline` | 162 događaja na traci po lokaciji; period, lokacije, vrsta i status kao filteri; ispod isti skup kao tekst sa izvorima |
+| Tvrdnje | `#/claims?status=disputed` | Sve tvrdnje sa filterima: lokacija, grupa, status, veza izvora, zastarelo, pretraga |
+| Izvori | `#/sources` | Svaki izvor i sve tvrdnje i događaji koje nosi |
+| Akteri | `#/actors` | Akteri na više lokacija i presedani |
+
+Pravila prikaza: uz svaki podatak stoje status (simbol i reč, ne samo boja) i izvori. Kad izvora nema, piše zašto: poznata praznina, zaključak ili izvor nije nađen. Sporna tvrdnja prikazuje svaku varijantu sa njenim izvorom. Zastarelost računa `tools/lib.js`, studio je samo prikazuje. Boje lokacija su prvih pet mesta referentne kategorijske palete, provereni za svetli i tamni režim. Svaka lokacija na vremenskoj osi ima svoju traku sa imenom, pa boja nije jedini znak.
+
+`studio/data.js` je generisan i ne uređuje se ručno. Leaflet 1.9.4 je ugrađen u `studio/vendor/leaflet/` sa licencom; pločice karte dolaze sa OpenStreetMap-a i traže mrežu. Fotografije se čitaju iz `../media/`, pa se za objavu objavljuje ceo projekat, a ne samo `studio/`.
+
 ## Arhitektura studija: tri puta
 
 | | A. Statički studio | B. Statički studio sa unosom | C. Aplikacija sa bazom |
