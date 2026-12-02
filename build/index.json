@@ -288,15 +288,15 @@
    "counts": {
     "claims": 40,
     "byStatus": {
-     "confirmed": 30,
+     "confirmed": 31,
      "disputed": 1,
      "missing": 3,
-     "inferred": 6
+     "inferred": 5
     },
-    "stale": 5,
+    "stale": 3,
     "events": 26,
     "actors": 21,
-    "sources": 56,
+    "sources": 61,
     "media": 3
    },
    "core": {
@@ -556,10 +556,10 @@
      "unverified": 3,
      "inferred": 6
     },
-    "stale": 7,
+    "stale": 3,
     "events": 34,
     "actors": 20,
-    "sources": 53,
+    "sources": 57,
     "media": 1
    },
    "core": {
@@ -639,13 +639,13 @@
      "asOf": "2026-12"
     },
     "dispute.status": {
-     "text": "No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.",
+     "text": "No court case concerning the Hippodrome is known. The relocation talk of 2017 met a petition and protests. Relocation appears only in the GUP 2041 draft of 2022, which had still not been adopted in February 2026, and in May 2025 towers were proposed on neighbouring land with an unknown client. In December 2025 the Government began amending the Belgrade Waterfront plan for the neighbouring Radnička / Jugopetrol area after a request to increase housing capacity there.",
      "value": {
       "level": "dormant"
      },
      "status": "inferred",
-     "stale": true,
-     "asOf": "2025-05-28"
+     "stale": false,
+     "asOf": "2026-02-02"
     },
     "access.public": {
      "text": "The operator presents the park as a place to visit all year round, and entry to the Hippodrome and to race days is free. The racing season runs from April to October, so there are no races in December; the 2027 season is announced as “coming soon”. Opening hours are not published.",
@@ -780,10 +780,10 @@
      "missing": 2,
      "inferred": 3
     },
-    "stale": 5,
+    "stale": 3,
     "events": 30,
     "actors": 11,
-    "sources": 49,
+    "sources": 55,
     "media": 2
    },
    "core": {
@@ -822,15 +822,15 @@
      "asOf": "2026-10-26"
     },
     "ownership.owner": {
-     "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
+     "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and, after the State did not use its right of pre-emption, was declared the buyer in July 2024. Nova.rs (5 July 2026) still names Vrenje as the owner and says that two years after the purchase \"nothing has been realised\" on the site. According to Radar (26 December 2025, citing official data) and Nova.rs, Vrenje is owned 50% by Pan-alko sistem, 33% by Konkord vest and 17% by Željko Drčelić personally; Radar calls the complex, about 8.4 ha, Vrenje's only asset. Nova.rs adds that the State, for the Belgrade metro, acquired three parcels inside the complex from Vrenje; the price was not announced.",
      "value": {
       "name": "Vrenje d.o.o.",
       "kind": "private",
       "since": "2024-06-11"
      },
      "status": "confirmed",
-     "stale": true,
-     "asOf": "2024-07-24"
+     "stale": false,
+     "asOf": "2026-07-05"
     },
     "use.current": {
      "text": "KPGT plays at Radnička 3 (Stara šećerana); since 2021 it has worked with Pozorište KPGT, a cultural institution founded by the City of Belgrade. It had a premiere on 8 November 2026 and a performance listed for 18 December 2026.",
@@ -1017,7 +1017,7 @@
      "missing": 2,
      "unverified": 2
     },
-    "stale": 5,
+    "stale": 3,
     "events": 35,
     "actors": 26,
     "sources": 32,
@@ -1074,11 +1074,11 @@
      "asOf": "2026-09"
     },
     "planning.status": {
-     "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.",
+     "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years, and the plan in force allowed only roads on the expropriated parcels (Forbes Srbija). No report that the new plan was adopted was found. In July 2025 the site was part of the Staro Sajmište memorial area under the 2020 law “so far only nominally” (Javni servis). On 2 August 2026 the Memorial Centre’s director said it “still has no legal means to tidy and arrange this space”, and Terraforming described the surviving buildings as “neglected and in a semi-ruined state”; no demolition or construction is reported.",
      "value": null,
      "status": "confirmed",
-     "stale": true,
-     "asOf": "2024-01-19"
+     "stale": false,
+     "asOf": "2026-08-02"
     },
     "condition.overall": {
      "text": "In 2025–2026 the site is neglected, half-ruined, inaccessible and unmarked. Haaretz (August 2026) calls it “crumbling, contested and close-to forgotten”.",
@@ -3407,17 +3407,53 @@
    "group": "planning",
    "core": false,
    "label": "Fate of the other halls",
-   "text": "Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.",
+   "text": "The plan adopted in October 2025 keeps Halls 1, 2 and 3 and the administration building as a public-use core; the rest of the Fair stays inside the Belgrade Waterfront expansion. The draft on public review until 19 June 2025 had all halls except Hall 1 demolished for a high-rise residential settlement; at the early public review of August 2024 an association reported residential buildings of 70–120 m on the site. In August 2026 the Fair's land and halls outside the core passed to the state company Sava Properties 2026, and Belgrade Waterfront plans luxury flats there; by 2 December 2026 sale of flats to be built on the site had begun. No opened source says that any of Halls 4–14 has been demolished.",
    "value": null,
-   "asOf": "2025-05",
+   "asOf": "2026-12-02",
    "checked": "2026-12-02",
-   "status": "inferred",
+   "status": "confirmed",
    "current": true,
-   "stale": true,
-   "basis": null,
+   "stale": false,
+   "basis": "cited",
    "attributedTo": null,
-   "note": "The intended use of Halls 4–14 is the note's own reading. The May 2025 draft is marked as verified in the research note, but the source was not recorded.",
-   "sources": [],
+   "note": "Earlier text (inferred, no source) said Halls 4–14 were intended for housing and commercial uses and dated the 70–120 m towers to a May 2025 draft. The 70–120 m figure comes from the August 2024 early review, as reported by the association Naša mesna zajednica (Beta, 7 Aug 2024); Vreme (3 Jun 2025) on the 2025 draft gives no heights. No opened source assigns a use hall by hall or mentions commercial use. Which halls passed to Sava Properties differs: Insajder (19 Aug 2026) says all except Halls 1, 2 and 3; Ana Graovac (Mondo, 2 Dec 2026) says the founding capital is 16 ha and the halls “od broja 7 naviše”. After the October 2026 elections the new majority announced a review (see planning.politicalReview).",
+   "sources": [
+    {
+     "id": "beta-2024-08-07-rani-uvid",
+     "title": "Udruženje: Izmenama prostornog plana predviđeno rušenje Beogradskog sajma",
+     "publisher": "Beta (copy on mail-archive.com, siem list)",
+     "url": "https://www.mail-archive.com/siem@googlegroups.com/msg32901.html",
+     "published": "2024-08-07"
+    },
+    {
+     "id": "vreme-2025-06-03-nacrt",
+     "title": "Beograd na vodi: Stanovi na suncu, škola gotovo pod mostom",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/drustvo/beograd-na-vodi-stanovi-na-suncu-skola-gotovo-pod-mostom/",
+     "published": "2025-06-03"
+    },
+    {
+     "id": "beta-2025-10-08-uredba",
+     "title": "Vlada Srbije usvojila širenje Beograda na vodi na Sajam, Terazije i Novi Beograd",
+     "publisher": "Beta / Forbes N1",
+     "url": "https://beta.rs/content/232291-vlada-srbije-usvojila-sirenje-beograda-na-vodi-na-sajam-terazije-i-novi-beograd",
+     "published": "2025-10-08"
+    },
+    {
+     "id": "insajder-2026-08-19-sava-properties",
+     "title": "Ubrzanje za Beograd na vodi: Planovi za širenje i nova firma koja raspolaže imovinom Sajma",
+     "publisher": "Insajder",
+     "url": "https://insajder.net/teme/ubrzanje-za-beograd-na-vodi-planovi-za-sirenje-i-nova-firma-koja-raspolaze-imovinom-sajma-video",
+     "published": "2026-08-19"
+    },
+    {
+     "id": "mondo-2026-12-02-studentska-lista",
+     "title": "Kraj planova za rušenje Beogradskog sajma: Kandidatkinja Studentske liste otkriva kako će sačuvati kompleks",
+     "publisher": "Mondo (Nova S)",
+     "url": "https://mondo.rs/Info/Politika/a2319808/studentska-lista-o-beogradskom-sajmu.html",
+     "published": "2026-12-02"
+    }
+   ],
    "variants": [],
    "crossChecked": false
   },
@@ -3483,7 +3519,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found.",
+   "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found. Searched 2026-12-02 for newer evidence (queries: “Hala 1 Beogradskog sajma stanje konstrukcije sanacija kupola 2026”, “Belgrade Fair Hall 1 dome structural condition assessment 2025 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”, “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025”); none found: Vreme (12 Sep 2025) only restates the 2023 report, and the IMS reference list names a 2025 principal inspection of Halls 1–4 without findings (https://eng.institutims.rs/2023/04/04/the-centre-for-structures-and-prestressing-references-design/).",
    "sources": [
     {
      "id": "gradnja-2023-09-13-ims",
@@ -3511,7 +3547,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked.",
+   "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked. Searched 2026-12-02 for newer evidence (queries: as for condition.overall, plus “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025 rezultati”); none found: Vreme (12 Sep 2025) restates the 2023 findings, and the 2025 IMS inspection of Halls 1–4 is listed without published findings.",
    "sources": [
     {
      "id": "gradnja-2023-09-13-ims",
@@ -3579,7 +3615,7 @@
    "stale": true,
    "basis": "matched",
    "attributedTo": null,
-   "note": "The note marks this as part verified, part inferred. High-water levels were not checked.",
+   "note": "The note marks this as part verified, part inferred. High-water levels were not checked. Searched 2026-12-02 for newer evidence (queries: “Beogradski sajam teren aluvijum Save plavno područje geotehnika Beograd na vodi 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”); none found.",
    "sources": [
     {
      "id": "gradnja-2023-09-13-ims",
@@ -4177,16 +4213,16 @@
    "group": "context",
    "core": false,
    "label": "Belgrade and its opera",
-   "text": "Belgrade has never built a purpose-built opera house, which has been discussed since 1940, nor a concert hall; the Belgrade Philharmonic has had no adequate hall in its hundred years.",
+   "text": "Belgrade has never built a purpose-built opera house, which has been discussed since 1940; on 31 August 2026 the culture minister said Hall 1 is planned as the “Home of Serbian Opera”, which Belgrade “will finally get after more than a century”. The Belgrade Philharmonic is among the few orchestras without a building of its own. In January 2026 the City of Belgrade issued a building permit for its concert hall in Block 13, New Belgrade (five storeys, about 56,657 m², estimated works 28.1 billion dinars, about €240 million; investor the Republic of Serbia through the Ministry of Public Investments); the permit lapses unless the start of works is reported within three years of becoming final.",
    "value": null,
-   "asOf": "2024-02-14",
+   "asOf": "2026-08-31",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
-   "attributedTo": "Ljubiša Jovanović, Belgrade Philharmonic (Novi magazin, 2024); Vreme, 2023",
-   "note": "The old text said “for more than 100 years”; the musicians’ text says Belgrade has never begun building an opera house. No source opened says separately that the Opera of the National Theatre has no adequate hall (it plays in the National Theatre building); that part was dropped. A building permit for a Philharmonic hall in Block 13 was reported in 2026 (search snippet only), so this current claim should be rechecked.",
+   "attributedTo": "Ljubiša Jovanović, Belgrade Philharmonic (Novi magazin, 2024); Vreme, 2023 and 2026; Nikola Selaković, Minister of Culture (RTS, 2026)",
+   "note": "The old text said “for more than 100 years”; the musicians’ text says Belgrade has never begun building an opera house. No source opened says separately that the Opera of the National Theatre has no adequate hall (it plays in the National Theatre building); that part was dropped. The earlier “nor a concert hall” was dropped: Vreme (12 Mar 2025, https://vreme.com/kultura/beogradska-filharmonija-ipak-nece-dobiti-zgradu/) says Belgrade has one concert hall, the Kolarac Endowment. N1/Beta (28 Jan 2026) gives the permit and the corner of Bulevar Mihajla Pupina, Ušće and Bulevar Nikole Tesle; Vreme (30 Jan 2026) names Block 13. Searched 2026-12-02 for a later tender or start of works (“koncertna dvorana Beogradske filharmonije početak radova tender izvođač 2026”, “Filharmonija koncertna dvorana Ušće kamen temeljac radovi počeli”); none found.",
    "sources": [
     {
      "id": "novimagazin-2024-02-14-filharmonija",
@@ -4201,6 +4237,27 @@
      "publisher": "Vreme",
      "url": "https://vreme.com/vesti/vek-beogradske-filharmonije-u-ocekivanju-direktora-i-koncertne-dvorane/",
      "published": "2023-05-25"
+    },
+    {
+     "id": "n1-2026-01-28-filharmonija-dozvola",
+     "title": "Izdata građevinska dozvola za novu zgradu Beogradske filharmonije",
+     "publisher": "N1 (Beta)",
+     "url": "https://n1info.rs/biznis/nova-zgrada-beogradske-filharmonije-izdata-gradjevinska-dozvola/",
+     "published": "2026-01-28"
+    },
+    {
+     "id": "vreme-2026-01-30-filharmonija-dozvola",
+     "title": "Da li je građevinska dozvola za zgradu Filharmonije zamena za konkurs za direktora",
+     "publisher": "Vreme",
+     "url": "https://vreme.com/kultura/da-li-je-gradjevinska-dozvola-za-zgradu-filharmonije-zamena-za-konkurs-za-direktora/",
+     "published": "2026-01-30"
+    },
+    {
+     "id": "rts-2026-08-31-selakovic",
+     "title": "Beogradski sajam, opera, Hala 1 — Nikola Selaković",
+     "publisher": "RTS",
+     "url": "https://www.rts.rs/vesti/drustvo/6030212/beogradski-sajam-opera-hala-1-nikola-selakovic-arheoloski-muzej.html",
+     "published": "2026-08-31"
     }
    ],
    "variants": [],
@@ -4804,16 +4861,16 @@
    "group": "planning",
    "core": false,
    "label": "Relocation to Ovča in the draft GUP 2041",
-   "text": "The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility.",
+   "text": "The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility. The plan has not been adopted: in February 2026 Ministarstvo prostora wrote that the new GUP was due in 2021, that its early public review was held in summer 2022, and that it has not reappeared in public since. No newer source says whether a later draft keeps the relocation.",
    "value": null,
-   "asOf": "2022-06",
+   "asOf": "2026-02-02",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Checked 2026-12-02. The listed eKapija URL returned 403/404; the same article opened at its full address (…/news/3730432/autodrom-kod-aerodroma-velodrom-na-cukarici-i-hipodrom-u-ovci-generalni-urbanisticki, 11 June 2022). No opened source gives the reason (lack of infrastructure for international races), so it was dropped. Whether the plan as later adopted keeps the relocation was not checked here.",
+   "note": "Checked 2026-12-02. The listed eKapija URL returned 403/404; the same article opened at its full address (…/news/3730432/autodrom-kod-aerodroma-velodrom-na-cukarici-i-hipodrom-u-ovci-generalni-urbanisticki, 11 June 2022). No opened source gives the reason (lack of infrastructure for international races), so it was dropped. Whether the plan as later adopted keeps the relocation was not checked here. Re-checked 2026-12-02: no adoption, no formal draft and no Službeni list publication of GUP 2041 was found; the only Službeni list item found is the 2019 decision to draft it (no. 74/19, search snippet, not opened). Ministarstvo prostora (guide PDF, created 2 February 2026): “GUP: Ne postoji. Novi GUP je trebalo da se donese 2021. godine. Rani javni uvid novog GUP-a održan je na leto 2022. i od tada se nije ponovo pojavljivao u javnosti.” That guide does not mention the Hippodrome. Beoland's undated GUP page still presents the GUP adopted on 7 March 2016 (Sl. list 11/16), while Vreme (22 January 2024) says the last GUP dates from 2003 and expired in 2021; both agree that GUP 2041 is not in force.",
    "sources": [
     {
      "id": "ekapija-2022-gup-2041",
@@ -4828,6 +4885,13 @@
      "publisher": "Nova.rs",
      "url": "https://nova.rs/vesti/drustvo/ekskluzivno-beograd-2041-sta-sve-krije-novi-generalni-urbanisticki-plan/",
      "published": "2022-06-29"
+    },
+    {
+     "id": "ministarstvoprostora-2026-02-02-pgr-vodic",
+     "title": "Kratak vodič kroz izmene plana generalne regulacije Beograda",
+     "publisher": "Ministarstvo prostora",
+     "url": "https://ministarstvoprostora.org/wp-content/uploads/2026/02/izmene-plana-generalne-regulacije-Beograda.pdf",
+     "published": "2026-02-02"
     }
    ],
    "variants": [],
@@ -4881,16 +4945,16 @@
    "group": "planning",
    "core": false,
    "label": "Rules of the Topčider ensemble",
-   "text": "According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.",
+   "text": "According to N1 (May 2025), the plan for the neighbouring Jugopetrol site makes a competition compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. The Government adopted this plan in early October 2025. According to Tihomir Dičić of the Republic heritage institute (N1, 23 December 2025), it lowered the residential and commercial buildings on the former Jugopetrol site from 80 m to 20 m and their footprint from 70% to 50%. Two months later a new request to increase housing capacity on that site reached the institute, and in December 2025 the Government decided to amend the plan for the area between Radnička Street, the Old Sugar Refinery, the Hippodrome and the Radnička interchange.",
    "value": null,
-   "asOf": "2025-05-28",
+   "asOf": "2025-12-23",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "That the same rules frame the Hippodrome is the research note's inference ([P/I]).",
+   "note": "That the same rules frame the Hippodrome is the research note's inference ([P/I]). Re-checked 2026-12-02: the 20 m limit is confirmed by N1 (23 December 2025, quoting Dičić: “objekti stambeno-poslovnog kompleksa sniženi su sa 80 metara na 20 metara”); the compulsory competition and the ban on shopping centres rest only on N1 of May 2025 (eKapija/Direktno of 21 May 2025 says the same, but predates the window). Whether the amendment begun in December 2025 changes these rules is not known; no draft for that area was found.",
    "sources": [
     {
      "id": "n1-2025-05-28-kule",
@@ -4898,6 +4962,13 @@
      "publisher": "N1",
      "url": "https://n1info.rs/biznis/objavljen-plan-za-kule-na-hipodromu-prosirenje-beograda-na-vodi-otkriva-zasto-je-tesko-ostvariv/",
      "published": "2025-05-28"
+    },
+    {
+     "id": "n1-2025-12-23-bnv-izmene",
+     "title": "Tek što je usvojen, plan za proširenje Beograda na vodi se već menja",
+     "publisher": "N1",
+     "url": "https://n1info.rs/biznis/beograd-na-vodi-sirenje-izmene-plana/",
+     "published": "2025-12-23"
     }
    ],
    "variants": [],
@@ -4909,16 +4980,16 @@
    "group": "planning",
    "core": false,
    "label": "Relation to Belgrade Waterfront",
-   "text": "Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, widened the area by about 327 ha, including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Hippodrome itself is not included; N1 (2025) writes that the two are to become neighbours.",
+   "text": "Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, announced a widening by about 327 ha (Bonitet), including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Government adopted the amended plan by decree in October 2025: it now covers 328.96 ha (previously 177.27 ha) in Savski venac, Novi Beograd and Čukarica, including the former NIS reservoirs and the Topčider river corridor. On 23 December 2025 the Government decided to amend it again over about 39.2 ha, including the area between Radnička Street, the Old Sugar Refinery, the Hippodrome and the Radnička interchange (urban unit VIII); the draft was due within 12 months. As of May 2025 the Hippodrome itself was not included; N1 then wrote that the two are to become neighbours.",
    "value": null,
-   "asOf": "2025-05-28",
+   "asOf": "2025-12-23",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Checked 2026-12-02. The N1 2026 article does not mention Jugopetrol or the Hippodrome and was dropped from this claim. “Expected to be surrounded” was replaced by N1's “neighbours”. A Politika search result (not opened) dates BW's acquisition of the Jugopetrol site to a 2018 swap with NIS.",
+   "note": "Checked 2026-12-02. The N1 2026 article does not mention Jugopetrol or the Hippodrome and was dropped from this claim. “Expected to be surrounded” was replaced by N1's “neighbours”. A Politika search result (not opened) dates BW's acquisition of the Jugopetrol site to a 2018 swap with NIS. Re-checked 2026-12-02: Forbes Srbija (8 October 2025) gives the adopted area as 328.96 ha, an increase of about 150 ha, so Bonitet's “dodatnih 327 hektara” was apparently the total, not the increase. The draft put on public review in August 2026 (N1, 16 August 2026, source n1-2026-bnv-plan) raises the area to 347.22 ha and centres on urban unit X on the left bank; none of the opened reports says whether it changes urban unit VIII by the Hippodrome.",
    "sources": [
     {
      "id": "n1-2025-05-28-kule",
@@ -4933,6 +5004,27 @@
      "publisher": "Bonitet",
      "url": "https://bonitet.com/beograd-na-vodi-se-siri-na-novi-beograd-i-dolazi-do-hipodroma/",
      "published": "2024-04-12"
+    },
+    {
+     "id": "forbes-2025-10-08-bnv-uredba",
+     "title": "Gotovo je, Beograd na vodi sada i zvanično može da se širi na Sajam, Novi Beograd, Terazije…",
+     "publisher": "Forbes Srbija (N1)",
+     "url": "https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/",
+     "published": "2025-10-08"
+    },
+    {
+     "id": "n1-2025-12-23-bnv-izmene",
+     "title": "Tek što je usvojen, plan za proširenje Beograda na vodi se već menja",
+     "publisher": "N1",
+     "url": "https://n1info.rs/biznis/beograd-na-vodi-sirenje-izmene-plana/",
+     "published": "2025-12-23"
+    },
+    {
+     "id": "nedeljnik-2025-12-23-bnv-39ha",
+     "title": "Još 39 hektara za Beograd na vodi: Stigao do Mosta na Adi i Hipodroma",
+     "publisher": "Nedeljnik",
+     "url": "https://www.nedeljnik.rs/jos-39-hektara-za-beograd-na-vodi-stigao-do-mosta-na-adi-i-hipodroma/",
+     "published": "2025-12-23"
     }
    ],
    "variants": [],
@@ -4953,7 +5045,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": "N1 (assessment of feasibility)",
-   "note": null,
+   "note": "Searched 2026-12-02 for newer evidence (queries: “CGI Kite hipodrom kule render Beograd”, “hipodrom kule Most na Adi plan 2026”, “Jugopetrol Čukarica Beograd na vodi plan hipodrom 2026”); none found. The renders are covered only by N1 and Nova.rs of 27–28 May 2025; no report on a client, application or plan for them was found.",
    "sources": [
     {
      "id": "n1-2025-05-28-kule",
@@ -5009,7 +5101,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Ekspres (3 June 2019): “Tribina, izgorela pre 19 godina i dalje nije rekonstruisana”. Espreso (29 December 2017): 100,000 dinars in the budget for the grandstand, “nowhere near enough”; photo caption “Raspada se krov”. Fire date and extent (bleachers, roof, umpire's tower) from English Wikipedia, citing Politika (2013). No report newer than 2019 on the grandstand's physical state was found. The old text said “not rebuilt by 2018–2021” without a source.",
+   "note": "Ekspres (3 June 2019): “Tribina, izgorela pre 19 godina i dalje nije rekonstruisana”. Espreso (29 December 2017): 100,000 dinars in the budget for the grandstand, “nowhere near enough”; photo caption “Raspada se krov”. Fire date and extent (bleachers, roof, umpire's tower) from English Wikipedia, citing Politika (2013). No report newer than 2019 on the grandstand's physical state was found. The old text said “not rebuilt by 2018–2021” without a source. Searched 2026-12-02 for newer evidence (queries: “Hipodrom Beograd tribina rekonstrukcija 2025”, “Хиподром Београд трибина реконструкција 2026”, “Beogradski hipodrom 2026 preseljenje”); none found. An RTS report found on the way (8 May 2021) mentions only a renovated jockey weighing room, and an eKapija headline on grandstand renovation before the 97th season is older and was not opened.",
    "sources": [
     {
      "id": "ekspres-2019-06-03-bg-vs-zg",
@@ -5058,7 +5150,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Checked 2026-12-02. Vreme: “većina štala je u jadnom stanju … mada ima i novih, izgrađenih tokom devedesetih, u ‘ima-se-može-se’ stilu”.",
+   "note": "Checked 2026-12-02. Vreme: “većina štala je u jadnom stanju … mada ima i novih, izgrađenih tokom devedesetih, u ‘ima-se-može-se’ stilu”. Searched 2026-12-02 for newer evidence (queries: “Beogradski hipodrom štale stanje konji 2026”); none found. RTS (8 May 2021, older than the window) quotes a judge saying the horses are well housed but lack riding space.",
    "sources": [
     {
      "id": "vreme-2007-03-22-grad-konja",
@@ -5337,18 +5429,18 @@
    "group": "dispute",
    "core": true,
    "label": "Dispute",
-   "text": "No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.",
+   "text": "No court case concerning the Hippodrome is known. The relocation talk of 2017 met a petition and protests. Relocation appears only in the GUP 2041 draft of 2022, which had still not been adopted in February 2026, and in May 2025 towers were proposed on neighbouring land with an unknown client. In December 2025 the Government began amending the Belgrade Waterfront plan for the neighbouring Radnička / Jugopetrol area after a request to increase housing capacity there.",
    "value": {
     "level": "dormant"
    },
-   "asOf": "2025-05-28",
+   "asOf": "2026-02-02",
    "checked": "2026-12-02",
    "status": "inferred",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "matched",
    "attributedTo": null,
-   "note": "The level is our reading of the sources, not a statement by any source.",
+   "note": "The level is our reading of the sources, not a statement by any source. Re-checked 2026-12-02 (queries: “hipodrom Beograd izmeštanje Ovča 2025”, “Beogradski hipodrom 2026 preseljenje”): no new protest, petition or court case about the Hippodrome was found; the 2026 racing season ran at the present site.",
    "sources": [
     {
      "id": "peticije-2017-spasimo-hipodrom",
@@ -5370,6 +5462,20 @@
      "publisher": "N1",
      "url": "https://n1info.rs/biznis/objavljen-plan-za-kule-na-hipodromu-prosirenje-beograda-na-vodi-otkriva-zasto-je-tesko-ostvariv/",
      "published": "2025-05-28"
+    },
+    {
+     "id": "ministarstvoprostora-2026-02-02-pgr-vodic",
+     "title": "Kratak vodič kroz izmene plana generalne regulacije Beograda",
+     "publisher": "Ministarstvo prostora",
+     "url": "https://ministarstvoprostora.org/wp-content/uploads/2026/02/izmene-plana-generalne-regulacije-Beograda.pdf",
+     "published": "2026-02-02"
+    },
+    {
+     "id": "n1-2025-12-23-bnv-izmene",
+     "title": "Tek što je usvojen, plan za proširenje Beograda na vodi se već menja",
+     "publisher": "N1",
+     "url": "https://n1info.rs/biznis/beograd-na-vodi-sirenje-izmene-plana/",
+     "published": "2025-12-23"
     }
    ],
    "variants": [],
@@ -5938,21 +6044,42 @@
    "group": "ownership",
    "core": true,
    "label": "Owner",
-   "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
+   "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and, after the State did not use its right of pre-emption, was declared the buyer in July 2024. Nova.rs (5 July 2026) still names Vrenje as the owner and says that two years after the purchase \"nothing has been realised\" on the site. According to Radar (26 December 2025, citing official data) and Nova.rs, Vrenje is owned 50% by Pan-alko sistem, 33% by Konkord vest and 17% by Željko Drčelić personally; Radar calls the complex, about 8.4 ha, Vrenje's only asset. Nova.rs adds that the State, for the Belgrade metro, acquired three parcels inside the complex from Vrenje; the price was not announced.",
    "value": {
     "name": "Vrenje d.o.o.",
     "kind": "private",
     "since": "2024-06-11"
    },
-   "asOf": "2024-07-24",
+   "asOf": "2026-07-05",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "No register entry from 2025 or 2026 was read. The current ownership should be checked in the business register (APR) and the cadastre.",
+   "note": "Not read in a register: the APR search (pretraga.apr.gov.rs) is a JavaScript application and returned no data to the tool; the cadastre was not opened. Radar's 26 Dec 2025 article also says, in another sentence, that Drčelić holds 37% through Konkord vest (the 50/33/17 split is given 'according to official data'). Radar (30 May 2025) reported that Vrenje then held a right of use over the land, not formal ownership, with a conversion request pending, and that no expropriation decisions had yet been issued for the metro parcels (two parcels of 9,638 m² plus one of about 750 m²); whether the conversion has been completed was not found.",
    "sources": [
+    {
+     "id": "nova-2026-07-05-sns-biznismeni",
+     "title": "SNS biznismeni za male pare kupili kultne objekte, pa ih zaboravili: Obnova Šećerane, rotirajućeg restorana i kula na mestu Buvljaka na čekanju",
+     "publisher": "Nova.rs",
+     "url": "https://nova.rs/vesti/biznis/sns-biznismeni-za-male-pare-kupili-kultne-objekte-pa-ih-zaboravili-obnova-secerane-rotirajuceg-restorana-i-kula-na-mestu-buvljaka-na-cekanju/",
+     "published": "2026-07-05"
+    },
+    {
+     "id": "radar-2025-12-26-drcelic-politika",
+     "title": "Drčelić postao suvlasnik štamparije Politika, sada firme za čišćenje",
+     "publisher": "Radar",
+     "url": "https://radar.nova.rs/ekonomija/drcelic-postao-suvlasnik-politike/",
+     "published": "2025-12-26"
+    },
+    {
+     "id": "radar-2025-05-30-metro",
+     "title": "Metro Beograd eksproprijacija: Država plaća 8 puta više",
+     "publisher": "Radar",
+     "url": "https://radar.nova.rs/ekonomija/metro-beograd-eksproprijacija/",
+     "published": "2025-05-30"
+    },
     {
      "id": "insajder-2024-06-11-prodaja",
      "title": "Kompleks Stare šećerane prodat za 5,9 miliona evra, Vesić: Stečajni upravnik žurio, država ima pravo preče kupovine",
@@ -6240,7 +6367,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "The plan itself was not read; this is the press account of it. No amendment was found for 2025–26.",
+   "note": "The plan itself was not read; this is the press account of it. No amendment was found for 2025–26. Searched 2026-12-02 for newer evidence (queries: 'plan detaljne regulacije Stara šećerana Radnička izmena 2025 2026', 'Стара шећерана план детаљне регулације 2026', Belgrade Waterfront amendment coverage 2025–26); none found.",
    "sources": [
     {
      "id": "radar-2024-06-26-sudbina",
@@ -6279,16 +6406,16 @@
    "group": "planning",
    "core": false,
    "label": "Relation to Belgrade Waterfront",
-   "text": "A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.",
+   "text": "A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot; the draft amendments on early public review until 21 August 2024 left the refinery out. The amendments adopted by Government regulation (Službeni glasnik RS 86/2025, published 6 October 2025) describe the right-bank part of the 328.96 ha plan as running \"do Šećerane\" (up to the refinery). The Government decision of December 2025 to prepare further amendments (Službeni glasnik RS 115/2025) uses \"Kompleks Stara šećerana\" as a boundary of Urban Unit VIII, \"between Radnička street, the Stara šećerana complex, the Hipodrom and the Radnička interchange\". Neither text places the complex inside the plan.",
    "value": null,
-   "asOf": "2024-08-23",
+   "asOf": "2025-12-22",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Whether the adopted plan kept the exclusion was not checked.",
+   "note": "The adopted plan's graphic annex and parcel lists were not read, so the exclusion rests on the boundary wording of the regulation and the December 2025 decision; Radar (30 May 2025) also writes that Stara šećerana 'was dropped from the plan for further expansion of Belgrade Waterfront'. The draft of the second amendments (Urban Units VIII and X) was on public review 14–28 August 2026; the city notice and press coverage opened do not say whether its boundary touches the complex, and its adoption was not found.",
    "sources": [
     {
      "id": "vreme-2024-08-21-bnv",
@@ -6303,6 +6430,41 @@
      "publisher": "Bloomberg Adria",
      "url": "https://rs.bloombergadria.com/ekonomija/srbija/65089/beograd-na-vodi-dobija-jos-milion-kvadrata/news",
      "published": "2024-08-23"
+    },
+    {
+     "id": "slglasnik-2025-10-06-uredba-bnv",
+     "title": "Uredba o utvrđivanju Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 7/2015, 48/2022 i 86/2025), consolidated text",
+     "publisher": "Službeni glasnik RS (via Paragraf)",
+     "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_10/SG_086_2025_001.htm",
+     "published": "2025-10-06"
+    },
+    {
+     "id": "forbes-2025-10-08-bnv",
+     "title": "Vlada uredbom usvojila izmene i dopune plana za Beograd na vodi",
+     "publisher": "Forbes Srbija (N1)",
+     "url": "https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/",
+     "published": "2025-10-08"
+    },
+    {
+     "id": "slglasnik-2025-12-odluka-bnv",
+     "title": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 115/2025)",
+     "publisher": "Službeni glasnik RS (via Paragraf)",
+     "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_12/SG_115_2025_027.htm",
+     "published": "2025-12"
+    },
+    {
+     "id": "biznis-2025-12-22-bnv",
+     "title": "Izmenama Prostornog plana 39 hektara uz Savu ulazi u projekat Beograd na vodi",
+     "publisher": "Biznis.rs",
+     "url": "https://biznis.rs/vesti/srbija/izmenama-prostornog-plana-39-hektara-uz-savu-ulazi-u-projekat-beograd-na-vodi/",
+     "published": "2025-12-22"
+    },
+    {
+     "id": "radar-2025-05-30-metro",
+     "title": "Metro Beograd eksproprijacija: Država plaća 8 puta više",
+     "publisher": "Radar",
+     "url": "https://radar.nova.rs/ekonomija/metro-beograd-eksproprijacija/",
+     "published": "2025-05-30"
     }
    ],
    "variants": [],
@@ -6323,7 +6485,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Searched 2026-12-02 for newer evidence (queries: 'Stara šećerana stanje zgrada urušavanje požar 2025 OR 2026', 'Stara šećerana 2026', 'Drčelić Vrenje Stara šećerana 2026'); none found for the complex as a whole — Radar (30 May 2025) only cites the metro resettlement action plan describing the six objects on the metro parcels as 'all empty and neglected'.",
    "sources": [
     {
      "id": "n1-2022-08-04-urusavanje",
@@ -6351,7 +6513,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": null,
+   "note": "Searched 2026-12-02 for newer evidence (queries: 'Stara šećerana stanje zgrada urušavanje požar 2025 OR 2026', 'Stara šećerana 2026'); none found.",
    "sources": [
     {
      "id": "n1-2022-08-04-urusavanje",
@@ -7645,7 +7807,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "The lapse is reckoned from the 2018 extension and the legal maximum; no source reporting the lapse itself was recorded. The note also cites Novosti (2019), which is not in the source list. Say “under a memorial law and formerly under temporary protection; status as a cultural property not confirmed”.",
+   "note": "The lapse is reckoned from the 2018 extension and the legal maximum; no source reporting the lapse itself was recorded. The note also cites Novosti (2019), which is not in the source list. Say “under a memorial law and formerly under temporary protection; status as a cultural property not confirmed”. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe kulturno dobro 2025/2026”, “Топовске шупе културно добро утврђивање”, “Topovske Šupe 2025 heritage protection demolition”, “Topovske šupe 2026”); none found on temporary protection or a cultural-property act — the 2025–2026 sources opened (Javni servis 2025-07-11, Politika 2026-08-02) speak only of the 2020 memorial law, recorded under planning.status.",
    "sources": [
     {
      "id": "zarkovic-2009-prolazni-logor",
@@ -7735,7 +7897,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Politika quotes the ministry: “građevinsku liniju novog objekta treba planirati na minimalnoj udaljenosti od pet metara od postojećih objekata logora Topovske šupe i spomen-parka”. The ministry is named as in Politika (“Ministarstvo za rad, boračka i socijalna pitanja”); its full name at the time was the Ministry of Labour, Employment, Veteran and Social Policy. Whether the rule binds any plan after 2017 is not known.",
+   "note": "Politika quotes the ministry: “građevinsku liniju novog objekta treba planirati na minimalnoj udaljenosti od pet metara od postojećih objekata logora Topovske šupe i spomen-parka”. The ministry is named as in Politika (“Ministarstvo za rad, boračka i socijalna pitanja”); its full name at the time was the Ministry of Labour, Employment, Veteran and Social Policy. Whether the rule binds any plan after 2017 is not known. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe plan detaljne regulacije Autokomanda 2025”, “Autokomanda plan detaljne regulacije usvojen Topovske šupe”, “Delta Planet Autokomanda 2026”, “Autokomanda d.o.o. 2025”); none found.",
    "sources": [
     {
      "id": "politika-2017-11-18-secanje-nestalo",
@@ -7858,7 +8020,7 @@
    "stale": true,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Old text: “one on Delta’s plot, the other on city land”. The split itself is confirmed by Politika (2017, 2018, 30 Jan 2019). City ownership of the second parcel rests only on Wikipedia, which cites Politika and N1 articles of January–February 2019; the N1 articles are blocked (403). The state after the 2020 law and the expropriations is not known; no cadastre was read.",
+   "note": "Old text: “one on Delta’s plot, the other on city land”. The split itself is confirmed by Politika (2017, 2018, 30 Jan 2019). City ownership of the second parcel rests only on Wikipedia, which cites Politika and N1 articles of January–February 2019; the N1 articles are blocked (403). The state after the 2020 law and the expropriations is not known; no cadastre was read. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe 2025 Delta parcela memorijalni centar vlasništvo”, “Autokomanda d.o.o. 2025 OR 2026”, “Delta Planet Autokomanda 2026”); none found on which building stands on whose parcel — Terraforming (Sept 2026) says only that the site “remains … privately owned”, and Javni servis (July 2025) that Milovan Pisarri, a board member of the Staro Sajmište Memorial Centre, argues for buying out “the area that is currently privately owned”.",
    "sources": [
     {
      "id": "politika-neizvesna-sudbina",
@@ -7898,16 +8060,16 @@
    "group": "planning",
    "core": true,
    "label": "Plan in force",
-   "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.",
+   "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years, and the plan in force allowed only roads on the expropriated parcels (Forbes Srbija). No report that the new plan was adopted was found. In July 2025 the site was part of the Staro Sajmište memorial area under the 2020 law “so far only nominally” (Javni servis). On 2 August 2026 the Memorial Centre’s director said it “still has no legal means to tidy and arrange this space”, and Terraforming described the surviving buildings as “neglected and in a semi-ruined state”; no demolition or construction is reported.",
    "value": null,
-   "asOf": "2024-01-19",
+   "asOf": "2026-08-02",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Whether the new plan has been adopted is not known; the exact parcels of the memorial area depend on it. No news of an adopted plan, demolition or construction in 2025–2026 was found, within the limits of the search.",
+   "note": "Politika (2 Aug 2026), Krinka Vidaković Petrov: „Memorijalni centar Staro sajmište još uvek nema pravnu mogućnost da ovaj prostor sredi i dotera“; Javni servis (11 Jul 2025, reprint from Novosti): Topovske šupe became part of the memorial area „(zasad samo nominalno)“; Terraforming (2 Aug 2026): „the surviving buildings remain neglected and in a semi-ruined state“. Whether the new plan has been adopted is still not known; searched 2026-12-02 (PDR Autokomanda 2025/2026, javni uvid Autokomanda, Službeni list grada Beograda, Delta Planet Autokomanda 2026) without finding an adopted plan. A separate PDR for the block between Ljutice Bogdana, Rajka Mitića, Generala Šturma, Bulevar oslobođenja and the Autokomanda junction (Marakana) was on early public review until 24 July 2026 (sd.rs, 8 Jul 2026); whether its area includes the camp site was not established.",
    "sources": [
     {
      "id": "forbes-2024-01-19-autokomanda",
@@ -7915,6 +8077,27 @@
      "publisher": "Forbes Srbija",
      "url": "https://forbes.n1info.rs/biznis/otkrivamo-gde-je-zapelo-sa-mega-projektom-delta-holdinga-na-autokomandi/",
      "published": "2024-01-19"
+    },
+    {
+     "id": "javniservis-2025-07-11-supe",
+     "title": "Šupe u sjećanju",
+     "publisher": "Javni servis",
+     "url": "https://javniservis.net/mediji/region/novosti/supe-u-sjecanju/",
+     "published": "2025-07-11"
+    },
+    {
+     "id": "politika-2026-08-02-dan-secanja",
+     "title": "Topovske šupe prvi sabirni logor za Jevreje i Rome u okupiranom Beogradu",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/775732/topovske-supe-prvi-sabirni-logor-za-jevreje-i-rome-u-okupiranom-beogradu",
+     "published": "2026-08-02"
+    },
+    {
+     "id": "terraforming-2026-08-roma-memorial-day",
+     "title": "European Roma Holocaust Memorial Day at Topovske Šupe",
+     "publisher": "Terraforming",
+     "url": "https://terraforming.org/en/august-2-commemorated/",
+     "published": "2026-08"
     }
    ],
    "variants": [],
@@ -8195,16 +8378,16 @@
    "group": "fabric",
    "core": false,
    "label": "Where the plaque is",
-   "text": "The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings.",
+   "text": "The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings. In August 2026 the director of the Staro Sajmište Memorial Centre referred to “the existing plaque dedicated to the suffering of the Jews at this place” and proposed a second plaque of the same size for the Roma victims (Politika); the source does not say where the plaque is fixed. A separate information board with a QR code, a result of Milovan Pisarri’s work, stands on the site and is repeatedly damaged by vandals (Javni servis, July 2025).",
    "value": null,
-   "asOf": "2005/2019-05-02",
+   "asOf": "2005/2026-08-02",
    "checked": "2026-12-02",
    "status": "confirmed",
    "current": true,
-   "stale": true,
+   "stale": false,
    "basis": "cited",
    "attributedTo": null,
-   "note": "Old text: “fixed to the boundary wall of one of the buildings”. Žarković (2009, p. 110) says “postavljen je 2005. godine na obodni zid”, and its figures 4–5 show the plaque on a free-standing brick wall. Politika (2017, 2018) speaks of the plaque “on this wall” and of the “memorial wall”. Where exactly the 2019 plaque was fixed is not stated in the sources opened (SJOS of 6 May 2019 says only “at the site of the former camp”); the Commons photograph (2020) shows a plaque on a whitewashed brick wall. Žarković also captions a “commemorative sign on Building 1” (fig. 3).",
+   "note": "Old text: “fixed to the boundary wall of one of the buildings”. Žarković (2009, p. 110) says “postavljen je 2005. godine na obodni zid”, and its figures 4–5 show the plaque on a free-standing brick wall. Politika (2017, 2018) speaks of the plaque “on this wall” and of the “memorial wall”. Where exactly the 2019 plaque was fixed is not stated in the sources opened (SJOS of 6 May 2019 says only “at the site of the former camp”); the Commons photograph (2020) shows a plaque on a whitewashed brick wall. Žarković also captions a “commemorative sign on Building 1” (fig. 3). Politika (2 Aug 2026): „pored postojeće table koja je posvećena stradanju Jevreja na ovom mestu, postavi i druga tabla … posvećena stradanju Roma“. The 2026 source confirms the plaque is on site but not its exact position; the location detail still rests on Žarković (2009) and the 2019 sources.",
    "sources": [
     {
      "id": "zarkovic-2009-prolazni-logor",
@@ -8233,6 +8416,20 @@
      "publisher": "Centre for Public History (topovskesupe.rs)",
      "url": "https://topovskesupe.rs/en/o_logoru/",
      "published": null
+    },
+    {
+     "id": "javniservis-2025-07-11-supe",
+     "title": "Šupe u sjećanju",
+     "publisher": "Javni servis",
+     "url": "https://javniservis.net/mediji/region/novosti/supe-u-sjecanju/",
+     "published": "2025-07-11"
+    },
+    {
+     "id": "politika-2026-08-02-dan-secanja",
+     "title": "Topovske šupe prvi sabirni logor za Jevreje i Rome u okupiranom Beogradu",
+     "publisher": "Politika",
+     "url": "https://www.politika.rs/sr/clanak/775732/topovske-supe-prvi-sabirni-logor-za-jevreje-i-rome-u-okupiranom-beogradu",
+     "published": "2026-08-02"
     }
    ],
    "variants": [],
@@ -14102,6 +14299,17 @@
    ]
   },
   {
+   "url": "https://www.mail-archive.com/siem@googlegroups.com/msg32901.html",
+   "title": "Udruženje: Izmenama prostornog plana predviđeno rušenje Beogradskog sajma",
+   "publisher": "Beta (copy on mail-archive.com, siem list)",
+   "published": "2024-08-07",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://beta.rs/content/232291-vlada-srbije-usvojila-sirenje-beograda-na-vodi-na-sajam-terazije-i-novi-beograd",
    "title": "Vlada Srbije usvojila širenje Beograda na vodi na Sajam, Terazije i Novi Beograd",
    "publisher": "Beta / Forbes N1",
@@ -14139,6 +14347,17 @@
    "title": "Stara šećerana prodata za 690 miliona dinara: šta sve dobijaju za te pare",
    "publisher": "Biznis i finansije",
    "published": "2024-06",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://biznis.rs/vesti/srbija/izmenama-prostornog-plana-39-hektara-uz-savu-ulazi-u-projekat-beograd-na-vodi/",
+   "title": "Izmenama Prostornog plana 39 hektara uz Savu ulazi u projekat Beograd na vodi",
+   "publisher": "Biznis.rs",
+   "published": "2025-12-22",
    "kind": "press",
    "lang": "sr",
    "sites": [
@@ -14628,6 +14847,18 @@
    "lang": "sr",
    "sites": [
     "topovske-supe"
+   ]
+  },
+  {
+   "url": "https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/",
+   "title": "Gotovo je, Beograd na vodi sada i zvanično može da se širi na Sajam, Novi Beograd, Terazije…",
+   "publisher": "Forbes Srbija (N1)",
+   "published": "2025-10-08",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom",
+    "stara-secerana"
    ]
   },
   {
@@ -15192,6 +15423,28 @@
    ]
   },
   {
+   "url": "https://ministarstvoprostora.org/wp-content/uploads/2026/02/izmene-plana-generalne-regulacije-Beograda.pdf",
+   "title": "Kratak vodič kroz izmene plana generalne regulacije Beograda",
+   "publisher": "Ministarstvo prostora",
+   "published": "2026-02-02",
+   "kind": "ngo",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
+   "url": "https://mondo.rs/Info/Politika/a2319808/studentska-lista-o-beogradskom-sajmu.html",
+   "title": "Kraj planova za rušenje Beogradskog sajma: Kandidatkinja Studentske liste otkriva kako će sačuvati kompleks",
+   "publisher": "Mondo (Nova S)",
+   "published": "2026-12-02",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://milanpecanikolic.substack.com/p/mara-resavkinja",
    "title": "Mara Resavkinja (Miodrag Milovanović)",
    "publisher": "MPN Magazin (Substack)",
@@ -15302,6 +15555,17 @@
    ]
   },
   {
+   "url": "https://n1info.rs/biznis/beograd-na-vodi-sirenje-izmene-plana/",
+   "title": "Tek što je usvojen, plan za proširenje Beograda na vodi se već menja",
+   "publisher": "N1",
+   "published": "2025-12-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
+   ]
+  },
+  {
    "url": "https://n1info.rs/vesti/ministarstvo-prostora-hala-1-sajam/",
    "title": "Urbanisti upozoravaju: Hala 1 na Sajmu nije zaštićena urbanističkim projektom",
    "publisher": "N1",
@@ -15368,6 +15632,17 @@
    ]
   },
   {
+   "url": "https://n1info.rs/biznis/nova-zgrada-beogradske-filharmonije-izdata-gradjevinska-dozvola/",
+   "title": "Izdata građevinska dozvola za novu zgradu Beogradske filharmonije",
+   "publisher": "N1 (Beta)",
+   "published": "2026-01-28",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://www.parlament.gov.rs/upload/archive/files/lat/pdf/predlozi_zakona/2020/154-20%20-%20Lat..pdf",
    "title": "Predlog zakona o Memorijalnom centru „Staro sajmište“",
    "publisher": "Narodna skupština Republike Srbije",
@@ -15398,6 +15673,17 @@
    "lang": "sr",
    "sites": [
     "generalstab"
+   ]
+  },
+  {
+   "url": "https://www.nedeljnik.rs/jos-39-hektara-za-beograd-na-vodi-stigao-do-mosta-na-adi-i-hipodroma/",
+   "title": "Još 39 hektara za Beograd na vodi: Stigao do Mosta na Adi i Hipodroma",
+   "publisher": "Nedeljnik",
+   "published": "2025-12-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hipodrom"
    ]
   },
   {
@@ -15449,6 +15735,17 @@
    "title": "Saznajemo: Amerikanci snimaju horor u Šećerani",
    "publisher": "Nova.rs",
    "published": "2021-04-23",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://nova.rs/vesti/biznis/sns-biznismeni-za-male-pare-kupili-kultne-objekte-pa-ih-zaboravili-obnova-secerane-rotirajuceg-restorana-i-kula-na-mestu-buvljaka-na-cekanju/",
+   "title": "SNS biznismeni za male pare kupili kultne objekte, pa ih zaboravili: Obnova Šećerane, rotirajućeg restorana i kula na mestu Buvljaka na čekanju",
+   "publisher": "Nova.rs",
+   "published": "2026-07-05",
    "kind": "press",
    "lang": "sr",
    "sites": [
@@ -15687,6 +15984,17 @@
    ]
   },
   {
+   "url": "https://radar.nova.rs/ekonomija/metro-beograd-eksproprijacija/",
+   "title": "Metro Beograd eksproprijacija: Država plaća 8 puta više",
+   "publisher": "Radar",
+   "published": "2025-05-30",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
    "url": "https://radar.nova.rs/drustvo/neizvesna-sudbina-stare-secerane/",
    "title": "Neizvesna sudbina Stare šećerane",
    "publisher": "Radar",
@@ -15885,6 +16193,28 @@
    ]
   },
   {
+   "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_12/SG_115_2025_027.htm",
+   "title": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 115/2025)",
+   "publisher": "Službeni glasnik RS (via Paragraf)",
+   "published": "2025-12",
+   "kind": "official",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
+   "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_10/SG_086_2025_001.htm",
+   "title": "Uredba o utvrđivanju Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 7/2015, 48/2022 i 86/2025), consolidated text",
+   "publisher": "Službeni glasnik RS (via Paragraf)",
+   "published": "2025-10-06",
+   "kind": "official",
+   "lang": "sr",
+   "sites": [
+    "stara-secerana"
+   ]
+  },
+  {
    "url": "https://www.sllistbeograd.rs/pdf/download/2333/",
    "title": "Službeni list grada Beograda 36/2026: Izmene i dopune Plana generalne regulacije (celine I–XIX), II faza – 1. etapa",
    "publisher": "Službeni list grada Beograda",
@@ -16017,6 +16347,17 @@
    ]
   },
   {
+   "url": "https://vreme.com/drustvo/beograd-na-vodi-stanovi-na-suncu-skola-gotovo-pod-mostom/",
+   "title": "Beograd na vodi: Stanovi na suncu, škola gotovo pod mostom",
+   "publisher": "Vreme",
+   "published": "2025-06-03",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
+   ]
+  },
+  {
    "url": "https://vreme.com/mozaik/beogradska-secerana-kroz-istoriju-da-li-ce-zavrsti-kao-stambeno-poslovni-kompleks-ili-kulturni-centar/",
    "title": "Beogradska šećerana kroz istoriju: Da li će završiti kao stambeno-poslovni kompleks ili kulturni centar",
    "publisher": "Vreme",
@@ -16025,6 +16366,17 @@
    "lang": "sr",
    "sites": [
     "stara-secerana"
+   ]
+  },
+  {
+   "url": "https://vreme.com/kultura/da-li-je-gradjevinska-dozvola-za-zgradu-filharmonije-zamena-za-konkurs-za-direktora/",
+   "title": "Da li je građevinska dozvola za zgradu Filharmonije zamena za konkurs za direktora",
+   "publisher": "Vreme",
+   "published": "2026-01-30",
+   "kind": "press",
+   "lang": "sr",
+   "sites": [
+    "hala-1"
    ]
   },
   {

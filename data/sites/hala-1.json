@@ -306,12 +306,19 @@
       "key": "planning.otherHalls",
       "label": "Fate of the other halls",
       "current": true,
-      "text": "Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.",
-      "asOf": "2025-05",
+      "text": "The plan adopted in October 2025 keeps Halls 1, 2 and 3 and the administration building as a public-use core; the rest of the Fair stays inside the Belgrade Waterfront expansion. The draft on public review until 19 June 2025 had all halls except Hall 1 demolished for a high-rise residential settlement; at the early public review of August 2024 an association reported residential buildings of 70–120 m on the site. In August 2026 the Fair's land and halls outside the core passed to the state company Sava Properties 2026, and Belgrade Waterfront plans luxury flats there; by 2 December 2026 sale of flats to be built on the site had begun. No opened source says that any of Halls 4–14 has been demolished.",
+      "asOf": "2026-12-02",
       "checked": "2026-12-02",
-      "status": "inferred",
-      "sources": [],
-      "note": "The intended use of Halls 4–14 is the note's own reading. The May 2025 draft is marked as verified in the research note, but the source was not recorded."
+      "status": "confirmed",
+      "sources": [
+        "beta-2024-08-07-rani-uvid",
+        "vreme-2025-06-03-nacrt",
+        "beta-2025-10-08-uredba",
+        "insajder-2026-08-19-sava-properties",
+        "mondo-2026-12-02-studentska-lista"
+      ],
+      "basis": "cited",
+      "note": "Earlier text (inferred, no source) said Halls 4–14 were intended for housing and commercial uses and dated the 70–120 m towers to a May 2025 draft. The 70–120 m figure comes from the August 2024 early review, as reported by the association Naša mesna zajednica (Beta, 7 Aug 2024); Vreme (3 Jun 2025) on the 2025 draft gives no heights. No opened source assigns a use hall by hall or mentions commercial use. Which halls passed to Sava Properties differs: Insajder (19 Aug 2026) says all except Halls 1, 2 and 3; Ana Graovac (Mondo, 2 Dec 2026) says the founding capital is 16 ha and the halls “od broja 7 naviše”. After the October 2026 elections the new majority announced a review (see planning.politicalReview)."
     },
     {
       "key": "planning.politicalReview",
@@ -347,7 +354,7 @@
         "gradnja-2023-09-13-ims"
       ],
       "basis": "cited",
-      "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found."
+      "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found. Searched 2026-12-02 for newer evidence (queries: “Hala 1 Beogradskog sajma stanje konstrukcije sanacija kupola 2026”, “Belgrade Fair Hall 1 dome structural condition assessment 2025 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”, “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025”); none found: Vreme (12 Sep 2025) only restates the 2023 report, and the IMS reference list names a 2025 principal inspection of Halls 1–4 without findings (https://eng.institutims.rs/2023/04/04/the-centre-for-structures-and-prestressing-references-design/)."
     },
     {
       "key": "condition.hallsTwoThree",
@@ -361,7 +368,7 @@
         "gradnja-2023-09-13-ims"
       ],
       "basis": "cited",
-      "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked."
+      "note": "The earlier text put the 1 mm cracks in the ring beams of both halls; the source places them only in Hall 3, in the slabs, not reaching the outer beam. The dimensions and structural data of Halls 2 and 3 were not checked. Searched 2026-12-02 for newer evidence (queries: as for condition.overall, plus “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025 rezultati”); none found: Vreme (12 Sep 2025) restates the 2023 findings, and the 2025 IMS inspection of Halls 1–4 is listed without published findings."
     },
     {
       "key": "condition.leaks",
@@ -395,7 +402,7 @@
         "gradnja-2023-09-13-ims"
       ],
       "basis": "matched",
-      "note": "The note marks this as part verified, part inferred. High-water levels were not checked."
+      "note": "The note marks this as part verified, part inferred. High-water levels were not checked. Searched 2026-12-02 for newer evidence (queries: “Beogradski sajam teren aluvijum Save plavno područje geotehnika Beograd na vodi 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”); none found."
     },
     {
       "key": "dimensions.area",
@@ -624,16 +631,19 @@
       "key": "context.operaHouse",
       "label": "Belgrade and its opera",
       "current": true,
-      "text": "Belgrade has never built a purpose-built opera house, which has been discussed since 1940, nor a concert hall; the Belgrade Philharmonic has had no adequate hall in its hundred years.",
-      "asOf": "2024-02-14",
+      "text": "Belgrade has never built a purpose-built opera house, which has been discussed since 1940; on 31 August 2026 the culture minister said Hall 1 is planned as the “Home of Serbian Opera”, which Belgrade “will finally get after more than a century”. The Belgrade Philharmonic is among the few orchestras without a building of its own. In January 2026 the City of Belgrade issued a building permit for its concert hall in Block 13, New Belgrade (five storeys, about 56,657 m², estimated works 28.1 billion dinars, about €240 million; investor the Republic of Serbia through the Ministry of Public Investments); the permit lapses unless the start of works is reported within three years of becoming final.",
+      "asOf": "2026-08-31",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "novimagazin-2024-02-14-filharmonija",
-        "vreme-2023-05-25-filharmonija"
+        "vreme-2023-05-25-filharmonija",
+        "n1-2026-01-28-filharmonija-dozvola",
+        "vreme-2026-01-30-filharmonija-dozvola",
+        "rts-2026-08-31-selakovic"
       ],
-      "note": "The old text said “for more than 100 years”; the musicians’ text says Belgrade has never begun building an opera house. No source opened says separately that the Opera of the National Theatre has no adequate hall (it plays in the National Theatre building); that part was dropped. A building permit for a Philharmonic hall in Block 13 was reported in 2026 (search snippet only), so this current claim should be rechecked.",
-      "attributedTo": "Ljubiša Jovanović, Belgrade Philharmonic (Novi magazin, 2024); Vreme, 2023",
+      "note": "The old text said “for more than 100 years”; the musicians’ text says Belgrade has never begun building an opera house. No source opened says separately that the Opera of the National Theatre has no adequate hall (it plays in the National Theatre building); that part was dropped. The earlier “nor a concert hall” was dropped: Vreme (12 Mar 2025, https://vreme.com/kultura/beogradska-filharmonija-ipak-nece-dobiti-zgradu/) says Belgrade has one concert hall, the Kolarac Endowment. N1/Beta (28 Jan 2026) gives the permit and the corner of Bulevar Mihajla Pupina, Ušće and Bulevar Nikole Tesle; Vreme (30 Jan 2026) names Block 13. Searched 2026-12-02 for a later tender or start of works (“koncertna dvorana Beogradske filharmonije početak radova tender izvođač 2026”, “Filharmonija koncertna dvorana Ušće kamen temeljac radovi počeli”); none found.",
+      "attributedTo": "Ljubiša Jovanović, Belgrade Philharmonic (Novi magazin, 2024); Vreme, 2023 and 2026; Nikola Selaković, Minister of Culture (RTS, 2026)",
       "basis": "cited"
     }
   ],
@@ -1830,6 +1840,56 @@
       "publisher": "Radio Slobodna Evropa",
       "url": "https://www.slobodnaevropa.org/a/sajam-knjiga-beograd-izdavaci-preseljenje/33868932.html",
       "published": "2026-10-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "beta-2024-08-07-rani-uvid",
+      "title": "Udruženje: Izmenama prostornog plana predviđeno rušenje Beogradskog sajma",
+      "publisher": "Beta (copy on mail-archive.com, siem list)",
+      "url": "https://www.mail-archive.com/siem@googlegroups.com/msg32901.html",
+      "published": "2024-08-07",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2025-06-03-nacrt",
+      "title": "Beograd na vodi: Stanovi na suncu, škola gotovo pod mostom",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/drustvo/beograd-na-vodi-stanovi-na-suncu-skola-gotovo-pod-mostom/",
+      "published": "2025-06-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "mondo-2026-12-02-studentska-lista",
+      "title": "Kraj planova za rušenje Beogradskog sajma: Kandidatkinja Studentske liste otkriva kako će sačuvati kompleks",
+      "publisher": "Mondo (Nova S)",
+      "url": "https://mondo.rs/Info/Politika/a2319808/studentska-lista-o-beogradskom-sajmu.html",
+      "published": "2026-12-02",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "n1-2026-01-28-filharmonija-dozvola",
+      "title": "Izdata građevinska dozvola za novu zgradu Beogradske filharmonije",
+      "publisher": "N1 (Beta)",
+      "url": "https://n1info.rs/biznis/nova-zgrada-beogradske-filharmonije-izdata-gradjevinska-dozvola/",
+      "published": "2026-01-28",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "vreme-2026-01-30-filharmonija-dozvola",
+      "title": "Da li je građevinska dozvola za zgradu Filharmonije zamena za konkurs za direktora",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/da-li-je-gradjevinska-dozvola-za-zgradu-filharmonije-zamena-za-konkurs-za-direktora/",
+      "published": "2026-01-30",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"

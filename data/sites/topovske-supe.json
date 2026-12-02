@@ -296,7 +296,7 @@
         "politika-neizvesna-sudbina"
       ],
       "basis": "cited",
-      "note": "The lapse is reckoned from the 2018 extension and the legal maximum; no source reporting the lapse itself was recorded. The note also cites Novosti (2019), which is not in the source list. Say “under a memorial law and formerly under temporary protection; status as a cultural property not confirmed”."
+      "note": "The lapse is reckoned from the 2018 extension and the legal maximum; no source reporting the lapse itself was recorded. The note also cites Novosti (2019), which is not in the source list. Say “under a memorial law and formerly under temporary protection; status as a cultural property not confirmed”. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe kulturno dobro 2025/2026”, “Топовске шупе културно добро утврђивање”, “Topovske Šupe 2025 heritage protection demolition”, “Topovske šupe 2026”); none found on temporary protection or a cultural-property act — the 2025–2026 sources opened (Javni servis 2025-07-11, Politika 2026-08-02) speak only of the 2020 memorial law, recorded under planning.status."
     },
     {
       "key": "protection.culturalProperty",
@@ -336,7 +336,7 @@
         "politika-2017-11-18-secanje-nestalo",
         "wiki-en-topovske-supe-camp"
       ],
-      "note": "Politika quotes the ministry: “građevinsku liniju novog objekta treba planirati na minimalnoj udaljenosti od pet metara od postojećih objekata logora Topovske šupe i spomen-parka”. The ministry is named as in Politika (“Ministarstvo za rad, boračka i socijalna pitanja”); its full name at the time was the Ministry of Labour, Employment, Veteran and Social Policy. Whether the rule binds any plan after 2017 is not known.",
+      "note": "Politika quotes the ministry: “građevinsku liniju novog objekta treba planirati na minimalnoj udaljenosti od pet metara od postojećih objekata logora Topovske šupe i spomen-parka”. The ministry is named as in Politika (“Ministarstvo za rad, boračka i socijalna pitanja”); its full name at the time was the Ministry of Labour, Employment, Veteran and Social Policy. Whether the rule binds any plan after 2017 is not known. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe plan detaljne regulacije Autokomanda 2025”, “Autokomanda plan detaljne regulacije usvojen Topovske šupe”, “Delta Planet Autokomanda 2026”, “Autokomanda d.o.o. 2025”); none found.",
       "basis": "cited"
     },
     {
@@ -388,20 +388,23 @@
         "wiki-en-topovske-supe-camp"
       ],
       "basis": "cited",
-      "note": "Old text: “one on Delta’s plot, the other on city land”. The split itself is confirmed by Politika (2017, 2018, 30 Jan 2019). City ownership of the second parcel rests only on Wikipedia, which cites Politika and N1 articles of January–February 2019; the N1 articles are blocked (403). The state after the 2020 law and the expropriations is not known; no cadastre was read."
+      "note": "Old text: “one on Delta’s plot, the other on city land”. The split itself is confirmed by Politika (2017, 2018, 30 Jan 2019). City ownership of the second parcel rests only on Wikipedia, which cites Politika and N1 articles of January–February 2019; the N1 articles are blocked (403). The state after the 2020 law and the expropriations is not known; no cadastre was read. Searched 2026-12-02 for newer evidence (queries: “Topovske šupe 2025 Delta parcela memorijalni centar vlasništvo”, “Autokomanda d.o.o. 2025 OR 2026”, “Delta Planet Autokomanda 2026”); none found on which building stands on whose parcel — Terraforming (Sept 2026) says only that the site “remains … privately owned”, and Javni servis (July 2025) that Milovan Pisarri, a board member of the Staro Sajmište Memorial Centre, argues for buying out “the area that is currently privately owned”."
     },
     {
       "key": "planning.status",
       "label": "Plan in force",
-      "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.",
-      "asOf": "2024-01-19",
+      "text": "In January 2024 a new detailed regulation plan had been in preparation for about two years, and the plan in force allowed only roads on the expropriated parcels (Forbes Srbija). No report that the new plan was adopted was found. In July 2025 the site was part of the Staro Sajmište memorial area under the 2020 law “so far only nominally” (Javni servis). On 2 August 2026 the Memorial Centre’s director said it “still has no legal means to tidy and arrange this space”, and Terraforming described the surviving buildings as “neglected and in a semi-ruined state”; no demolition or construction is reported.",
+      "asOf": "2026-08-02",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "forbes-2024-01-19-autokomanda"
+        "forbes-2024-01-19-autokomanda",
+        "javniservis-2025-07-11-supe",
+        "politika-2026-08-02-dan-secanja",
+        "terraforming-2026-08-roma-memorial-day"
       ],
       "basis": "cited",
-      "note": "Whether the new plan has been adopted is not known; the exact parcels of the memorial area depend on it. No news of an adopted plan, demolition or construction in 2025–2026 was found, within the limits of the search."
+      "note": "Politika (2 Aug 2026), Krinka Vidaković Petrov: „Memorijalni centar Staro sajmište još uvek nema pravnu mogućnost da ovaj prostor sredi i dotera“; Javni servis (11 Jul 2025, reprint from Novosti): Topovske šupe became part of the memorial area „(zasad samo nominalno)“; Terraforming (2 Aug 2026): „the surviving buildings remain neglected and in a semi-ruined state“. Whether the new plan has been adopted is still not known; searched 2026-12-02 (PDR Autokomanda 2025/2026, javni uvid Autokomanda, Službeni list grada Beograda, Delta Planet Autokomanda 2026) without finding an adopted plan. A separate PDR for the block between Ljutice Bogdana, Rajka Mitića, Generala Šturma, Bulevar oslobođenja and the Autokomanda junction (Marakana) was on early public review until 24 July 2026 (sd.rs, 8 Jul 2026); whether its area includes the camp site was not established."
     },
     {
       "key": "planning.busStation",
@@ -512,17 +515,19 @@
       "key": "fabric.plaqueLocation",
       "label": "Where the plaque is",
       "current": true,
-      "text": "The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings.",
-      "asOf": "2005/2019-05-02",
+      "text": "The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings. In August 2026 the director of the Staro Sajmište Memorial Centre referred to “the existing plaque dedicated to the suffering of the Jews at this place” and proposed a second plaque of the same size for the Roma victims (Politika); the source does not say where the plaque is fixed. A separate information board with a QR code, a result of Milovan Pisarri’s work, stands on the site and is repeatedly damaged by vandals (Javni servis, July 2025).",
+      "asOf": "2005/2026-08-02",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "zarkovic-2009-prolazni-logor",
         "politika-2017-11-18-secanje-nestalo",
         "politika-2018-03-28-spasiti-od-zaborava",
-        "cpi-topovskesupe-camp"
+        "cpi-topovskesupe-camp",
+        "javniservis-2025-07-11-supe",
+        "politika-2026-08-02-dan-secanja"
       ],
-      "note": "Old text: “fixed to the boundary wall of one of the buildings”. Žarković (2009, p. 110) says “postavljen je 2005. godine na obodni zid”, and its figures 4–5 show the plaque on a free-standing brick wall. Politika (2017, 2018) speaks of the plaque “on this wall” and of the “memorial wall”. Where exactly the 2019 plaque was fixed is not stated in the sources opened (SJOS of 6 May 2019 says only “at the site of the former camp”); the Commons photograph (2020) shows a plaque on a whitewashed brick wall. Žarković also captions a “commemorative sign on Building 1” (fig. 3).",
+      "note": "Old text: “fixed to the boundary wall of one of the buildings”. Žarković (2009, p. 110) says “postavljen je 2005. godine na obodni zid”, and its figures 4–5 show the plaque on a free-standing brick wall. Politika (2017, 2018) speaks of the plaque “on this wall” and of the “memorial wall”. Where exactly the 2019 plaque was fixed is not stated in the sources opened (SJOS of 6 May 2019 says only “at the site of the former camp”); the Commons photograph (2020) shows a plaque on a whitewashed brick wall. Žarković also captions a “commemorative sign on Building 1” (fig. 3). Politika (2 Aug 2026): „pored postojeće table koja je posvećena stradanju Jevreja na ovom mestu, postavi i druga tabla … posvećena stradanju Roma“. The 2026 source confirms the plaque is on site but not its exact position; the location detail still rests on Žarković (2009) and the 2019 sources.",
       "basis": "cited"
     },
     {

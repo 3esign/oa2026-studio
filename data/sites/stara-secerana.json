@@ -105,23 +105,26 @@
     {
       "key": "ownership.owner",
       "label": "Owner",
-      "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.",
+      "text": "Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and, after the State did not use its right of pre-emption, was declared the buyer in July 2024. Nova.rs (5 July 2026) still names Vrenje as the owner and says that two years after the purchase \"nothing has been realised\" on the site. According to Radar (26 December 2025, citing official data) and Nova.rs, Vrenje is owned 50% by Pan-alko sistem, 33% by Konkord vest and 17% by Željko Drčelić personally; Radar calls the complex, about 8.4 ha, Vrenje's only asset. Nova.rs adds that the State, for the Belgrade metro, acquired three parcels inside the complex from Vrenje; the price was not announced.",
       "value": {
         "name": "Vrenje d.o.o.",
         "kind": "private",
         "since": "2024-06-11"
       },
-      "asOf": "2024-07-24",
+      "asOf": "2026-07-05",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
+        "nova-2026-07-05-sns-biznismeni",
+        "radar-2025-12-26-drcelic-politika",
+        "radar-2025-05-30-metro",
         "insajder-2024-06-11-prodaja",
         "bonitet-2024-07-24-prodata",
         "n1-2024-07-vrenje-vlasnik",
         "bif-2024-06-prodaja"
       ],
       "basis": "cited",
-      "note": "No register entry from 2025 or 2026 was read. The current ownership should be checked in the business register (APR) and the cadastre."
+      "note": "Not read in a register: the APR search (pretraga.apr.gov.rs) is a JavaScript application and returned no data to the tool; the cadastre was not opened. Radar's 26 Dec 2025 article also says, in another sentence, that Drčelić holds 37% through Konkord vest (the 50/33/17 split is given 'according to official data'). Radar (30 May 2025) reported that Vrenje then held a right of use over the land, not formal ownership, with a conversion request pending, and that no expropriation decisions had yet been issued for the metro parcels (two parcels of 9,638 m² plus one of about 750 m²); whether the conversion has been completed was not found."
     },
     {
       "key": "ownership.sale",
@@ -228,7 +231,7 @@
         "radar-2024-06-26-sudbina"
       ],
       "basis": "cited",
-      "note": "The plan itself was not read; this is the press account of it. No amendment was found for 2025–26."
+      "note": "The plan itself was not read; this is the press account of it. No amendment was found for 2025–26. Searched 2026-12-02 for newer evidence (queries: 'plan detaljne regulacije Stara šećerana Radnička izmena 2025 2026', 'Стара шећерана план детаљне регулације 2026', Belgrade Waterfront amendment coverage 2025–26); none found."
     },
     {
       "key": "planning.ownerProject",
@@ -243,16 +246,21 @@
       "key": "planning.belgradeWaterfront",
       "label": "Relation to Belgrade Waterfront",
       "current": true,
-      "text": "A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.",
-      "asOf": "2024-08-23",
+      "text": "A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot; the draft amendments on early public review until 21 August 2024 left the refinery out. The amendments adopted by Government regulation (Službeni glasnik RS 86/2025, published 6 October 2025) describe the right-bank part of the 328.96 ha plan as running \"do Šećerane\" (up to the refinery). The Government decision of December 2025 to prepare further amendments (Službeni glasnik RS 115/2025) uses \"Kompleks Stara šećerana\" as a boundary of Urban Unit VIII, \"between Radnička street, the Stara šećerana complex, the Hipodrom and the Radnička interchange\". Neither text places the complex inside the plan.",
+      "asOf": "2025-12-22",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
         "vreme-2024-08-21-bnv",
-        "bloomberg-2024-08-23-bnv"
+        "bloomberg-2024-08-23-bnv",
+        "slglasnik-2025-10-06-uredba-bnv",
+        "forbes-2025-10-08-bnv",
+        "slglasnik-2025-12-odluka-bnv",
+        "biznis-2025-12-22-bnv",
+        "radar-2025-05-30-metro"
       ],
       "basis": "cited",
-      "note": "Whether the adopted plan kept the exclusion was not checked."
+      "note": "The adopted plan's graphic annex and parcel lists were not read, so the exclusion rests on the boundary wording of the regulation and the December 2025 decision; Radar (30 May 2025) also writes that Stara šećerana 'was dropped from the plan for further expansion of Belgrade Waterfront'. The draft of the second amendments (Urban Units VIII and X) was on public review 14–28 August 2026; the city notice and press coverage opened do not say whether its boundary touches the complex, and its adoption was not found."
     },
     {
       "key": "condition.overall",
@@ -264,7 +272,8 @@
       "sources": [
         "n1-2022-08-04-urusavanje"
       ],
-      "basis": "cited"
+      "basis": "cited",
+      "note": "Searched 2026-12-02 for newer evidence (queries: 'Stara šećerana stanje zgrada urušavanje požar 2025 OR 2026', 'Stara šećerana 2026', 'Drčelić Vrenje Stara šećerana 2026'); none found for the complex as a whole — Radar (30 May 2025) only cites the metro resettlement action plan describing the six objects on the metro parcels as 'all empty and neglected'."
     },
     {
       "key": "condition.contamination",
@@ -277,7 +286,8 @@
       "sources": [
         "n1-2022-08-04-urusavanje"
       ],
-      "basis": "cited"
+      "basis": "cited",
+      "note": "Searched 2026-12-02 for newer evidence (queries: 'Stara šećerana stanje zgrada urušavanje požar 2025 OR 2026', 'Stara šećerana 2026'); none found."
     },
     {
       "key": "dimensions.area",
@@ -1604,6 +1614,66 @@
       "publisher": "Biznis.rs",
       "url": "https://biznis.rs/vesti/pozoriste-kpgt-preslo-u-gradsko-vlasnistvo/",
       "published": "2021-04-07",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "nova-2026-07-05-sns-biznismeni",
+      "title": "SNS biznismeni za male pare kupili kultne objekte, pa ih zaboravili: Obnova Šećerane, rotirajućeg restorana i kula na mestu Buvljaka na čekanju",
+      "publisher": "Nova.rs",
+      "url": "https://nova.rs/vesti/biznis/sns-biznismeni-za-male-pare-kupili-kultne-objekte-pa-ih-zaboravili-obnova-secerane-rotirajuceg-restorana-i-kula-na-mestu-buvljaka-na-cekanju/",
+      "published": "2026-07-05",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "radar-2025-05-30-metro",
+      "title": "Metro Beograd eksproprijacija: Država plaća 8 puta više",
+      "publisher": "Radar",
+      "url": "https://radar.nova.rs/ekonomija/metro-beograd-eksproprijacija/",
+      "published": "2025-05-30",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "slglasnik-2025-10-06-uredba-bnv",
+      "title": "Uredba o utvrđivanju Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 7/2015, 48/2022 i 86/2025), consolidated text",
+      "publisher": "Službeni glasnik RS (via Paragraf)",
+      "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_10/SG_086_2025_001.htm",
+      "published": "2025-10-06",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "forbes-2025-10-08-bnv",
+      "title": "Vlada uredbom usvojila izmene i dopune plana za Beograd na vodi",
+      "publisher": "Forbes Srbija (N1)",
+      "url": "https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/",
+      "published": "2025-10-08",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "slglasnik-2025-12-odluka-bnv",
+      "title": "Odluka o izradi izmena i dopuna Prostornog plana područja posebne namene uređenja dela priobalja grada Beograda – područje priobalja reke Save za projekat \"Beograd na vodi\" (Sl. glasnik RS 115/2025)",
+      "publisher": "Službeni glasnik RS (via Paragraf)",
+      "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2025_12/SG_115_2025_027.htm",
+      "published": "2025-12",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "biznis-2025-12-22-bnv",
+      "title": "Izmenama Prostornog plana 39 hektara uz Savu ulazi u projekat Beograd na vodi",
+      "publisher": "Biznis.rs",
+      "url": "https://biznis.rs/vesti/srbija/izmenama-prostornog-plana-39-hektara-uz-savu-ulazi-u-projekat-beograd-na-vodi/",
+      "published": "2025-12-22",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"

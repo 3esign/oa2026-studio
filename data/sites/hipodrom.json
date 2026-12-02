@@ -269,17 +269,18 @@
     {
       "key": "planning.gup2041",
       "label": "Relocation to Ovča in the draft GUP 2041",
-      "text": "The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility.",
-      "asOf": "2022-06",
+      "text": "The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility. The plan has not been adopted: in February 2026 Ministarstvo prostora wrote that the new GUP was due in 2021, that its early public review was held in summer 2022, and that it has not reappeared in public since. No newer source says whether a later draft keeps the relocation.",
+      "asOf": "2026-02-02",
       "checked": "2026-12-02",
       "current": true,
       "status": "confirmed",
       "sources": [
         "ekapija-2022-gup-2041",
-        "nova-2022-06-29-gup-2041"
+        "nova-2022-06-29-gup-2041",
+        "ministarstvoprostora-2026-02-02-pgr-vodic"
       ],
       "basis": "cited",
-      "note": "Checked 2026-12-02. The listed eKapija URL returned 403/404; the same article opened at its full address (…/news/3730432/autodrom-kod-aerodroma-velodrom-na-cukarici-i-hipodrom-u-ovci-generalni-urbanisticki, 11 June 2022). No opened source gives the reason (lack of infrastructure for international races), so it was dropped. Whether the plan as later adopted keeps the relocation was not checked here."
+      "note": "Checked 2026-12-02. The listed eKapija URL returned 403/404; the same article opened at its full address (…/news/3730432/autodrom-kod-aerodroma-velodrom-na-cukarici-i-hipodrom-u-ovci-generalni-urbanisticki, 11 June 2022). No opened source gives the reason (lack of infrastructure for international races), so it was dropped. Whether the plan as later adopted keeps the relocation was not checked here. Re-checked 2026-12-02: no adoption, no formal draft and no Službeni list publication of GUP 2041 was found; the only Službeni list item found is the 2019 decision to draft it (no. 74/19, search snippet, not opened). Ministarstvo prostora (guide PDF, created 2 February 2026): “GUP: Ne postoji. Novi GUP je trebalo da se donese 2021. godine. Rani javni uvid novog GUP-a održan je na leto 2022. i od tada se nije ponovo pojavljivao u javnosti.” That guide does not mention the Hippodrome. Beoland's undated GUP page still presents the GUP adopted on 7 March 2016 (Sl. list 11/16), while Vreme (22 January 2024) says the last GUP dates from 2003 and expired in 2021; both agree that GUP 2041 is not in force."
     },
     {
       "key": "planning.competition2017",
@@ -300,30 +301,34 @@
       "key": "planning.topciderRules",
       "label": "Rules of the Topčider ensemble",
       "current": true,
-      "text": "According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.",
-      "asOf": "2025-05-28",
+      "text": "According to N1 (May 2025), the plan for the neighbouring Jugopetrol site makes a competition compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. The Government adopted this plan in early October 2025. According to Tihomir Dičić of the Republic heritage institute (N1, 23 December 2025), it lowered the residential and commercial buildings on the former Jugopetrol site from 80 m to 20 m and their footprint from 70% to 50%. Two months later a new request to increase housing capacity on that site reached the institute, and in December 2025 the Government decided to amend the plan for the area between Radnička Street, the Old Sugar Refinery, the Hippodrome and the Radnička interchange.",
+      "asOf": "2025-12-23",
       "checked": "2026-12-02",
       "status": "confirmed",
       "sources": [
-        "n1-2025-05-28-kule"
+        "n1-2025-05-28-kule",
+        "n1-2025-12-23-bnv-izmene"
       ],
       "basis": "cited",
-      "note": "That the same rules frame the Hippodrome is the research note's inference ([P/I])."
+      "note": "That the same rules frame the Hippodrome is the research note's inference ([P/I]). Re-checked 2026-12-02: the 20 m limit is confirmed by N1 (23 December 2025, quoting Dičić: “objekti stambeno-poslovnog kompleksa sniženi su sa 80 metara na 20 metara”); the compulsory competition and the ban on shopping centres rest only on N1 of May 2025 (eKapija/Direktno of 21 May 2025 says the same, but predates the window). Whether the amendment begun in December 2025 changes these rules is not known; no draft for that area was found."
     },
     {
       "key": "planning.belgradeWaterfront",
       "label": "Relation to Belgrade Waterfront",
-      "text": "Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, widened the area by about 327 ha, including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Hippodrome itself is not included; N1 (2025) writes that the two are to become neighbours.",
-      "asOf": "2025-05-28",
+      "text": "Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, announced a widening by about 327 ha (Bonitet), including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Government adopted the amended plan by decree in October 2025: it now covers 328.96 ha (previously 177.27 ha) in Savski venac, Novi Beograd and Čukarica, including the former NIS reservoirs and the Topčider river corridor. On 23 December 2025 the Government decided to amend it again over about 39.2 ha, including the area between Radnička Street, the Old Sugar Refinery, the Hippodrome and the Radnička interchange (urban unit VIII); the draft was due within 12 months. As of May 2025 the Hippodrome itself was not included; N1 then wrote that the two are to become neighbours.",
+      "asOf": "2025-12-23",
       "checked": "2026-12-02",
       "current": true,
       "status": "confirmed",
       "sources": [
         "n1-2025-05-28-kule",
-        "bonitet-2024-04-12-bnv-sirenje"
+        "bonitet-2024-04-12-bnv-sirenje",
+        "forbes-2025-10-08-bnv-uredba",
+        "n1-2025-12-23-bnv-izmene",
+        "nedeljnik-2025-12-23-bnv-39ha"
       ],
       "basis": "cited",
-      "note": "Checked 2026-12-02. The N1 2026 article does not mention Jugopetrol or the Hippodrome and was dropped from this claim. “Expected to be surrounded” was replaced by N1's “neighbours”. A Politika search result (not opened) dates BW's acquisition of the Jugopetrol site to a 2018 swap with NIS."
+      "note": "Checked 2026-12-02. The N1 2026 article does not mention Jugopetrol or the Hippodrome and was dropped from this claim. “Expected to be surrounded” was replaced by N1's “neighbours”. A Politika search result (not opened) dates BW's acquisition of the Jugopetrol site to a 2018 swap with NIS. Re-checked 2026-12-02: Forbes Srbija (8 October 2025) gives the adopted area as 328.96 ha, an increase of about 150 ha, so Bonitet's “dodatnih 327 hektara” was apparently the total, not the increase. The draft put on public review in August 2026 (N1, 16 August 2026, source n1-2026-bnv-plan) raises the area to 347.22 ha and centres on urban unit X on the left bank; none of the opened reports says whether it changes urban unit VIII by the Hippodrome."
     },
     {
       "key": "planning.towerRenders",
@@ -337,7 +342,8 @@
       "sources": [
         "n1-2025-05-28-kule"
       ],
-      "basis": "cited"
+      "basis": "cited",
+      "note": "Searched 2026-12-02 for newer evidence (queries: “CGI Kite hipodrom kule render Beograd”, “hipodrom kule Most na Adi plan 2026”, “Jugopetrol Čukarica Beograd na vodi plan hipodrom 2026”); none found. The renders are covered only by N1 and Nova.rs of 27–28 May 2025; no report on a client, application or plan for them was found."
     },
     {
       "key": "planning.pgr2026",
@@ -367,7 +373,7 @@
         "wiki-en-belgrade-hippodrome"
       ],
       "basis": "cited",
-      "note": "Ekspres (3 June 2019): “Tribina, izgorela pre 19 godina i dalje nije rekonstruisana”. Espreso (29 December 2017): 100,000 dinars in the budget for the grandstand, “nowhere near enough”; photo caption “Raspada se krov”. Fire date and extent (bleachers, roof, umpire's tower) from English Wikipedia, citing Politika (2013). No report newer than 2019 on the grandstand's physical state was found. The old text said “not rebuilt by 2018–2021” without a source."
+      "note": "Ekspres (3 June 2019): “Tribina, izgorela pre 19 godina i dalje nije rekonstruisana”. Espreso (29 December 2017): 100,000 dinars in the budget for the grandstand, “nowhere near enough”; photo caption “Raspada se krov”. Fire date and extent (bleachers, roof, umpire's tower) from English Wikipedia, citing Politika (2013). No report newer than 2019 on the grandstand's physical state was found. The old text said “not rebuilt by 2018–2021” without a source. Searched 2026-12-02 for newer evidence (queries: “Hipodrom Beograd tribina rekonstrukcija 2025”, “Хиподром Београд трибина реконструкција 2026”, “Beogradski hipodrom 2026 preseljenje”); none found. An RTS report found on the way (8 May 2021) mentions only a renovated jockey weighing room, and an eKapija headline on grandstand renovation before the 97th season is older and was not opened."
     },
     {
       "key": "condition.stables",
@@ -381,7 +387,7 @@
         "vreme-2007-03-22-grad-konja"
       ],
       "basis": "cited",
-      "note": "Checked 2026-12-02. Vreme: “većina štala je u jadnom stanju … mada ima i novih, izgrađenih tokom devedesetih, u ‘ima-se-može-se’ stilu”."
+      "note": "Checked 2026-12-02. Vreme: “većina štala je u jadnom stanju … mada ima i novih, izgrađenih tokom devedesetih, u ‘ima-se-može-se’ stilu”. Searched 2026-12-02 for newer evidence (queries: “Beogradski hipodrom štale stanje konji 2026”); none found. RTS (8 May 2021, older than the window) quotes a judge saying the horses are well housed but lack riding space."
     },
     {
       "key": "dimensions.area",
@@ -498,20 +504,22 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.",
+      "text": "No court case concerning the Hippodrome is known. The relocation talk of 2017 met a petition and protests. Relocation appears only in the GUP 2041 draft of 2022, which had still not been adopted in February 2026, and in May 2025 towers were proposed on neighbouring land with an unknown client. In December 2025 the Government began amending the Belgrade Waterfront plan for the neighbouring Radnička / Jugopetrol area after a request to increase housing capacity there.",
       "value": {
         "level": "dormant"
       },
-      "asOf": "2025-05-28",
+      "asOf": "2026-02-02",
       "checked": "2026-12-02",
       "status": "inferred",
       "sources": [
         "peticije-2017-spasimo-hipodrom",
         "politika-2018-protest",
-        "n1-2025-05-28-kule"
+        "n1-2025-05-28-kule",
+        "ministarstvoprostora-2026-02-02-pgr-vodic",
+        "n1-2025-12-23-bnv-izmene"
       ],
       "basis": "matched",
-      "note": "The level is our reading of the sources, not a statement by any source."
+      "note": "The level is our reading of the sources, not a statement by any source. Re-checked 2026-12-02 (queries: “hipodrom Beograd izmeštanje Ovča 2025”, “Beogradski hipodrom 2026 preseljenje”): no new protest, petition or court case about the Hippodrome was found; the 2026 racing season ran at the present site."
     },
     {
       "key": "dispute.relocation2017",
@@ -1877,6 +1885,46 @@
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
+    },
+    {
+      "id": "ministarstvoprostora-2026-02-02-pgr-vodic",
+      "title": "Kratak vodič kroz izmene plana generalne regulacije Beograda",
+      "publisher": "Ministarstvo prostora",
+      "url": "https://ministarstvoprostora.org/wp-content/uploads/2026/02/izmene-plana-generalne-regulacije-Beograda.pdf",
+      "published": "2026-02-02",
+      "kind": "ngo",
+      "lang": "sr",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "n1-2025-12-23-bnv-izmene",
+      "title": "Tek što je usvojen, plan za proširenje Beograda na vodi se već menja",
+      "publisher": "N1",
+      "url": "https://n1info.rs/biznis/beograd-na-vodi-sirenje-izmene-plana/",
+      "published": "2025-12-23",
+      "kind": "press",
+      "lang": "sr",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "nedeljnik-2025-12-23-bnv-39ha",
+      "title": "Još 39 hektara za Beograd na vodi: Stigao do Mosta na Adi i Hipodroma",
+      "publisher": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/jos-39-hektara-za-beograd-na-vodi-stigao-do-mosta-na-adi-i-hipodroma/",
+      "published": "2025-12-23",
+      "kind": "press",
+      "lang": "sr",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "forbes-2025-10-08-bnv-uredba",
+      "title": "Gotovo je, Beograd na vodi sada i zvanično može da se širi na Sajam, Novi Beograd, Terazije…",
+      "publisher": "Forbes Srbija (N1)",
+      "url": "https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/",
+      "published": "2025-10-08",
+      "kind": "press",
+      "lang": "sr",
+      "accessed": "2026-12-02"
     }
   ],
   "provenance": {

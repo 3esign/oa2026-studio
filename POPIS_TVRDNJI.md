@@ -9,11 +9,11 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 | Lokacija | Tvrdnji | Potvrđeno | Sporno | Izvedeno | Neprovereno | Nedostaje | Zastarelo | Izvor pripisan po temi | Događaja | Izvora |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 0 | 37 | 52 |
-| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 0 | 26 | 56 |
-| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 7 | 0 | 34 | 53 |
-| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 0 | 30 | 49 |
-| Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 5 | 0 | 35 | 32 |
-| **Ukupno** | **202** | **153** | **4** | **26** | **6** | **13** | **22** | **0** | **162** | **241** |
+| Hala 1 Beogradskog sajma | 40 | 31 | 1 | 5 | 0 | 3 | 3 | 0 | 26 | 61 |
+| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 3 | 0 | 34 | 57 |
+| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 3 | 0 | 30 | 55 |
+| Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 3 | 0 | 35 | 32 |
+| **Ukupno** | **202** | **154** | **4** | **25** | **6** | **13** | **12** | **0** | **162** | **255** |
 
 - **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.
 - **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.
@@ -106,7 +106,6 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 ### Hala 1 Beogradskog sajma
 
-- **Fate of the other halls** (`planning.otherHalls`): Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.
 - **Ground** (`condition.ground`): The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.
 - **Land of the fairground** (`dimensions.fairground`): The Fair and Hall 1 occupy about 16–24 ha of riverbank land.
 - **Glazing and volume** (`fabric.glazingVolume`): Single glazing from the 1950s and an enclosed volume of roughly 200,000 m³.
@@ -117,7 +116,7 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 - **Plan in force** (`planning.status`): The General Urban Plan of 2016 is still in force according to Beoland, and the draft General Urban Plan 2041 has not been adopted. No draft on public review was found up to December 2026. Relocation is a planning intention, not a decision.
 - **Grandstand structure** (`fabric.grandstandStructure`): Judging by the period and type, the grandstand is probably reinforced concrete, with steel or timber in the roof. Neither the structure nor the designer is confirmed.
-- **Dispute** (`dispute.status`): No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.
+- **Dispute** (`dispute.status`): No court case concerning the Hippodrome is known. The relocation talk of 2017 met a petition and protests. Relocation appears only in the GUP 2041 draft of 2022, which had still not been adopted in February 2026, and in May 2025 towers were proposed on neighbouring land with an unknown client. In December 2025 the Government began amending the Belgrade Waterfront plan for the neighbouring Radnička / Jugopetrol area after a request to increase housing capacity there.
 - **Surroundings** (`context.surroundings`): To the west are Radnička street and the inner ring road towards the Ada Bridge and Ada Ciganlija. To the north are the former Jugopetrol depot (Belgrade Waterfront), the Old Sugar Refinery (sold in 2024 to Vrenje d.o.o.) and the Belgrade Fair. To the south and east are Topčider park and railway station and the Topčiderska river, with the Sava embankment beyond.
 - **EXPO 2027** (`context.expo2027`): EXPO 2027 takes place in Surčin (15 May–15 August 2027). No direct link to the Hippodrome was found; the link is indirect, through faster growth of Belgrade Waterfront and the Fair.
 - **Terrain and ecology** (`context.landscape`): The site lies on the flat alluvial floor of the Sava and Topčiderska valleys near the embankment; flooding and high groundwater are likely factors. Its 24 ha of permeable ground and trees act as a cool island and a link in the corridor Ada – Sava embankment – Topčider – Košutnjak.
@@ -141,27 +140,19 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 ### Hala 1 Beogradskog sajma
 
-- **Fate of the other halls** (`planning.otherHalls`), dokaz iz 2025-05: Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.
 - **Condition** (`condition.overall`), dokaz iz 2023-09-13: The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 1 (dangerous) to 6 (good), “less damaged”: damaged concrete cover down to the cables and reinforcement, inadequate fire resistance of the whole ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a main column footing, and radial cracks through the full depth of the ground-floor slab. Of the main V-columns, settlement has stabilised at seven and still grows at one; five have settled no more than 25 mm, one tends to stop at about 50 mm, and one, at 83 mm, shows no sign of stopping.
 - **Condition of Halls 2 and 3** (`condition.hallsTwoThree`), dokaz iz 2023-09-13: In the same IMS assessment of 2023, Hall 2 was rated 4 of 6, with damage of minor extent; Hall 3 was rated 3 of 6, with radial cracks about 1 mm wide on the underside of the circular ring slabs, between the middle and outer beams.
 - **Ground** (`condition.ground`), dokaz iz 2023-09-13: The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.
-- **Belgrade and its opera** (`context.operaHouse`), dokaz iz 2024-02-14: Belgrade has never built a purpose-built opera house, which has been discussed since 1940, nor a concert hall; the Belgrade Philharmonic has had no adequate hall in its hundred years.
 
 ### Beogradski hipodrom
 
-- **Relocation to Ovča in the draft GUP 2041** (`planning.gup2041`), dokaz iz 2022-06: The draft General Urban Plan 2041, put on early public review in June 2022, includes a “Hipodrom Ovča”; according to Nova.rs the Belgrade Hippodrome is to move from its present site to Ovča by 2041, the plan giving no details of the new facility.
-- **Rules of the Topčider ensemble** (`planning.topciderRules`), dokaz iz 2025-05-28: According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.
-- **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2025-05-28: Belgrade Waterfront bought the former Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, at a public auction in 2021 for €27 million. A decision amending its spatial plan, published in April 2024, widened the area by about 327 ha, including the Belgrade Fair and plots in Čukarica up to the Hippodrome. The Hippodrome itself is not included; N1 (2025) writes that the two are to become neighbours.
 - **Tower renders, 2025** (`planning.towerRenders`), dokaz iz 2025-05-28: In May 2025 the visualisation studio CGI Kite published renders of four towers beside the approaches to the Ada Bridge, in two versions: the racecourse kept at its present size, or reduced by about 50%. The client is not known, and the plots belong to the City. N1 judges such towers hard to realise under the current Topčider rules.
 - **Condition** (`condition.overall`), dokaz iz 2019-06-03: The main grandstand, whose seating and roof burned in the fire of 30 October 1999, had still not been reconstructed in June 2019. The operator's website (live in 2026, undated) still lists the reconstruction of the central grandstand as a priority and says the two auxiliary stands put up after the fire have been decommissioned. The state in December 2026 has to be checked on site.
 - **Condition of the stables** (`condition.stables`), dokaz iz 2007-03-22: In 2007 most stables were in a wretched state; some newer ones had been put up in the 1990s in an ad hoc style, and the deputy mayor doubted they had permits. No newer survey was found.
-- **Dispute** (`dispute.status`), dokaz iz 2025-05-28: No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.
 
 ### Stara šećerana
 
-- **Owner** (`ownership.owner`), dokaz iz 2024-07-24: Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million). On 24 July 2024, after the State had not used its right of pre-emption, the Agency announced that the conditions were met to declare Vrenje the buyer.
 - **Plan in force** (`planning.status`), dokaz iz 2024-06-26: The detailed regulation plan of 2016 assigns the complex to culture (museums, exhibition spaces, theatres, cinemas, libraries). It bars housing and industry and allows at most 20% commercial use. Any intervention needs conditions and consent from the city's heritage institute; demolition is not permitted, only adaptation.
-- **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2024-08-23: A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.
 - **Condition** (`condition.overall`), dokaz iz 2022-08-04: In August 2022 the roof structure of the central hall was collapsing, the silos were rusted, a liquid resembling heavy fuel oil was leaking from barrels, there were traces of sulphur on tanks and a warning about leaking phosphoric acid. No newer survey was found.
 - **Ground contamination** (`condition.contamination`), dokaz iz 2022-08-04: Contamination of the ground is likely, given the leaks reported in 2022. No soil survey was found.
 
@@ -170,8 +161,6 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 - **Protection** (`protection.status`), dokaz iz 2019: The City heritage institute's temporary protection existed by 2009 and was extended in May 2018 for three more years, the legal maximum, so it lapsed around May 2021. A procedure to declare a cultural monument was started. No government act declaring the site a cultural property was found.
 - **Five-metre distance** (`protection.distanceRule`), dokaz iz 2017-11-18: In November 2017 the Ministry of Labour, Veteran and Social Affairs said that the investor must preserve the existing camp buildings and the memorial park with the plaque, and that the building line of any new building should be planned at least five metres from them. New buildings were allowed on the rest of the site.
 - **Which plot each shed stands on** (`ownership.buildingsSplit`), dokaz iz 2019-01-30: In January 2019 one of the two surviving camp buildings, with the wall, stood on the parcel bought by Delta (“on the edge of our parcel”, Delta told Politika). The other stood on a different parcel, on the route of the planned inner ring road. English Wikipedia says that parcel is owned by the City; the Politika articles opened do not name its owner.
-- **Plan in force** (`planning.status`), dokaz iz 2024-01-19: In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.
-- **Where the plaque is** (`fabric.plaqueLocation`), dokaz iz 2005/2019-05-02: The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings.
 
 ## Presedani bez proverenog izvora
 
@@ -199,3 +188,4 @@ Potvrđenih presedana: 9 od 39.
 ## Izvori koje deli više lokacija
 
 - [CRTA: Konačni rezultati parlamentarnih izbora 2026](https://crta.plus/sr/updates/konacni-rezultati-parlamentarnih-izbora-2026/): generalstab, hala-1
+- [Forbes Srbija (N1): Gotovo je, Beograd na vodi sada i zvanično može da se širi na Sajam, Novi Beograd, Terazije…](https://forbes.n1info.rs/biznis/propisi/gotovo-je-beograd-na-vodi-sada-i-zvanicno-moze-da-se-siri-na-sajam-novi-beograd-terazije/): hipodrom, stara-secerana
