@@ -28,17 +28,21 @@
     {
       "key": "identity.address",
       "label": "Address",
-      "text": "Paštrovićeva 2, Careva ćuprija, Čukarica.",
+      "text": "Paštrovićeva 2, 11000 Belgrade (Careva ćuprija, Čukarica).",
       "asOf": "2026-12",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Given in the title of the research note, without a marker or a source."
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-istorijat",
+        "hipodrom-tekuca-sezona"
+      ],
+      "basis": "cited",
+      "note": "Both operator pages give “Paštrovićeva 2, 11000 Beograd”. The neighbourhood and municipality (Careva ćuprija, Čukarica) are not stated on those pages; they follow location.municipality."
     },
     {
       "key": "origin.built",
       "label": "Opened",
-      "text": "The Hippodrome opened in 1914, and the First World War interrupted racing almost at once. Sources differ on the date: 27 May 1914 or Vidovdan, 28 June 1914, the day of the Sarajevo assassination. Most sources give Vidovdan.",
+      "text": "The Hippodrome opened in 1914, and the First World War interrupted racing almost at once. Sources differ on the first race day: Vidovdan, 28 June 1914, the day of the Sarajevo assassination, or 27 May 1914, which one source specifies as Old Style (9 June New Style).",
       "value": {
         "from": "1914",
         "to": "1914"
@@ -49,15 +53,21 @@
       "sources": [],
       "variants": [
         {
-          "text": "Opened on 28 June 1914 (Vidovdan), according to most sources.",
-          "sources": []
+          "text": "First race on Vidovdan 1914, the day of the Sarajevo assassination (28 June New Style). Telegraf (2017) and English Wikipedia (citing Politika, 26 June 2014).",
+          "sources": [
+            "telegraf-2017-09-21-najstariji",
+            "wiki-en-belgrade-hippodrome"
+          ]
         },
         {
-          "text": "Opened on 27 May 1914, according to at least one source.",
-          "sources": []
+          "text": "Opened on 27 May 1914; the MPN Magazin text (2023) says this is Old Style, i.e. 9 June New Style.",
+          "sources": [
+            "beogradskevesti-hipodrom",
+            "mpn-2023-02-04-mara-resavkinja"
+          ]
         }
       ],
-      "note": "The research note does not say which source gives which date. Both inputs say the Hippodrome opened “in June 1914”, which does not fit the 27 May variant."
+      "note": "Checked 2026-12-02. Neither variant cites a primary source. The two dates cannot be the same day in different calendars: Vidovdan 1914 is 15 June Old Style / 28 June New Style, while 27 May Old Style is 9 June New Style; both fall in June New Style, which explains the inputs' “June 1914”. Danas (2018) and Republika (2025) give only the year 1914. A search snippet of Politika (2017) also gives Vidovdan, and a cukaricavesti.rs snippet gives 27 May, but both pages returned 403/404. The probable settling source, Politika's “Galop u susret Velikom ratu” (N. Belić, 26 June 2014, politika.rs/sr/clanak/297465), returned 403; Politika's 1914 issues were not searched."
     },
     {
       "key": "origin.authors",
@@ -117,7 +127,7 @@
     {
       "key": "protection.grandstand",
       "label": "Protection of the grandstand itself",
-      "text": "Vreme describes the grandstand as a “protected cultural monument”. No protection act for the grandstand alone, separate from the Topčider ensemble, was found.",
+      "text": "Vreme (2007) writes that the grandstand “uživa status spomenika kulture” (enjoys the status of a cultural monument). No protection act for the grandstand alone, separate from the Topčider ensemble, was found.",
       "attributedTo": "Vreme",
       "asOf": "2007-03-22",
       "checked": "2026-12-02",
@@ -126,7 +136,7 @@
         "vreme-2007-03-22-grad-konja"
       ],
       "basis": "cited",
-      "note": "The note names Vreme without a date; the only Vreme text in its source list is the one of 2007. Confirmed is only that the grandstand is named among the ensemble's protected features."
+      "note": "Re-checked 2026-12-02: the Vreme wording is confirmed (it says “status of a cultural monument”, not “protected”), but no source for a separate act was found. Searched: Serbian queries on “spomenik kulture” + tribina/Kraljeva tribina; kultura.rs/objekat/2121 (connection refused); beogradskonasledje.rs Topčider entries (redirect to the homepage). A search snippet of the city institute's Topčider entry lists only “sportski objekti: hipodrom, strelište, sportski objekti nekadašnjeg DIF-a”; the blog source lists “Hipodrom sa starom tribinom”. So the grandstand is named within the ensemble, not separately protected as far as found."
     },
     {
       "key": "ownership.owner",
@@ -324,12 +334,18 @@
     {
       "key": "condition.overall",
       "label": "Condition",
-      "text": "The grandstand roof, burned in the fire of 30 October 1999, had not been rebuilt by 2018–2021. No confirmation of the state in 2026 was found; it has to be checked on site.",
-      "asOf": "2018/2021",
+      "text": "The main grandstand, whose seating and roof burned in the fire of 30 October 1999, had still not been reconstructed in June 2019. The operator's website (live in 2026, undated) still lists the reconstruction of the central grandstand as a priority and says the two auxiliary stands put up after the fire have been decommissioned. The state in December 2026 has to be checked on site.",
+      "asOf": "2019-06-03",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified in the research note, but the source was not recorded. The guide text (hipodrom.js) says “sources up to 2021”."
+      "status": "confirmed",
+      "sources": [
+        "ekspres-2019-06-03-bg-vs-zg",
+        "espreso-2017-12-29-kultno-mesto",
+        "hipodrom-danas",
+        "wiki-en-belgrade-hippodrome"
+      ],
+      "basis": "cited",
+      "note": "Ekspres (3 June 2019): “Tribina, izgorela pre 19 godina i dalje nije rekonstruisana”. Espreso (29 December 2017): 100,000 dinars in the budget for the grandstand, “nowhere near enough”; photo caption “Raspada se krov”. Fire date and extent (bleachers, roof, umpire's tower) from English Wikipedia, citing Politika (2013). No report newer than 2019 on the grandstand's physical state was found. The old text said “not rebuilt by 2018–2021” without a source."
     },
     {
       "key": "condition.stables",
@@ -348,31 +364,20 @@
     {
       "key": "dimensions.area",
       "label": "Area",
-      "text": "About 24 ha of city land (tracks and stables) is the figure most often given; other sources give 23, 26 or 27.4 ha.",
+      "text": "24 ha, covering the racecourse and the stable complex, according to the operator JP “Hipodrom Beograd”; Vreme (2007) and the 2017 petition give the same figure.",
       "value": {
         "ha": 24
       },
-      "asOf": "2017/2026",
+      "asOf": "2026-12",
       "checked": "2026-12-02",
-      "status": "disputed",
-      "sources": [],
-      "variants": [
-        {
-          "text": "About 24 ha, the figure most often given.",
-          "sources": []
-        },
-        {
-          "text": "27.4 ha: the racecourse area kept in the winning scheme of the 2017 competition, within a 55 ha competition area.",
-          "sources": [
-            "n1-2017-konkurs"
-          ]
-        },
-        {
-          "text": "23 ha and 26 ha in other sources.",
-          "sources": []
-        }
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-resursi",
+        "vreme-2007-03-22-grad-konja",
+        "peticije-2017-spasimo-hipodrom"
       ],
-      "note": "The research note does not say which sources give 24, 23 or 26 ha."
+      "basis": "cited",
+      "note": "Was disputed (24 / 23 / 26 / 27.4 ha). Settled by the operator's own “Resursi” page (“Na površini koja obuhvata 24 hektara”). The other figures, now sourced: about 23 ha (Ekspres, 3 June 2019); 26 ha (Republika, 25 May 2025); 27.4 ha is a planned figure, the racecourse area kept in the winning scheme of the 2017 competition within a 55 ha area (N1 2017), not the present area. Kurir (13 November 2022) gives the stable compound alone as “about ten hectares”."
     },
     {
       "key": "dimensions.tracks",
@@ -431,17 +436,22 @@
       "checked": "2026-12-02",
       "status": "unverified",
       "sources": [],
-      "note": "Stated only in the workshop section of the research note, without a marker or a source."
+      "note": "Checked 2026-12-02. English Wikipedia says “Last major renovation occurred in the 1980s” of the Hippodrome as a whole, not of the grandstand, without its own citation. The operator's “Hipodrom danas” page dates only the present trotting track to the 1980s. No source naming a renovation of the grandstand was found (searched: tribina rekonstrukcija/renoviranje, Politika and operator pages)."
     },
     {
       "key": "fabric.stablesAndGround",
       "label": "Stables and ground",
-      "text": "The stables are of timber and masonry. The ground is a sand track, a stone-dust track and a turf infield (pelouse).",
+      "text": "The gallop racing and work tracks are sand, and the trotting tracks are surfaced with white stone grit (rizla), relaid in 2008. The stable complex has 72 stalls inside stables and 35 outdoor boxes; most stables were in poor condition in 2007, with some newer ones built in the 1990s.",
       "asOf": "2026-12",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "From the workshop section of the research note, without a marker or a source. The track surfaces are confirmed under dimensions.tracks."
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-resursi",
+        "hipodrom-danas",
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "cited",
+      "note": "The old text said the stables are “of timber and masonry” and that there is a turf infield (pelouse). Neither was found in the operator pages, Vreme (2007), Kurir (2022) or a search on štale drvene/zidane, peluza, travnati teren; the operator speaks only of green and park areas. Both remain unconfirmed."
     },
     {
       "key": "dispute.status",
@@ -481,18 +491,19 @@
     {
       "key": "access.public",
       "label": "Public access",
-      "text": "The park is open daily. There is no racing in December; the season runs from April to October. Access to the tracks, stables and grandstand has to be arranged with JP “Hipodrom Beograd”.",
+      "text": "The operator presents the park as a place to visit all year round, and entry to the Hippodrome and to race days is free. The racing season runs from April to October, so there are no races in December; the 2027 season is announced as “coming soon”. Opening hours are not published.",
       "value": {
         "level": "open"
       },
       "asOf": "2026-12",
       "checked": "2026-12-02",
-      "status": "unverified",
+      "status": "confirmed",
       "sources": [
-        "hipodrom-park"
+        "hipodrom-park",
+        "hipodrom-tekuca-sezona"
       ],
-      "basis": "matched",
-      "note": "The level applies to the park. The gate regime in December is not confirmed. Contact for visits: JP “Hipodrom Beograd”, +381 11 3571 851, info@hipodrombeograd.rs (marked as verified in the research note, but the source was not recorded)."
+      "basis": "cited",
+      "note": "The old text said the park is “open daily” and that access to the tracks, stables and grandstand “has to be arranged” with the operator; neither is stated on the operator pages (they say “all year round” and that schools and kindergartens come “almost every day”). The gate regime and hours in December remain unconfirmed. Contact on the operator pages: +381 11 3571 851, info@hipodrombeograd.rs."
     },
     {
       "key": "memory.interwar",
@@ -525,12 +536,19 @@
       "key": "memory.users",
       "label": "Who uses the site, and what they have lived through",
       "current": true,
-      "text": "Users include grooms and a trainer's family who live beside the stables, jockeys, horse owners, recreational riders, children in hippotherapy, kindergartens, dog walkers, restaurant guests and old racegoers. They have lived through a year without races (2017), bankruptcy, the cutting off of electricity and water (2007), the fire and announcements of removal; a petition “Spasimo konje sa Hipodroma” (Save the Hippodrome's horses) also existed.",
-      "asOf": "2026-12",
+      "text": "Users include horse owners, trainers and jockeys, riding-school members, people in hippotherapy and riding for persons with disabilities, schools and kindergartens, and restaurant guests. The site has lived through bankruptcy, debts, the fire, cut-offs of electricity and water (around 2007, over unpaid bills), a season without races (2017) and talk of relocation.",
+      "asOf": "2022/2026-12",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "From the workshop section of the research note, without a marker or a source. The utility cut-off of 2007 and the horse-welfare petition appear nowhere else. Kindergarten and school visits are confirmed under use.park."
+      "status": "confirmed",
+      "sources": [
+        "hipodrom-danas",
+        "hipodrom-park",
+        "kurir-2022-11-13-stalski-krug",
+        "rts-2021-05-08-povratak",
+        "vreme-2007-03-22-grad-konja"
+      ],
+      "basis": "cited",
+      "note": "Rewritten. Not found and dropped from the text: grooms and a trainer's family living beside the stables, dog walkers, old racegoers (searched in Serbian; Kurir 2022 and RTS 2021 name owners, trainers and a riding school but no residents). The old text named a horse-welfare petition “Spasimo konje sa Hipodroma”: the only trace is a petface.net appeal titled “APEL: Spasimo konje sa beogradskog Hipodroma!” (seen only as a search result; the page returned 404), which according to that snippet promoted the petition “Spasimo Beogradski Hipodrom” (see dispute.relocation2017), so it was probably not a separate petition. Vreme (2007): “isključena nam je voda, jer računi nisu plaćeni” and “Nemamo struju”."
     },
     {
       "key": "context.surroundings",
@@ -569,12 +587,16 @@
       "key": "context.social",
       "label": "Social change around the site",
       "current": true,
-      "text": "Stari Senjak, Careva ćuprija and Čukarica are turning into a zone of luxury building. Interest in racing and betting is declining, and Lutrija Srbije holds a monopoly on games of chance.",
-      "asOf": "2026-12",
+      "text": "The popularity of horse racing and attendance at the Hippodrome have declined, according to Danas (2018). Državna lutrija Srbije has the exclusive right only to classical games of chance (lotteries, lotto and the like); betting, including on horse races, is a separate “special” game run by licensed companies, and betting on horse-race results is tied to a hippodrome.",
+      "asOf": "2018-02-25/2026-12",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified in the research note, but the source was not recorded. The note also flags the information as old ([S])."
+      "status": "confirmed",
+      "sources": [
+        "danas-2018-02-25-istorija",
+        "paragraf-zakon-igre-na-srecu"
+      ],
+      "basis": "cited",
+      "note": "Corrected. The old text said that Lutrija Srbije “holds a monopoly on games of chance”; the Law on Games of Chance (Sl. glasnik RS 18/2020, 94/2024) limits that right to classical games (art. 17) and treats betting as a special game under licence (arts. 9, 15, 77; art. 77(3) on horse-race betting). The old text also said that Stari Senjak, Careva ćuprija and Čukarica are “turning into a zone of luxury building”: not confirmed; a search found only a planned 52 m residential complex by the Senjak market (nekretnine.rs, seen as a search result) and the tower renders under planning.towerRenders. A decline in betting specifically was not found."
     },
     {
       "key": "context.landscape",
@@ -595,7 +617,7 @@
       "checked": "2026-12-02",
       "status": "unverified",
       "sources": [],
-      "note": "Marked [P/I] in the research note, but the source was not recorded."
+      "note": "Marked [P/I] in the research note, but the source was not recorded. Checked 2026-12-02: Serbian searches (Jugopetrol / Radnička / Careva ćuprija + zagađeno zemljište, kontaminacija, remedijacija, sanacija) found the site's history as Shell/Jugopetrol/NIS fuel tanks and its planning (2017 competition, Belgrade Waterfront plan amendments), but no source on soil contamination or a remediation requirement."
     }
   ],
   "timeline": [
@@ -655,11 +677,17 @@
     },
     {
       "date": "1914",
-      "dateText": "27 May or 28 June 1914",
-      "text": "The Hippodrome opens. Sources differ on the date: 27 May or Vidovdan, 28 June; most give Vidovdan. The First World War interrupts racing almost at once.",
+      "dateText": "27 May (Old Style) or 28 June 1914",
+      "text": "The Hippodrome opens. Sources differ on the first race day: Vidovdan, 28 June, or 27 May Old Style (9 June New Style). The First World War interrupts racing almost at once.",
       "kind": "construction",
       "status": "disputed",
-      "sources": []
+      "sources": [
+        "telegraf-2017-09-21-najstariji",
+        "wiki-en-belgrade-hippodrome",
+        "beogradskevesti-hipodrom",
+        "mpn-2023-02-04-mara-resavkinja"
+      ],
+      "basis": "cited"
     },
     {
       "date": "1920-11-15",
@@ -767,10 +795,15 @@
     },
     {
       "date": "1999-10-30",
-      "text": "A fire destroys a large part of the grandstand, its roof and the judges' tower. The roof is not rebuilt.",
+      "text": "A fire destroys a large part of the grandstand, its roof and the judges' tower. The grandstand is still not reconstructed in 2019.",
       "kind": "damage",
-      "status": "unverified",
-      "sources": [],
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-belgrade-hippodrome",
+        "vreme-2007-03-22-grad-konja",
+        "ekspres-2019-06-03-bg-vs-zg"
+      ],
+      "basis": "cited",
       "dateText": "30 October 1999"
     },
     {
@@ -1231,12 +1264,6 @@
       ]
     },
     {
-      "text": "Which area figure (23, 24, 26 or 27.4 ha) describes the present racecourse.",
-      "keys": [
-        "dimensions.area"
-      ]
-    },
-    {
       "text": "What regulates the land since the 30-year contract of 1988 expired in 2018.",
       "keys": [
         "ownership.history",
@@ -1458,6 +1485,116 @@
       "published": "2026-02",
       "accessed": "2026-12-02",
       "kind": "other",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-tekuca-sezona",
+      "title": "Tekuća sezona",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/tekuca-sezona",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-danas",
+      "title": "Hipodrom danas",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/o-nama/hipodrom-danas",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "hipodrom-resursi",
+      "title": "Resursi",
+      "publisher": "JP Hipodrom Beograd",
+      "url": "https://www.hipodrombeograd.rs/o-nama/resursi",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "institution",
+      "lang": "sr"
+    },
+    {
+      "id": "telegraf-2017-09-21-najstariji",
+      "title": "Da li znate koji je najstariji sportski objekat u Beogradu? (FOTO)",
+      "publisher": "Telegraf",
+      "url": "https://www.telegraf.rs/vesti/beograd/2897586-da-li-znate-koji-je-najstariji-sportski-objekat-u-beogradu-foto",
+      "published": "2017-09-21",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "beogradskevesti-hipodrom",
+      "title": "Hipodrom u Beogradu",
+      "publisher": "Beogradske vesti (beogradskevesti.info)",
+      "url": "https://beogradskevesti.info/hipodrom-u-beogradu/",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "mpn-2023-02-04-mara-resavkinja",
+      "title": "Mara Resavkinja (Miodrag Milovanović)",
+      "publisher": "MPN Magazin (Substack)",
+      "url": "https://milanpecanikolic.substack.com/p/mara-resavkinja",
+      "published": "2023-02-04",
+      "accessed": "2026-12-02",
+      "kind": "other",
+      "lang": "sr"
+    },
+    {
+      "id": "ekspres-2019-06-03-bg-vs-zg",
+      "title": "BG vs ZG: Mi imamo hipodrom, gde je vama?",
+      "publisher": "Ekspres",
+      "url": "https://www.ekspres.net/vesti/bg-vs-zg-mi-imamo-hipodrom-gde-je-vama",
+      "published": "2019-06-03",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "espreso-2017-12-29-kultno-mesto",
+      "title": "Da li se gasi jedno od kultnih mesta u Beogradu? Ove slike i podaci svedoče o tome, nadležni ćute! (FOTO)",
+      "publisher": "Espreso",
+      "url": "https://www.espreso.co.rs/vesti/beograd/211411/da-li-se-gasi-jedno-od-kultnih-mesta-u-beogradu-ove-slike-i-podaci-svedoce-o-tome-nadlezni-cute-foto",
+      "published": "2017-12-29",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rts-2021-05-08-povratak",
+      "title": "Povratak sa ruba provalije",
+      "publisher": "RTS",
+      "url": "https://www.rts.rs/page/stories/sr/story/125/drustvo/4364518/hipodrom-beograd-nova-sezona.html",
+      "published": "2021-05-08",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "kurir-2022-11-13-stalski-krug",
+      "title": "Štalski krug – crna rupa beogradskog hipodroma! Prostor od desetak hektara prepušten sam sebi",
+      "publisher": "Kurir",
+      "url": "https://www.kurir.rs/sport/ostali-sportovi/4049836/stalski-krug-crna-rupa-beogradskog-hipodroma-prostor-od-desetak-hektara-prepusten-sam-sebi-vaze-pravila-divljeg-zapada",
+      "published": "2022-11-13",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "paragraf-zakon-igre-na-srecu",
+      "title": "Zakon o igrama na sreću (Sl. glasnik RS 18/2020 i 94/2024)",
+      "publisher": "Paragraf",
+      "url": "https://www.paragraf.rs/propisi/zakon_o_igrama_na_srecu.html",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
       "lang": "sr"
     },
     {

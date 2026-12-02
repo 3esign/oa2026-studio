@@ -8,12 +8,12 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 | Lokacija | Tvrdnji | Potvrđeno | Sporno | Izvedeno | Neprovereno | Nedostaje | Zastarelo | Izvor pripisan po temi | Događaja | Izvora |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Generalštab | 41 | 23 | 3 | 5 | 6 | 4 | 1 | 19 | 37 | 25 |
-| Hala 1 Beogradskog sajma | 40 | 15 | 6 | 6 | 10 | 3 | 5 | 11 | 26 | 24 |
-| Beogradski hipodrom | 42 | 23 | 2 | 6 | 9 | 2 | 7 | 18 | 34 | 26 |
-| Stara šećerana | 33 | 21 | 3 | 3 | 4 | 2 | 6 | 11 | 30 | 23 |
-| Topovske šupe | 46 | 28 | 1 | 5 | 10 | 2 | 3 | 6 | 34 | 21 |
-| **Ukupno** | **202** | **110** | **15** | **25** | **39** | **13** | **22** | **65** | **161** | **118** |
+| Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 19 | 37 | 38 |
+| Hala 1 Beogradskog sajma | 40 | 30 | 1 | 6 | 0 | 3 | 5 | 11 | 26 | 43 |
+| Beogradski hipodrom | 42 | 30 | 1 | 6 | 3 | 2 | 7 | 18 | 34 | 37 |
+| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 5 | 11 | 30 | 35 |
+| Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 5 | 6 | 35 | 29 |
+| **Ukupno** | **202** | **154** | **3** | **26** | **6** | **13** | **22** | **65** | **162** | **181** |
 
 - **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.
 - **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.
@@ -23,82 +23,24 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 ### Generalštab
 
-- **Built** (`origin.built`): Sources differ on when construction began: 1956 or 1955. Both give completion in 1965.
-  - Built 1956–1965. The research note marks this as confirmed by two or more sources, but does not record which. *(bez izvora)*
-  - Built 1955–1965, in English Wikipedia. [Wikipedia (English)](https://en.wikipedia.org/wiki/General_Staff_Building,_Belgrade)
-  - Napomena: The note treats 1956–1965 as the reliable date and the Wikipedia date as unconfirmed; the guide text says “one source gives 1955”.
-- **Part of building A demolished in 2015–17** (`dimensions.demolishedA`): Sources give different figures for the central part of building A demolished in 2015–2017.
-  - About 2,900 m². *(bez izvora)*
-  - About 5,000 m². *(bez izvora)*
-  - Napomena: The note records only the range “≈2,900–5,000 m², sources differ” and does not say which source gives which figure.
-- **Date of the termination agreement** (`dispute.contractTermination`): Sources give different dates for the signing of the termination agreement.
-  - Signed around 16–17 November 2026, according to the ministry. *(bez izvora)*
-  - 23 October 2026, the date in the document published by Nova.rs. *(bez izvora)*
-  - Napomena: The research note records both dates and cites 021.rs (checked 2 December) for the disagreement as a whole, without saying which date 021.rs carries. The Nova.rs publication and the ministry's statement are not in the source list, so neither variant has a source of its own.
+- **Date of the termination agreement** (`dispute.contractTermination`): Sources give different dates for the signing of the termination agreement: 16 November 2026, according to the minister, or 23 October 2026, according to the document published by Nova.rs.
+  - Signed on 16 November 2026: minister Aleksandra Sofronijević told Insajder that day in writing that the termination agreement “was signed today”. [Insajder, 2026-11-16](https://insajder.net/teme/sofronijevic-za-insajder-danas-potpisan-ugovor-o-raskidu-za-generalstab-ugovorne-strane-nemaju-nikakva-uzajamna-potrazivanja)
+  - Signed on 23 October 2026, according to Nova.rs, which published the text of the agreement on 26 November 2026; signed by Sofronijević and by Chad Mizel for Atlantic Incubation Partners. [Nova.rs, 2026-11-26](https://nova.rs/vesti/biznis/otkrivamo-dokument-sta-pise-u-sporazumu-o-raskidu-ugovora-sa-firmom-trampovog-zeta-o-gradnji-kula-na-mestu-generalstaba)
+  - Napomena: The old text gave the ministry's date as “around 16–17 November”; the minister's statement is of 16 November. 021.rs (26 November) describes the agreement but gives no date of signing, only that it took effect on the day of signing. No source found explains the difference: the document may carry an earlier date than the announced signing, but this is not confirmed.
 
 ### Hala 1 Beogradskog sajma
 
-- **Largest dome in the world** (`identity.largestDome`): Sources differ on how long Hall 1 was the largest dome in the world. The note also says it is still the largest prestressed concrete dome in Europe, a point it marks as uncertain.
-  - From 1957 to 1965, in the summary of the research note and in the guide text. *(bez izvora)*
-  - From 1957 to 1963, according to Wikipedia's List of largest domes. [Wikipedia (English)](https://en.wikipedia.org/wiki/List_of_largest_domes)
-  - Napomena: The guide text gives only 1957–1965 and does not mention the other figure.
-- **Start of construction** (`origin.constructionStart`): Sources differ on when construction began.
-  - 1954. *(bez izvora)*
-  - June 1955. *(bez izvora)*
-  - Napomena: The research note does not record which source gives which year.
-- **Category of protection** (`protection.category`): The category of protection of Hall 1 is not settled in the research.
-  - “Of great importance”, mentioned in a plan of 2020 whose text was illegible. *(bez izvora)*
-  - A cultural monument with protection level 3, in the Official Gazette of the City of Belgrade 36/2026. *(bez izvora)*
-  - Napomena: The note marks the first as unconfirmed and the second as uncertain. It does not say whether the two describe the same scale.
-- **Protection of Halls 2 and 3** (`protection.hallsTwoThree`): No legal act protecting Halls 2 and 3 was found. Statements differ on their status. Being kept under the 2025 decree is not the same as being protected.
-  - Halls 2 and 3 have no formal protection, according to Đ. Milić, director of RAPUS, in 2025. *(bez izvora)*
-  - A later Belgrade Waterfront announcement calls them “protected cultural property”. *(bez izvora)*
-  - Napomena: The note marks both statements as verified but does not record where they were published.
-- **Floor area** (`dimensions.area`): Published floor areas differ, depending on whether the west wing is counted.
-  - 21,280 m², of which 15,030 m² is exhibition space; the arena on the ground floor is 5,640 m². Marked as verified in the research note, but the source was not recorded. *(bez izvora)*
-  - 32,945 m² for Hall 1 together with its west wing. [Wikipedia (English)](https://en.wikipedia.org/wiki/Belgrade_Fair_%E2%80%93_Hall_1)
-  - Napomena: These are floor areas, not land. The land of the fairground is in dimensions.fairground.
-- **Span of the dome** (`dimensions.domeSpan`): Sources give three different figures for the dome, and they may not measure the same thing.
-  - A span of 109 m: Wikipedia, Structurae, ArchDaily and Domus. [Wikipedia (English)](https://en.wikipedia.org/wiki/Belgrade_Fair_%E2%80%93_Hall_1), [Structurae](https://structurae.net/en/structures/belgrade-fair-hall-1), [ArchDaily, 2024-08-29](https://www.archdaily.com/1020658/), [Domus, 2024-09-15](https://www.domusweb.it/en/sustainable-cities/gallery/2024/09/15/renovation-constructivist-pavilion-belgrade-wilkinsoneyre.html)
-  - Guinness World Records: a building diameter of 106 m, with a dome of precast reinforced-concrete ribs over a hollow prestressed ring 94 m in diameter. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/404505-largest-prestressed-concrete-dome)
-  - 120 m in part of the press (BD, e-architect, Gradnja). The research note thinks this is probably an error or an outer dimension. [Gradnja.rs, 2023-09-13](https://www.gradnja.rs/stanje-hale-beogradski-sajam-ims/)
-  - Napomena: BD and e-architect are not in the source list. The reading of 120 m as an error is the note's inference.
+- **Largest dome in the world** (`identity.largestDome`): Sources differ on how long Hall 1 was the largest dome in the world.
+  - From 1957 to 1965, according to the Wikipedia articles on Hall 1 (English and Serbian). [Wikipedia (English)](https://en.wikipedia.org/wiki/Belgrade_Fair_%E2%80%93_Hall_1), [Wikipedia (Serbian)](https://sr.wikipedia.org/sr-ec/%D0%A5%D0%B0%D0%BB%D0%B0_1_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D1%81%D0%B0%D1%98%D0%BC%D0%B0)
+  - From 1957 to 1963, according to Wikipedia’s List of largest domes, which has the Assembly Hall at Urbana (122 m) taking the record in 1963. [Wikipedia (English)](https://en.wikipedia.org/wiki/List_of_largest_domes)
+  - Napomena: No primary or scholarly source opened gives the end year. DOCOMOMO Serbia (and its 2023 memorandum) say only that Hall 1 still holds the world record as the prestressed dome with the largest span and the largest span in Europe. Searched: “najveća kupola na svetu do 1965”, list of largest domes. The list’s own chronology (Assembly Hall 1963) favours 1963.
 
 ### Beogradski hipodrom
 
-- **Opened** (`origin.built`): The Hippodrome opened in 1914, and the First World War interrupted racing almost at once. Sources differ on the date: 27 May 1914 or Vidovdan, 28 June 1914, the day of the Sarajevo assassination. Most sources give Vidovdan.
-  - Opened on 28 June 1914 (Vidovdan), according to most sources. *(bez izvora)*
-  - Opened on 27 May 1914, according to at least one source. *(bez izvora)*
-  - Napomena: The research note does not say which source gives which date. Both inputs say the Hippodrome opened “in June 1914”, which does not fit the 27 May variant.
-- **Area** (`dimensions.area`): About 24 ha of city land (tracks and stables) is the figure most often given; other sources give 23, 26 or 27.4 ha.
-  - About 24 ha, the figure most often given. *(bez izvora)*
-  - 27.4 ha: the racecourse area kept in the winning scheme of the 2017 competition, within a 55 ha competition area. [N1, 2017](https://n1info.rs/biznis/a248857-Urbanisticko-arhitektonski-konkurs-za-podrucje-oko-Hipodroma/)
-  - 23 ha and 26 ha in other sources. *(bez izvora)*
-  - Napomena: The research note does not say which sources give 24, 23 or 26 ha.
-
-### Stara šećerana
-
-- **Who owns the buyer** (`ownership.structure`): The press gives two different ownership structures for Vrenje, and the later one does not add up to 100%.
-  - Pan-alko sistem (Vlado Stanišić) two thirds, Konkord vest (Željko Drčelić) one third. [Danas, 2024-06-11](https://www.danas.rs/vesti/ekonomija/firma-sa-tri-zaposlena-kupila-staru-seceranu-ko-stoji-iza-vrenje-d-o-o-preduzeca-koje-je-kupilo-bivsu-fabriku-secera-sa-11-hektara-zemljista/)
-  - Pan-alko 50%, Konkord vest 37%, Željko Drčelić personally 17% (a total of 104%), reported by Radar together with a mortgage on Drčelić's villa for a €6.65 million loan from AIK Banka. [Radar, 2024-06-26](https://radar.nova.rs/drustvo/neizvesna-sudbina-stare-secerane/)
-  - Napomena: The research note attributes the second variant to Radar without naming the article; it is linked here to the Radar text in the source list. Treat the loan and mortgage as press reporting, not as an established fact.
-- **Area** (`dimensions.area`): Published figures differ, depending on what is counted: the protected monument, the bankruptcy estate, or the estate together with the distillery plot Vrenje already held (2.5 ha).
-  - 7.4 ha: the protected monument. [Wikipedia (English)](https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica)
-  - 11 ha: the land sold in 2024, in the headline of Danas. [Danas, 2024-06-11](https://www.danas.rs/vesti/ekonomija/firma-sa-tri-zaposlena-kupila-staru-seceranu-ko-stoji-iza-vrenje-d-o-o-preduzeca-koje-je-kupilo-bivsu-fabriku-secera-sa-11-hektara-zemljista/)
-  - 8.4 to 12 ha in other press reports; 12 ha in the City's 2022 announcement of a “space of culture”. *(bez izvora)*
-  - About 10 ha, in the first summary made for the workshop. Not confirmed by any source. *(bez izvora)*
-- **Number of buildings** (`dimensions.buildings`): Sources count different things: protected buildings, properties sold, or buildings standing.
-  - Seven protected buildings. [Wikipedia (English)](https://en.wikipedia.org/wiki/Sugar_Refinery,_%C4%8Cukarica)
-  - Eighteen properties sold in 2024, from 37 to 3,716 m². [Biznis i finansije, 2024-06](https://bif.rs/2024/06/stara-secerana-prodata-za-690-miliona-dinara-sta-sve-dobijaju-za-te-pare/)
-  - “About fifteen buildings”, in Danas in 2020. [Danas, 2020-11-25](https://www.danas.rs/kultura/secerana-postaje-veliki-kulturni-centar/)
-  - About 30 buildings, in the first summary made for the workshop. Not confirmed by any source. *(bez izvora)*
-
-### Topovske šupe
-
-- **Address** (`identity.address`): The site lies on Tabanovačka street at the Autokomanda interchange. Most sources give no. 1; the workshop brief lists no. 3.
-  - Tabanovačka 1: the address of the interwar barracks and the one on the Centre for Public History information board. [Wikipedia (English)](https://en.wikipedia.org/wiki/Autokomanda)
-  - Tabanovačka 3, in the workshop brief. Not confirmed by any source. *(bez izvora)*
-  - Napomena: The information board is cited in the research note as a physical object on site, not as a published source.
+- **Opened** (`origin.built`): The Hippodrome opened in 1914, and the First World War interrupted racing almost at once. Sources differ on the first race day: Vidovdan, 28 June 1914, the day of the Sarajevo assassination, or 27 May 1914, which one source specifies as Old Style (9 June New Style).
+  - First race on Vidovdan 1914, the day of the Sarajevo assassination (28 June New Style). Telegraf (2017) and English Wikipedia (citing Politika, 26 June 2014). [Telegraf, 2017-09-21](https://www.telegraf.rs/vesti/beograd/2897586-da-li-znate-koji-je-najstariji-sportski-objekat-u-beogradu-foto), [Wikipedia (English)](https://en.wikipedia.org/wiki/Belgrade_Hippodrome)
+  - Opened on 27 May 1914; the MPN Magazin text (2023) says this is Old Style, i.e. 9 June New Style. [Beogradske vesti (beogradskevesti.info)](https://beogradskevesti.info/hipodrom-u-beogradu/), [MPN Magazin (Substack), 2023-02-04](https://milanpecanikolic.substack.com/p/mara-resavkinja)
+  - Napomena: Checked 2026-12-02. Neither variant cites a primary source. The two dates cannot be the same day in different calendars: Vidovdan 1914 is 15 June Old Style / 28 June New Style, while 27 May Old Style is 9 June New Style; both fall in June New Style, which explains the inputs' “June 1914”. Danas (2018) and Republika (2025) give only the year 1914. A search snippet of Politika (2017) also gives Vidovdan, and a cukaricavesti.rs snippet gives 27 May, but both pages returned 403/404. The probable settling source, Politika's “Galop u susret Velikom ratu” (N. Belić, 26 June 2014, politika.rs/sr/clanak/297465), returned 403; Politika's 1914 issues were not searched.
 
 ## Nedostaje: poznate praznine
 
@@ -134,57 +76,18 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 
 ### Generalštab
 
-- **Seismic design** (`fabric.seismicCode`): Designed before the seismic code of 1981, so the buildings do not meet current seismic requirements. — Marked as verified in the research note, but the source was not recorded.
-- **Floor area** (`dimensions.floorArea`): Before 1999: building A (north) about 12,654 m², building B (south) about 36,581 m², together about 49,235 m². — Marked as verified by two or more sources in the research note, but the sources were not recorded. The guide text rounds the figures to 12,650 and 36,580 m².
-- **Structural assessment** (`condition.assessment`): The last systematic study is the IMS Institute's of 2014. Cracks, and the need to replace all slabs in part of building A, were noted in 2015–16. No comprehensive public assessment has been made since; cores, reinforcement, cracks and slabs need investigation. — Marked as verified in the research note, but the source was not recorded.
-- **Possible future partner** (`planning.eagleHills`): Eagle Hills has been mentioned as a possible future partner for the site. — Marked unconfirmed in the research note; no source recorded.
-- **Owner** (`ownership.owner`): The State. The Ministry of Defence is named as owner and user. — Marked as verified in the research note, but the source was not recorded. No cadastre entry was read. The 2024 contract was a 99-year lease, not a sale.
-- **In use by** (`use.current`): The Ministry of Defence uses the undamaged part of the complex (Birčaninova 5). — Marked as verified by two or more sources in the research note, but the sources were not recorded.
-
-### Hala 1 Beogradskog sajma
-
-- **Address** (`identity.address`): Bulevar vojvode Mišića 14, on the right bank of the Sava. — Given in the heading of the research note without a marker or source.
-- **Owner** (`ownership.owner`): On 16 March 2023 the land and buildings of the Fair were transferred to the State and then to Belgrade Waterfront, in which Eagle Hills holds about two thirds. The contract and the price are not public. — Marked as verified in the research note, but the source was not recorded. The guide's summary line names “the State” as owner, while its fact list follows the note (State, then Belgrade Waterfront). No register entry was read.
-- **Ceiling height** (`dimensions.ceilingHeight`): The greatest height to the ceiling is 30.78 m. — Marked as verified in the research note, but the source was not recorded.
-- **Levels and envelope** (`fabric.layout`): The levels are a basement (offices, stores), the arena, a ground floor, a first and second gallery, and a link to the west wing, today Hall 4, of 1975. The outer walls are glazed from the floor to the dome. — Marked as verified in the research note, but the source was not recorded.
-- **Prestressing system** (`fabric.prestressing`): Prestressing by cables of high-strength wire with IMS anchors, the Žeželj/IMS system. The same institute later developed the IMS-Žeželj precast skeleton system, used in New Belgrade, Cuba and Angola. — The note calls this general knowledge. The anchor detail for Hall 1 is not checked.
-- **Critical voices** (`dispute.voices`): The loudest critics have been SANU, the initiative “Ansambl Generalštab”, Ministarstvo prostora, Beobuild and RERI (Ristanović). In 2025 the commission for the public review received 10,386 objections, two petitions and a letter from the SANU Committee for Architecture (B. Mitrović). No statement by DOCOMOMO Serbia was found. — Marked as verified in the research note, but the sources were not recorded. The SANU letter of 2025 is reported in vreme-2025-08-sanu-hale (see timeline).
-- **The old fairground and the camp** (`memory.staroSajmiste`): The predecessor of the Fair is the old fairground (Staro sajmište) of 1937 on the left bank, which became the Sajmište camp in the Second World War. The word “sajam” (fair) carries that memory in Belgrade. — Marked as verified in the research note, but the source was not recorded.
-- **Shared memory** (`memory.bookFairConcerts`): The Book Fair, held here for half a century and among the most visited cultural events in the country, the Gitarijada, concerts from 1966 to 2011 (Bijelo dugme, Riblja čorba, Iron Maiden, Deep Purple) and car shows. — From the workshop section of the note, without a marker or source. The guide text gives the concerts as “1960s–2010s”.
-- **Surroundings** (`context.surroundings`): The right bank of the Sava, east of the Gazela bridge and the motorway interchange, with noise, pollution and thousands of drivers passing daily. Senjak and Topčidersko brdo lie to the south, the Hippodrome to the south-west, Belgrade Waterfront and Savski trg to the north, and New Belgrade and the old fairground across the river. Bulevar vojvode Mišića is a through road; the quay along the Sava exists but is broken. — Given in the research note without a marker or source.
-- **Belgrade and its opera** (`context.operaHouse`): Belgrade has had no purpose-built opera house for more than 100 years. The Opera of the National Theatre and the Philharmonic have no adequate hall. — From the workshop section of the note, without a marker or source. The guide text says Belgrade “has never had” a purpose-built opera house.
+- **Possible future partner** (`planning.eagleHills`): Eagle Hills has been mentioned as a possible future partner for the site. — Marked unconfirmed in the research note; no source recorded. Searched on 2 December 2026 (“Generalštab Eagle Hills 2026”, Serbian and English): no source names Eagle Hills as a future partner. Danas (December 2025) reports that Eagle Hills declined to comment on Kushner's withdrawal and that, according to Reuters, its chairman Alabbar had worked with Kushner on a possible investment at the site. On 16 November 2026 minister Sofronijević told Insajder that her ministry had no knowledge of a new partner and had received no such requests.
 
 ### Beogradski hipodrom
 
-- **Address** (`identity.address`): Paštrovićeva 2, Careva ćuprija, Čukarica. — Given in the title of the research note, without a marker or a source.
-- **Protection of the grandstand itself** (`protection.grandstand`): Vreme describes the grandstand as a “protected cultural monument”. No protection act for the grandstand alone, separate from the Topčider ensemble, was found. — The note names Vreme without a date; the only Vreme text in its source list is the one of 2007. Confirmed is only that the grandstand is named among the ensemble's protected features.
-- **Condition** (`condition.overall`): The grandstand roof, burned in the fire of 30 October 1999, had not been rebuilt by 2018–2021. No confirmation of the state in 2026 was found; it has to be checked on site. — Marked as verified in the research note, but the source was not recorded. The guide text (hipodrom.js) says “sources up to 2021”.
-- **Last major renovation** (`fabric.grandstandRenovation`): The last major renovation of the grandstand was in the 1980s. — Stated only in the workshop section of the research note, without a marker or a source.
-- **Stables and ground** (`fabric.stablesAndGround`): The stables are of timber and masonry. The ground is a sand track, a stone-dust track and a turf infield (pelouse). — From the workshop section of the research note, without a marker or a source. The track surfaces are confirmed under dimensions.tracks.
-- **Public access** (`access.public`): The park is open daily. There is no racing in December; the season runs from April to October. Access to the tracks, stables and grandstand has to be arranged with JP “Hipodrom Beograd”. — The level applies to the park. The gate regime in December is not confirmed. Contact for visits: JP “Hipodrom Beograd”, +381 11 3571 851, info@hipodrombeograd.rs (marked as verified in the research note, but the source was not recorded).
-- **Who uses the site, and what they have lived through** (`memory.users`): Users include grooms and a trainer's family who live beside the stables, jockeys, horse owners, recreational riders, children in hippotherapy, kindergartens, dog walkers, restaurant guests and old racegoers. They have lived through a year without races (2017), bankruptcy, the cutting off of electricity and water (2007), the fire and announcements of removal; a petition “Spasimo konje sa Hipodroma” (Save the Hippodrome's horses) also existed. — From the workshop section of the research note, without a marker or a source. The utility cut-off of 2007 and the horse-welfare petition appear nowhere else. Kindergarten and school visits are confirmed under use.park.
-- **Social change around the site** (`context.social`): Stari Senjak, Careva ćuprija and Čukarica are turning into a zone of luxury building. Interest in racing and betting is declining, and Lutrija Srbije holds a monopoly on games of chance. — Marked as verified in the research note, but the source was not recorded. The note also flags the information as old ([S]).
-- **Contaminated neighbouring ground** (`context.jugopetrolContamination`): The neighbouring Jugopetrol site, a former store for petroleum products, has contaminated ground. Remediation is a precondition for any use there. — Marked [P/I] in the research note, but the source was not recorded.
-
-### Stara šećerana
-
-- **Theatre spaces** (`fabric.theatreSpaces`): KPGT uses part of the halls, with “nine stages”. — Marked as verified in the research note, but the source of the quotation was not recorded.
-- **Public access** (`access.public`): The gate is reliably open before evening performances. Whether the complex can be visited by day is not confirmed. The rest of the complex is private and derelict, with roof and chemical hazards. — The theatre's contact page gives a telephone number; nobody has called it.
-- **Surroundings** (`context.surroundings`): The Ada Mall opened on 24 May 2019. A footbridge over Radnička street towards Ada Ciganlija was donated by GTC and built by Bauwesen from May 2020; its opening date is not confirmed. — Marked as verified in the research note, but the source was not recorded.
-- **Film studios on the site** (`context.filmStudios`): No confirmation was found that film studios ever worked on the site. Only announcements of an art cinema and creative industries exist.
+- **Protection of the grandstand itself** (`protection.grandstand`): Vreme (2007) writes that the grandstand “uživa status spomenika kulture” (enjoys the status of a cultural monument). No protection act for the grandstand alone, separate from the Topčider ensemble, was found. — Re-checked 2026-12-02: the Vreme wording is confirmed (it says “status of a cultural monument”, not “protected”), but no source for a separate act was found. Searched: Serbian queries on “spomenik kulture” + tribina/Kraljeva tribina; kultura.rs/objekat/2121 (connection refused); beogradskonasledje.rs Topčider entries (redirect to the homepage). A search snippet of the city institute's Topčider entry lists only “sportski objekti: hipodrom, strelište, sportski objekti nekadašnjeg DIF-a”; the blog source lists “Hipodrom sa starom tribinom”. So the grandstand is named within the ensemble, not separately protected as far as found.
+- **Last major renovation** (`fabric.grandstandRenovation`): The last major renovation of the grandstand was in the 1980s. — Checked 2026-12-02. English Wikipedia says “Last major renovation occurred in the 1980s” of the Hippodrome as a whole, not of the grandstand, without its own citation. The operator's “Hipodrom danas” page dates only the present trotting track to the 1980s. No source naming a renovation of the grandstand was found (searched: tribina rekonstrukcija/renoviranje, Politika and operator pages).
+- **Contaminated neighbouring ground** (`context.jugopetrolContamination`): The neighbouring Jugopetrol site, a former store for petroleum products, has contaminated ground. Remediation is a precondition for any use there. — Marked [P/I] in the research note, but the source was not recorded. Checked 2026-12-02: Serbian searches (Jugopetrol / Radnička / Careva ćuprija + zagađeno zemljište, kontaminacija, remedijacija, sanacija) found the site's history as Shell/Jugopetrol/NIS fuel tanks and its planning (2017 competition, Belgrade Waterfront plan amendments), but no source on soil contamination or a remediation requirement.
 
 ### Topovske šupe
 
-- **Who ran the camp** (`memory.campCommand`): The camp was probably run by the Gestapo, with the participation of Nedić's gendarmerie. The exact command has not been established. — Marked [V/?] in the research note: the source itself says the command has not been established.
-- **After 1945** (`use.postwar`): After 1945 the site was military again, used by the Yugoslav People's Army. The company “Autokomanda” was founded later, and parts of the complex served as warehouses and temporary buildings. No source confirms that Interexport or a transport company used the site after the war. A plaque of 1951 is dedicated to “fallen comrades” and does not mention the camp. — The JNA use, the company and the warehouses, and the 1951 plaque are marked as verified in the research note, but their sources (Pisari in Mašina; “in general”; none for the plaque) are not in its source list. The Interexport point is unconfirmed by any source.
-- **Five-metre distance** (`protection.distanceRule`): The Ministry of Labour and Veterans' Affairs asked that new construction be at least 5 m from the ruins and the park. — Marked as verified in the research note, but the source was not recorded. The date is not recorded either; the [S] marker only places the source before December 2024, and 2007 (the first shopping-centre plan) is our lower bound.
-- **Which plot each shed stands on** (`ownership.buildingsSplit`): One surviving building stands on Delta's plot, the other on city land. — Marked [V, en.wikipedia [?]] in the research note: only Wikipedia states it, and the note flags it as uncertain.
-- **Design competition** (`planning.competition`): The competition announced in 2021 has not been held, as far as the research could find. — A negative finding within the limits of a web search. The research note marks it [?] in one place and as a verified negative in another.
-- **Where the plaque is** (`fabric.plaqueLocation`): The memorial plaque is fixed to the boundary wall of one of the buildings. — Marked as verified in the research note, but the source was not recorded.
-- **Roma organisations' consent** (`dispute.romaConsent`): Roma organisations reportedly gave consent to demolition. — Marked [V/?] in the research note. The date is not given; it is placed with the 2018 consent episode. Not to be repeated as fact.
-- **The 2019 promise** (`dispute.promise2019`): In 2019 Aleksandar Vučić promised Efraim Zuroff of the Simon Wiesenthal Center a law that would prevent the shopping centre. — Marked as verified in the research note, citing JTA, but the JTA article is not in its source list.
-- **Camp entrance** (`context.entrance`): The entrance to the camp was at today's Autokomanda roundabout. — Marked as verified in the research note, but the source was not recorded.
-- **Pressure on the site** (`context.pressure`): The threat is forgetting, privatisation, missing funds and slow planning, not war. About 3.3 ha of high-value building land in Voždovac make the commercial pressure structural, not occasional. — Marked [V] and [V/I] in the research note's workshop section, without a recorded source; partly an assessment.
+- **Design competition** (`planning.competition`): No source reports that the competition announced in 2021 was held. In August 2026 the director of the Staro Sajmište Memorial Centre said the Centre still had no legal means to arrange the site. — A negative finding. Searched on 2 December 2026 (Serbian and English: “konkurs memorijal Topovske šupe”, “Topovske šupe 2026”, Javni servis 2025, Terraforming 2026, Politika 2026) and found no announcement or result. According to search snippets, the 2021 promise tied the competition to adoption of a detailed regulation plan; the N1 page is blocked (403) and was not reopened.
+- **Roma organisations' consent** (`dispute.romaConsent`): English Wikipedia says that Roma organisations, whose consent was also needed, gave consent to the demolition of both buildings. The Politika article it cites says only that the heritage institute needed the consent of the National Council of the Roma National Minority (and of the Federation of Jewish Communities) to relocate the buildings, not that it was given. — Not to be repeated as fact. Opened: Politika of 25 and 30 January 2019, SJOS of 25 January 2019 and Glas Amerike of 24 January 2019, none of which reports Roma consent. The N1 articles of 28 January and 1 February 2019 cited by Wikipedia are blocked (403). The search “Nacionalni savet romske nacionalne manjine Topovske šupe” found no statement of consent.
 
 ## Izvedeno: zaključak, ne navod izvora
 
@@ -226,21 +129,18 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 - **Place in the Holocaust in Serbia** (`memory.roleInHolocaust`): Topovske šupe was the first phase: the men were killed in the autumn of 1941 in hostage shootings. Sajmište was the second: women and children were killed in a gas van in the spring of 1942. This is why one law binds both sites into one memorial system.
 - **Construction and materials** (`fabric.construction`): No source describes the construction of the sheds. Brick in lime mortar, timber roof trusses and tile or sheet-metal roofing, with wide openings at the front for the guns, are typical of military sheds of this period in Belgrade.
 - **Dispute** (`dispute.status`): The memorial question is stalled: no demolition, construction, adopted plan or competition was reported in 2025–2026, while Roma and Jewish organisations keep calling for a museum and for joint decisions. A compensation case over the expropriated parcels has been before the Second Basic Court since September 2023.
+- **Pressure on the site** (`context.pressure`): The site is threatened by neglect and forgetting, private ownership, lack of funds and a planning process that has not concluded, not by war. That about 3.3 ha of building land in Voždovac makes the commercial pressure structural is our assessment.
 - **Today's users** (`context.users`): Today's users are the residents of the informal settlement, the company in the buildings, drivers, neighbours and football fans walking to the stadiums.
 
 ## Zastarelo: sadašnje stanje sa dokazom starijim od 18 meseci
 
-### Generalštab
-
-- **Structural assessment** (`condition.assessment`), dokaz iz 2014/2016: The last systematic study is the IMS Institute's of 2014. Cracks, and the need to replace all slabs in part of building A, were noted in 2015–16. No comprehensive public assessment has been made since; cores, reinforcement, cracks and slabs need investigation.
-
 ### Hala 1 Beogradskog sajma
 
-- **Owner** (`ownership.owner`), dokaz iz 2023-03-16: On 16 March 2023 the land and buildings of the Fair were transferred to the State and then to Belgrade Waterfront, in which Eagle Hills holds about two thirds. The contract and the price are not public.
 - **Fate of the other halls** (`planning.otherHalls`), dokaz iz 2025-05: Halls 4 to 14 are intended for housing and commercial uses under the plan. A draft of May 2025 proposed demolishing everything except Hall 1 and building towers of 70–120 m.
 - **Condition** (`condition.overall`), dokaz iz 2023-09-13: The IMS Institute's assessment of 2023 rated Hall 1 4 on a scale of 6, “lightly damaged”: damaged concrete cover over cables and reinforcement, inadequate fire resistance of the ring, a crack in the lower zone of the box-section ring from uneven settlement and rotation of a column footing, and radial cracks through the full depth of the ground-floor slab. Of the V-columns, seven have stopped settling, five have settled less than 25 mm, one about 50 mm, and one 83 mm with no sign of stabilising.
 - **Condition of Halls 2 and 3** (`condition.hallsTwoThree`), dokaz iz 2023-09-13: In the same IMS assessment of 2023, Hall 2 was rated 4 of 6 and Hall 3 3 of 6, with radial cracks of about 1 mm in the ring beams.
 - **Ground** (`condition.ground`), dokaz iz 2023-09-13: The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.
+- **Belgrade and its opera** (`context.operaHouse`), dokaz iz 2024-02-14: Belgrade has never built a purpose-built opera house, which has been discussed since 1940, nor a concert hall; the Belgrade Philharmonic has had no adequate hall in its hundred years.
 
 ### Beogradski hipodrom
 
@@ -248,14 +148,13 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 - **Rules of the Topčider ensemble** (`planning.topciderRules`), dokaz iz 2025-05-28: According to N1, a competition is compulsory within the Topčider ensemble, in cooperation with the Republic heritage institute; buildings may be at most 20 m high, and shopping centres and similar uses are prohibited. These rules are set out in the plan for the neighbouring Jugopetrol site.
 - **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2025-05-28: Belgrade Waterfront bought the Jugopetrol land, between the Old Sugar Refinery, the Hippodrome and the Ada Bridge, in 2021 for €27 million. Amendments to its spatial plan widened its area by about 327 ha, including the Belgrade Fair. The Hippodrome is formally outside the Belgrade Waterfront area, but is expected to be surrounded by it.
 - **Tower renders, 2025** (`planning.towerRenders`), dokaz iz 2025-05-28: In May 2025 the visualisation studio CGI Kite published renders of four towers beside the approaches to the Ada Bridge, in two versions: the racecourse kept at its present size, or reduced by about 50%. The client is not known, and the plots belong to the City. N1 judges such towers hard to realise under the current Topčider rules.
-- **Condition** (`condition.overall`), dokaz iz 2018/2021: The grandstand roof, burned in the fire of 30 October 1999, had not been rebuilt by 2018–2021. No confirmation of the state in 2026 was found; it has to be checked on site.
+- **Condition** (`condition.overall`), dokaz iz 2019-06-03: The main grandstand, whose seating and roof burned in the fire of 30 October 1999, had still not been reconstructed in June 2019. The operator's website (live in 2026, undated) still lists the reconstruction of the central grandstand as a priority and says the two auxiliary stands put up after the fire have been decommissioned. The state in December 2026 has to be checked on site.
 - **Condition of the stables** (`condition.stables`), dokaz iz 2007-03-22: Most stables were in poor condition, some improvised in the 1990s, according to a source of 2007. No newer survey was found.
 - **Dispute** (`dispute.status`), dokaz iz 2025-05-28: No court case is known. The relocation talk of 2017 met a petition and protests; relocation now appears in an unadopted draft plan, and towers are proposed on neighbouring land with an unknown client.
 
 ### Stara šećerana
 
 - **Owner** (`ownership.owner`), dokaz iz 2024-07-24: Vrenje d.o.o., which bought the complex at auction on 11 June 2024 for RSD 690 million (about €5.9 million) and was formally declared the buyer on 24 July 2024.
-- **Who owns the buyer** (`ownership.structure`), dokaz iz 2024-06: The press gives two different ownership structures for Vrenje, and the later one does not add up to 100%.
 - **Plan in force** (`planning.status`), dokaz iz 2024-06-26: The detailed regulation plan of 2016 assigns the complex to culture (museums, exhibition spaces, theatres, cinemas, libraries). It bars housing and industry and allows at most 20% commercial use. Any intervention needs conditions and consent from the city's heritage institute; demolition is not permitted, only adaptation.
 - **Relation to Belgrade Waterfront** (`planning.belgradeWaterfront`), dokaz iz 2024-08-23: A Government decision of 5 April 2024 widened the Belgrade Waterfront area by 327 ha, and its map included the refinery plot. The draft amendments to the spatial plan, on early public review until 21 August 2024, leave the refinery out.
 - **Condition** (`condition.overall`), dokaz iz 2022-08-04: In August 2022 the roof structure of the central hall was collapsing, the silos were rusted, a liquid resembling heavy fuel oil was leaking from barrels, there were traces of sulphur on tanks and a warning about leaking phosphoric acid. No newer survey was found.
@@ -264,8 +163,10 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 ### Topovske šupe
 
 - **Protection** (`protection.status`), dokaz iz 2019: The City heritage institute's temporary protection existed by 2009 and was extended in May 2018 for three more years, the legal maximum, so it lapsed around May 2021. A procedure to declare a cultural monument was started. No government act declaring the site a cultural property was found.
-- **Five-metre distance** (`protection.distanceRule`), dokaz iz 2007/2024: The Ministry of Labour and Veterans' Affairs asked that new construction be at least 5 m from the ruins and the park.
+- **Five-metre distance** (`protection.distanceRule`), dokaz iz 2017-11-18: In November 2017 the Ministry of Labour, Veteran and Social Affairs said that the investor must preserve the existing camp buildings and the memorial park with the plaque, and that the building line of any new building should be planned at least five metres from them. New buildings were allowed on the rest of the site.
+- **Which plot each shed stands on** (`ownership.buildingsSplit`), dokaz iz 2019-01-30: In January 2019 one of the two surviving camp buildings, with the wall, stood on the parcel bought by Delta (“on the edge of our parcel”, Delta told Politika). The other stood on a different parcel, on the route of the planned inner ring road. English Wikipedia says that parcel is owned by the City; the Politika articles opened do not name its owner.
 - **Plan in force** (`planning.status`), dokaz iz 2024-01-19: In January 2024 a new detailed regulation plan had been in preparation for about two years. The plan in force allows only roads on the expropriated parcels. Construction had not started.
+- **Where the plaque is** (`fabric.plaqueLocation`), dokaz iz 2005/2019-05-02: The memorial to the Jewish and Roma victims, a bronze plaque in Serbian, Hebrew and English, was placed in 2005 on the boundary wall of the site. It was designed by architect Aleksandar Saša Nećak and made by JKP Zelenilo Beograd. That plaque was stolen in 2017, and a new one was unveiled on 2 May 2019. A separate 1951 plaque to fallen comrades is on one of the camp buildings.
 
 ## Presedani bez proverenog izvora
 

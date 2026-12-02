@@ -41,28 +41,21 @@
     {
       "key": "origin.built",
       "label": "Built",
-      "text": "Sources differ on when construction began: 1956 or 1955. Both give completion in 1965.",
+      "text": "Built 1956–1965. This is the period recorded in the documentation of the City Institute for the Protection of Cultural Monuments and in the explanatory note to the 2025 special law.",
       "value": {
         "from": "1956",
         "to": "1965"
       },
-      "asOf": "1955/1965",
+      "asOf": "1956/1965",
       "checked": "2026-12-02",
-      "status": "disputed",
-      "sources": [],
-      "variants": [
-        {
-          "text": "Built 1956–1965. The research note marks this as confirmed by two or more sources, but does not record which.",
-          "sources": []
-        },
-        {
-          "text": "Built 1955–1965, in English Wikipedia.",
-          "sources": [
-            "wiki-en-general-staff"
-          ]
-        }
+      "status": "confirmed",
+      "sources": [
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "naslede-2012-matejic-generalstab",
+        "kurir-2012-10-19-spomenik"
       ],
-      "note": "The note treats 1956–1965 as the reliable date and the Wikipedia date as unconfirmed; the guide text says “one source gives 1955”."
+      "note": "Previously disputed between 1956–1965 and 1955–1965. The 1955 start comes from English Wikipedia, which cites Matejić (Nasleđe 13, 2012); but Matejić (p. 168) gives 1956–1965, citing the City Institute's documentation (catalogue no. SK 309/370). The 1955 date in his paper is that of the design drawings for building A (September 1955), not the start of construction. The 1955 variant is therefore treated as an error in the encyclopedia.",
+      "basis": "cited"
     },
     {
       "key": "origin.authors",
@@ -143,12 +136,15 @@
     {
       "key": "fabric.seismicCode",
       "label": "Seismic design",
-      "text": "Designed before the seismic code of 1981, so the buildings do not meet current seismic requirements.",
+      "text": "Completed in 1965, long before the 1981 rulebook on building in seismic areas, the buildings did not meet the earthquake-resistance requirements that it set. The stabilisation designs were drawn up mainly with that in mind.",
       "asOf": "1981",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified in the research note, but the source was not recorded."
+      "status": "confirmed",
+      "sources": [
+        "forbes-2025-11-08-gf-dokument"
+      ],
+      "note": "Forbes Srbija reports this from a document of professors of the Faculty of Civil Engineering. The old text said the buildings “do not meet current seismic requirements”; the source refers to the 1981 rulebook, not to current standards such as Eurocode 8.",
+      "basis": "cited"
     },
     {
       "key": "dimensions.area",
@@ -165,7 +161,7 @@
     {
       "key": "dimensions.floorArea",
       "label": "Floor area",
-      "text": "Before 1999: building A (north) about 12,654 m², building B (south) about 36,581 m², together about 49,235 m².",
+      "text": "Original floor area, before the 1999 damage: building A about 12,654 m² and building B about 36,581 m², together about 49,235 m².",
       "value": {
         "buildingA_m2": 12654,
         "buildingB_m2": 36581,
@@ -173,29 +169,29 @@
       },
       "asOf": "1999",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified by two or more sources in the research note, but the sources were not recorded. The guide text rounds the figures to 12,650 and 36,580 m²."
+      "status": "confirmed",
+      "sources": [
+        "kurir-2012-10-19-spomenik",
+        "naslede-2012-matejic-generalstab",
+        "seecult-2013-02-12-opasno-isplativo"
+      ],
+      "note": "Kurir (2012) gives A 12,654 m² and B 36,581 m²; SEEcult (2013) gives the same two figures without naming the buildings. Matejić (2012, p. 179), citing a 2003 property report of the army, gives 12,653 m² for building A, of which 3,497 m² were totally destroyed in 1999. The total is the sum of the two figures. The guide text rounds them to 12,650 and 36,580 m².",
+      "basis": "cited"
     },
     {
       "key": "dimensions.demolishedA",
       "label": "Part of building A demolished in 2015–17",
-      "text": "Sources give different figures for the central part of building A demolished in 2015–2017.",
-      "asOf": "2015/2017",
+      "text": "About 2,900 m² of building A were demolished in the works of 2015–2016, according to the explanatory note to the 2025 special law.",
+      "asOf": "2015/2016",
       "checked": "2026-12-02",
-      "status": "disputed",
-      "sources": [],
-      "variants": [
-        {
-          "text": "About 2,900 m².",
-          "sources": []
-        },
-        {
-          "text": "About 5,000 m².",
-          "sources": []
-        }
+      "status": "confirmed",
+      "sources": [
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "glassrpske-2025-11-07-zakon",
+        "gradjevinarstvo-2015-08-10-sanacija"
       ],
-      "note": "The note records only the range “≈2,900–5,000 m², sources differ” and does not say which source gives which figure."
+      "note": "Previously disputed between about 2,900 and about 5,000 m². The 5,000 m² figure appears in English Wikipedia (citing Blic, 11 May 2016, which could not be opened: blic.rs blocks fetching) and in Beogradske vesti (4 November 2025). In August 2015 the ministry's spokesman said that about 3,000 m² of the central part would be demolished and another 2,000 m² reinforced and stabilised, so 5,000 m² is probably the whole intervention area rather than the demolished part. Other sources date the works 2015–2017.",
+      "basis": "cited"
     },
     {
       "key": "condition.warDamage1999",
@@ -256,12 +252,17 @@
       "key": "condition.assessment",
       "label": "Structural assessment",
       "current": true,
-      "text": "The last systematic study is the IMS Institute's of 2014. Cracks, and the need to replace all slabs in part of building A, were noted in 2015–16. No comprehensive public assessment has been made since; cores, reinforcement, cracks and slabs need investigation.",
-      "asOf": "2014/2016",
+      "text": "The last systematic study is the “Study of the condition of the structure of the damaged buildings A and B” of 2014, made by the IMS Institute. After the 2015–16 works IMS found building A temporarily self-stable, but noted cracks, called for extensive repair of the structure and the replacement of all heavily damaged slabs, and found that wing b of building A, which was to be kept, lacked stability. In January 2026 the Ministry of Defence sought a new assessment; IMS said it would need investigative works first. No later public assessment was found.",
+      "asOf": "2026-01-29",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified in the research note, but the source was not recorded."
+      "status": "confirmed",
+      "sources": [
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "nova-2026-01-29-stabilnost",
+        "forbes-2025-11-08-gf-dokument"
+      ],
+      "note": "The bill's explanatory note gives the 2014 study and the IMS findings after the works, without dating the inspection. Nova.rs/Insajder name IMS as author of the 2014 study. Forbes says the army began the study in April 2013 and a contractor, not named, carried it out in 2014. The old text said “all slabs in part of building A” had to be replaced, “noted in 2015–16”; the source says all heavily damaged slabs, and dates the finding only as after the 2015–16 works. That no assessment has been made since January 2026 is an absence of evidence, not a source statement.",
+      "basis": "cited"
     },
     {
       "key": "protection.status",
@@ -360,7 +361,7 @@
       "checked": "2026-12-02",
       "status": "unverified",
       "sources": [],
-      "note": "Marked unconfirmed in the research note; no source recorded."
+      "note": "Marked unconfirmed in the research note; no source recorded. Searched on 2 December 2026 (“Generalštab Eagle Hills 2026”, Serbian and English): no source names Eagle Hills as a future partner. Danas (December 2025) reports that Eagle Hills declined to comment on Kushner's withdrawal and that, according to Reuters, its chairman Alabbar had worked with Kushner on a possible investment at the site. On 16 November 2026 minister Sofronijević told Insajder that her ministry had no knowledge of a new partner and had received no such requests."
     },
     {
       "key": "planning.studentCompetition2022",
@@ -377,27 +378,35 @@
     {
       "key": "ownership.owner",
       "label": "Owner",
-      "text": "The State. The Ministry of Defence is named as owner and user.",
+      "text": "The Republic of Serbia. The buildings are state property; the Ministry of Defence and the Serbian Armed Forces are their users, not their owners, and the Republic Property Directorate acts for the State. The special law of 2025 orders the Republic Geodetic Authority to register public property of the Republic of Serbia on the project's land.",
       "value": {
-        "name": "Republic of Serbia (Ministry of Defence)",
+        "name": "Republic of Serbia (user: Ministry of Defence)",
         "kind": "state",
         "since": null
       },
-      "asOf": "2026-12",
+      "asOf": "2025-11-07",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified in the research note, but the source was not recorded. No cadastre entry was read. The 2024 contract was a 99-year lease, not a sale."
+      "status": "confirmed",
+      "sources": [
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "021-2018-03-10-sudbina"
+      ],
+      "note": "The old text named the Ministry of Defence as owner and user. The bill (Article 1) calls the buildings “objekti u državnoj svojini” on cadastral parcels 804/2 and 969/1 KO Savski venac, and in 2018 the Property Directorate said the ministry is the user, with the Government deciding. No cadastre entry was read. The 2024 contract was a 99-year lease, not a sale.",
+      "basis": "cited"
     },
     {
       "key": "use.current",
       "label": "In use by",
-      "text": "The Ministry of Defence uses the undamaged part of the complex (Birčaninova 5).",
-      "asOf": "2026-12",
+      "text": "The Ministry of Defence still uses the part of the complex towards Birčaninova street, which was not seriously damaged. The ministry's address is Birčaninova 5. A new building for the ministry and the General Staff is being built at Banjica, due by the end of 2028.",
+      "asOf": "2026-10-05",
       "checked": "2026-12-02",
-      "status": "unverified",
-      "sources": [],
-      "note": "Marked as verified by two or more sources in the research note, but the sources were not recorded."
+      "status": "confirmed",
+      "sources": [
+        "b92-2026-10-05-banjica",
+        "mod-kontakt"
+      ],
+      "note": "B92 does not name the part as building B, and the ministry's contact page gives only the address; that Birčaninova 5 is in building B follows from the location of building B between Nemanjina and Birčaninova.",
+      "basis": "cited"
     },
     {
       "key": "dispute.status",
@@ -479,25 +488,30 @@
     {
       "key": "dispute.contractTermination",
       "label": "Date of the termination agreement",
-      "text": "Sources give different dates for the signing of the termination agreement.",
-      "asOf": "2026-10-23/2026-11-17",
+      "text": "Sources give different dates for the signing of the termination agreement: 16 November 2026, according to the minister, or 23 October 2026, according to the document published by Nova.rs.",
+      "asOf": "2026-10-23/2026-11-16",
       "checked": "2026-12-02",
       "status": "disputed",
       "sources": [
-        "021-2026-11-sporazum"
+        "insajder-2026-11-16-raskid",
+        "nova-2026-11-26-sporazum"
       ],
       "basis": "cited",
       "variants": [
         {
-          "text": "Signed around 16–17 November 2026, according to the ministry.",
-          "sources": []
+          "text": "Signed on 16 November 2026: minister Aleksandra Sofronijević told Insajder that day in writing that the termination agreement “was signed today”.",
+          "sources": [
+            "insajder-2026-11-16-raskid"
+          ]
         },
         {
-          "text": "23 October 2026, the date in the document published by Nova.rs.",
-          "sources": []
+          "text": "Signed on 23 October 2026, according to Nova.rs, which published the text of the agreement on 26 November 2026; signed by Sofronijević and by Chad Mizel for Atlantic Incubation Partners.",
+          "sources": [
+            "nova-2026-11-26-sporazum"
+          ]
         }
       ],
-      "note": "The research note records both dates and cites 021.rs (checked 2 December) for the disagreement as a whole, without saying which date 021.rs carries. The Nova.rs publication and the ministry's statement are not in the source list, so neither variant has a source of its own."
+      "note": "The old text gave the ministry's date as “around 16–17 November”; the minister's statement is of 16 November. 021.rs (26 November) describes the agreement but gives no date of signing, only that it took effect on the day of signing. No source found explains the difference: the document may carry an earlier date than the announced signing, but this is not confirmed."
     },
     {
       "key": "context.endangeredList",
@@ -608,13 +622,13 @@
       "basis": "matched"
     },
     {
-      "date": "1955/1965",
-      "dateText": "1956–1965 (one source: 1955–1965)",
-      "text": "Construction. Sources differ on whether it began in 1956 or 1955.",
+      "date": "1956/1965",
+      "text": "Construction.",
       "kind": "construction",
-      "status": "disputed",
+      "status": "confirmed",
       "sources": [
-        "wiki-en-general-staff"
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "naslede-2012-matejic-generalstab"
       ],
       "basis": "cited"
     },
@@ -678,18 +692,23 @@
     },
     {
       "date": "2014",
-      "text": "The IMS Institute makes the last systematic study of the structure found so far.",
+      "text": "A study of the condition of the structure of the damaged buildings A and B is made, by the IMS Institute; it is the last systematic study found.",
       "kind": "other",
-      "status": "unverified",
-      "sources": []
+      "status": "confirmed",
+      "sources": [
+        "narodnaskupstina-2025-predlog-lex-specialis",
+        "nova-2026-01-29-stabilnost"
+      ],
+      "basis": "cited"
     },
     {
       "date": "2015/2017",
-      "text": "The central part of building A is demolished (between about 2,900 and 5,000 m², sources differ). New cast slabs are made towards Nemanjina and steel bracing is added.",
+      "text": "The central part of building A is demolished (about 2,900 m² in 2015–16, according to the explanatory note to the 2025 special law). New cast slabs are made towards Nemanjina and steel bracing is added.",
       "kind": "construction",
       "status": "confirmed",
       "sources": [
-        "wiki-en-general-staff"
+        "wiki-en-general-staff",
+        "narodnaskupstina-2025-predlog-lex-specialis"
       ],
       "basis": "matched"
     },
@@ -896,13 +915,14 @@
       "basis": "matched"
     },
     {
-      "date": "2026-10-23/2026-11-17",
-      "dateText": "23 October or 16–17 November 2026",
-      "text": "The termination agreement is signed. The ministry gives 16–17 November; the document published by Nova.rs gives 23 October.",
+      "date": "2026-10-23/2026-11-16",
+      "dateText": "23 October or 16 November 2026",
+      "text": "The termination agreement is signed. The minister said on 16 November that it was signed that day; the document published by Nova.rs gives 23 October.",
       "kind": "dispute",
       "status": "disputed",
       "sources": [
-        "021-2026-11-sporazum"
+        "insajder-2026-11-16-raskid",
+        "nova-2026-11-26-sporazum"
       ],
       "basis": "cited"
     },
@@ -984,9 +1004,11 @@
       "id": "ministry-of-defence",
       "name": "Ministry of Defence",
       "kind": "state",
-      "role": "Owner and user; uses the undamaged part. Asked for a stability assessment in January 2026.",
+      "role": "User, not owner; uses the undamaged part towards Birčaninova. Asked for a stability assessment in January 2026.",
       "sources": [
-        "021-2026-01-29-stabilnost"
+        "021-2026-01-29-stabilnost",
+        "021-2018-03-10-sudbina",
+        "b92-2026-10-05-banjica"
       ]
     },
     {
@@ -1051,8 +1073,10 @@
       "id": "eagle-hills",
       "name": "Eagle Hills",
       "kind": "company",
-      "role": "Mentioned as a possible future partner. Unconfirmed.",
-      "sources": []
+      "role": "Mentioned as a possible future partner; unconfirmed. Declined to comment on Kushner's withdrawal in December 2025.",
+      "sources": [
+        "danas-2025-12-eagle-hills"
+      ]
     },
     {
       "id": "prosecutor-organised-crime",
@@ -1229,7 +1253,7 @@
   ],
   "open": [
     {
-      "text": "The date on which the termination agreement was signed: 23 October or 16–17 November 2026.",
+      "text": "The date on which the termination agreement was signed: 23 October (document, per Nova.rs) or 16 November 2026 (minister).",
       "keys": [
         "dispute.contractTermination"
       ]
@@ -1255,16 +1279,9 @@
       ]
     },
     {
-      "text": "How much of building A was demolished in 2015–17.",
+      "text": "The site area.",
       "keys": [
-        "dimensions.demolishedA"
-      ]
-    },
-    {
-      "text": "The site area, and a source for the floor areas.",
-      "keys": [
-        "dimensions.area",
-        "dimensions.floorArea"
+        "dimensions.area"
       ]
     },
     {
@@ -1274,7 +1291,7 @@
       ]
     },
     {
-      "text": "Sources for ownership and current use by the Ministry of Defence.",
+      "text": "A current cadastre entry for parcels 804/2 and 969/1 KO Savski venac.",
       "keys": [
         "ownership.owner",
         "use.current"
@@ -1284,12 +1301,6 @@
       "text": "Whether Eagle Hills is really in view as a future partner.",
       "keys": [
         "planning.eagleHills"
-      ]
-    },
-    {
-      "text": "The year construction began: 1955 or 1956.",
-      "keys": [
-        "origin.built"
       ]
     }
   ],
@@ -1507,7 +1518,7 @@
       "title": "Slučaj Generalštab: poznato šta tačno piše u sporazumu o raskidu ugovora sa Kušnerovom firmom",
       "publisher": "021.rs",
       "url": "https://www.021.rs/info/srbija/462594/slucaj-generalstab-poznato-sta-tacno-pise-u-sporazumu-o-raskidu-ugovora-sa-kusnerovom-firmom",
-      "published": "2026-11",
+      "published": "2026-11-26",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
@@ -1568,6 +1579,136 @@
       "publisher": "Gradnja.rs",
       "url": "https://www.gradnja.rs/studentski-konkurs-idejno-resenje-rekonstrukcija-generalstab-nikola-dobrovic/",
       "published": "2022",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "narodnaskupstina-2025-predlog-lex-specialis",
+      "title": "Predlog zakona o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske (with Obrazloženje)",
+      "publisher": "Narodna skupština Republike Srbije",
+      "url": "http://www.parlament.gov.rs/upload/archive/files/lat/pdf/predlozi_zakona/14_saziv/2148-25%20-%20LAT.pdf",
+      "published": "2025",
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "naslede-2012-matejic-generalstab",
+      "title": "Marko Matejić, Prilog proučavanju zgrade Generalštaba arhitekte Nikole Dobrovića: koncept i iskustvo prostora, Nasleđe 13 (2012), 167–183",
+      "publisher": "Nasleđe (Zavod za zaštitu spomenika kulture grada Beograda)",
+      "url": "https://scindeks-clanci.ceon.rs/data/pdf/1450-605X/2012/1450-605X1213167M.pdf",
+      "published": "2012",
+      "accessed": "2026-12-02",
+      "kind": "scholarly",
+      "lang": "sr"
+    },
+    {
+      "id": "kurir-2012-10-19-spomenik",
+      "title": "Ruševina od Generalštaba postala spomenik kulture",
+      "publisher": "Kurir",
+      "url": "https://www.kurir.rs/vesti/drustvo/466860/rusevina-od-generalstaba-postala-spomenik-kulture",
+      "published": "2012-10-19",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "seecult-2013-02-12-opasno-isplativo",
+      "title": "Opasno isplativo",
+      "publisher": "SEEcult.org",
+      "url": "https://www.seecult.org/opasno-isplativo/",
+      "published": "2013-02-12",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "gradjevinarstvo-2015-08-10-sanacija",
+      "title": "Uskoro sanacija starog Generalštaba (from RTS)",
+      "publisher": "Građevinarstvo.rs / RTS",
+      "url": "https://www.gradjevinarstvo.rs/vesti/11935/810/uskoro-sanacija-starog-generalstaba",
+      "published": "2015-08-10",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "glassrpske-2025-11-07-zakon",
+      "title": "Kreće obnova: Donesen zakon za zgradu Generalštaba",
+      "publisher": "Glas Srpske",
+      "url": "https://www.glassrpske.com/lat/novosti/srbija/krece-obnova-donesen-zakon-za-zgradu-generalstaba/605316",
+      "published": "2025-11-07",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "021-2018-03-10-sudbina",
+      "title": "I dalje nepoznata sudbina zgrada Generalštaba (from Blic)",
+      "publisher": "021.rs / Blic",
+      "url": "https://www.021.rs/story/Info/Srbija/184028/I-dalje-nepoznata-sudbina-zgrada-Generalstaba.html",
+      "published": "2018-03-10",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "nova-2026-01-29-stabilnost",
+      "title": "Insajder: Ministarstvo odbrane proverava stabilnost zgrada Generalštaba",
+      "publisher": "Nova.rs / Beta / Insajder",
+      "url": "https://nova.rs/vesti/drustvo/novi-potezi-drzave-u-slucaju-generalstab-ministarstvo-odbrane-tek-sad-proverava-stabilnost-konstrukcije",
+      "published": "2026-01-29",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "b92-2026-10-05-banjica",
+      "title": "Na Banjici niče zgrada od 50.000 kvadrata: Novi kompleks objedinjuje Generalštab i Ministarstvo odbrane",
+      "publisher": "B92",
+      "url": "https://www.b92.net/lokal/beograd/ekonomija/273652/nova-zgrada-ministarstva-odbrane-i-generalstaba-na-banjici-kompleks-od-50000-kvadrata/vest",
+      "published": "2026-10-05",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "mod-kontakt",
+      "title": "Kontakti (Ministarstvo odbrane Republike Srbije, Birčaninova 5)",
+      "publisher": "Ministarstvo odbrane Republike Srbije",
+      "url": "https://www.mod.gov.rs/lat/7853/test-za-kontakte-7853",
+      "published": null,
+      "accessed": "2026-12-02",
+      "kind": "official",
+      "lang": "sr"
+    },
+    {
+      "id": "insajder-2026-11-16-raskid",
+      "title": "Sofronijević za Insajder: Danas potpisan Ugovor o raskidu za Generalštab, ugovorne strane nemaju nikakva uzajamna potraživanja",
+      "publisher": "Insajder",
+      "url": "https://insajder.net/teme/sofronijevic-za-insajder-danas-potpisan-ugovor-o-raskidu-za-generalstab-ugovorne-strane-nemaju-nikakva-uzajamna-potrazivanja",
+      "published": "2026-11-16",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "nova-2026-11-26-sporazum",
+      "title": "Otkrivamo dokument: Šta piše u Sporazumu o raskidu ugovora sa firmom Trampovog zeta o gradnji kula na mestu Generalštaba",
+      "publisher": "Nova.rs",
+      "url": "https://nova.rs/vesti/biznis/otkrivamo-dokument-sta-pise-u-sporazumu-o-raskidu-ugovora-sa-firmom-trampovog-zeta-o-gradnji-kula-na-mestu-generalstaba",
+      "published": "2026-11-26",
+      "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "danas-2025-12-eagle-hills",
+      "title": "Glavni investitor Beograda na vodi odbio da komentariše Kušnerovo odustajanje od Generalštaba",
+      "publisher": "Danas",
+      "url": "https://www.danas.rs/vesti/ekonomija/investitor-beograd-na-vodi-kusner/",
+      "published": "2025-12",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
