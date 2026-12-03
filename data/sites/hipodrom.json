@@ -255,16 +255,18 @@
     {
       "key": "planning.status",
       "label": "Plan in force",
-      "text": "The General Urban Plan of 2016 is still in force according to Beoland, and the draft General Urban Plan 2041 has not been adopted. No draft on public review was found up to December 2026. Relocation is a planning intention, not a decision.",
+      "text": "Beoland still lists the General Urban Plan adopted on 7 March 2016 as Belgrade’s GUP, while Ministarstvo prostora wrote in February 2026 that Belgrade has no GUP, since a new one was due in 2021. GUP 2041, with a new hippodrome at Ovča in its June 2022 early public review, had not reappeared in public or been adopted by February 2026. Relocation is a planning intention, not a decision.",
       "asOf": "2026-12",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
         "beoland-gup",
-        "ministarstvo-prostora-beograd-2041"
+        "ministarstvoprostora-2026-02-02-pgr-vodic",
+        "ministarstvo-prostora-beograd-2041",
+        "ekapija-2022-gup-2041"
       ],
-      "basis": "matched",
-      "note": "The research note marks the non-adoption of GUP 2041 as an inference “with high probability”. The guide text (hipodrom.js) states it as fact."
+      "basis": "cited",
+      "note": "Beoland carries the 2016 GUP; the Ministarstvo prostora guide (PDF, 2 February 2026) carries “GUP: Ne postoji”, the 2021 deadline and that GUP 2041 has not reappeared since the 2022 early review, and its Beograd 2041 page (updated January 2024) that no draft was presented; eKapija (June 2022) carries Hipodrom Ovča in the GUP 2041 material. The last sentence is our inference from these. Searches up to 3 December 2026 found no later draft or adoption (see LOG4/LOG5), but no source states that, so it is not in the text."
     },
     {
       "key": "planning.gup2041",
@@ -504,22 +506,24 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "No court case concerning the Hippodrome is known. The relocation talk of 2017 met a petition and protests. Relocation appears only in the GUP 2041 draft of 2022, which had still not been adopted in February 2026, and in May 2025 towers were proposed on neighbouring land with an unknown client. In December 2025 the Government began amending the Belgrade Waterfront plan for the neighbouring Radnička / Jugopetrol area after a request to increase housing capacity there.",
+      "text": "The 2017 talk of closing or moving the Hippodrome met a petition and, in February 2018, a protest with horses before the City Assembly. A new hippodrome at Ovča appears in the GUP 2041 material put to early public review in June 2022; that plan had still not been adopted in February 2026. In May 2025 a visualisation studio published renders of four towers by the Hippodrome, beside the Ada Bridge approaches, one version with the racecourse reduced by perhaps half; the client is not known. In December 2025 the Government decided to amend the Belgrade Waterfront plan, including the area between Radnička Street, the Old Sugar Factory complex, the Hippodrome and the Radnička interchange, to raise the share of housing.",
       "value": {
         "level": "dormant"
       },
       "asOf": "2026-02-02",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
         "peticije-2017-spasimo-hipodrom",
         "politika-2018-protest",
-        "n1-2025-05-28-kule",
+        "ekspres-2018-02-26-apel",
+        "ekapija-2022-gup-2041",
         "ministarstvoprostora-2026-02-02-pgr-vodic",
+        "n1-2025-05-28-kule",
         "n1-2025-12-23-bnv-izmene"
       ],
-      "basis": "matched",
-      "note": "The level is our reading of the sources, not a statement by any source. Re-checked 2026-12-02 (queries: “hipodrom Beograd izmeštanje Ovča 2025”, “Beogradski hipodrom 2026 preseljenje”): no new protest, petition or court case about the Hippodrome was found; the 2026 racing season ran at the present site."
+      "basis": "cited",
+      "note": "The level is our reading of the sources, not a statement by any source. The petition page carries the announced closure and housing; Politika (20 February 2018) ties the planned protest to the previous year’s talk of “gašenje ili izmeštanje” and Ekspres (26 February 2018) reports it held; eKapija (June 2022) carries Hipodrom Ovča in GUP 2041 and Ministarstvo prostora (February 2026) that GUP 2041 is not adopted; N1 (28 May 2025) carries the CGI Kite renders and “Ko je naručilac ovog projekta – nije poznato”; N1 (23 December 2025) carries the Government decision and the housing aim. Searches on 2 and 3 December 2026 found no court case, protest or petition about the Hippodrome after 2018; no source states that absence, so it is kept here and not in the text."
     },
     {
       "key": "dispute.relocation2017",
@@ -1246,55 +1250,69 @@
     {
       "name": "Hipódromo de la Zarzuela",
       "place": "Madrid, ES",
-      "relevance": "Racecourse by Arniches, Domínguez and Torroja (1935/1941) with hyperboloid concrete shell canopies cantilevering 12.8 m and 5 cm thick at the edge. Declared a BIC in 2009, restoration finished 2015/16: a model for restoring a modern concrete grandstand.",
+      "relevance": "Racecourse by Arniches, Domínguez and Torroja (project 1934, opened 4 May 1941) whose grandstand roof of hyperboloid reinforced-concrete shells cantilevers 12.80 m and is 5 cm thick at the edges. Declared a BIC (monument) in 2009 and restored by Junquera Arquitectos (competition 2004, works 2008–2015, pelouse recovered in 2016): a model for restoring a modern concrete grandstand.",
       "status": "confirmed",
       "sources": [
-        "docomomo-zarzuela"
+        "docomomo-zarzuela",
+        "hipodromozarzuela-historia",
+        "junquera-zarzuela-rehabilitacion"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "name": "Ippodromo SNAI San Siro",
       "place": "Milan, IT",
-      "relevance": "A protected racecourse by Vietti-Violi (1920); the “Tribuna popolare” was restored in 2021 for more than €3 million and revived with concerts.",
+      "relevance": "Gallop racecourse by Paolo Vietti-Violi and Arrigo Cantoni, in service from 1920 and listed (“sottoposto a vincolo”). Snaitech announced in 2021 more than €3 million for the former “popular” secondary grandstand, which reopened restored as the Tribuna del Trotto on 11 July 2024 with races and a Roberto Vecchioni concert.",
       "status": "confirmed",
       "sources": [
         "lombardia-san-siro",
-        "cavallo-2021-san-siro"
+        "cavallo-2021-san-siro",
+        "ippodromisnai-2024-07-11-tribuna-trotto"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "name": "Hipodrom Stožice",
       "place": "Ljubljana, SI",
-      "relevance": "A racecourse of 1957 (Bloudek) that the city's strategy to 2035 assigns to a football training centre: a warning.",
+      "relevance": "A racecourse built in 1957 in an abandoned bed of the Sava, from a layout drafted by Stanko Bloudek; its facilities have been municipal property since 2011. Ljubljana's sport strategy to 2035 (October 2026) lists “a football training centre and spatial arrangement in the area of the Stožice racecourse” without saying what happens to the track: in this study's reading, a warning.",
       "status": "confirmed",
       "sources": [
+        "kamra-2020-12-28-hipodrom-stozice",
+        "mol-2026-10-strategija-sporta-2035",
         "wiki-sl-stozice",
         "planetnogomet-mol-2035"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "name": "ParisLongchamp",
       "place": "Paris, FR",
-      "relevance": "A new grandstand by Dominique Perrault, opened in 2018.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A new grandstand by Dominique Perrault Architecture replaced the pair of 1960s stands and was inaugurated with its first race on 29 April 2018, while the listed 1921 grandstand beside it was kept.",
+      "status": "confirmed",
+      "sources": [
+        "archrecord-2018-08-01-longchamp"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Tempelhofer Feld",
       "place": "Berlin, DE",
-      "relevance": "An airfield, not a racecourse, kept as open ground by a referendum in 2014: the key precedent for legally protected openness.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "The former Tempelhof airfield (flights ended 2008, open to the public since 2010; a racecourse in 1830 among its earlier uses). After the referendum of 25 May 2014 the ThF law, in force since 25 June 2014, keeps the whole field as open recreation ground: the key precedent for legally protected openness.",
+      "status": "confirmed",
+      "sources": [
+        "berlin-senuvk-tempelhofer-feld"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Kincsem Park",
       "place": "Budapest, HU",
-      "relevance": "Named in the research note as a racecourse precedent, without detail.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Budapest’s racecourse: by its operator’s account an 86 ha site that has been home to Hungarian horse racing since 1925 and holds flat, trotting and greyhound races, with free entry on ordinary race days.",
+      "status": "confirmed",
+      "sources": [
+        "kincsempark-park-en"
+      ],
+      "basis": "cited"
     }
   ],
   "sensitivities": [
@@ -1367,8 +1385,8 @@
     {
       "id": "hipodrom-aerial",
       "file": "media/hipodrom-aerial.jpg",
-      "w": 1920,
-      "h": 968,
+      "w": 1600,
+      "h": 807,
       "author": "Bjoertvedt",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1704,10 +1722,11 @@
       "title": "San Siro, oltre 3 milioni per la mecca del galoppo",
       "publisher": "Cavallo Magazine",
       "url": "https://www.cavallomagazine.it/cultura-equestre/san-siro-oltre-3-milioni-per-la-mecca-del-galoppo",
-      "published": "2021",
+      "published": "2021-03-26",
       "accessed": "2026-12-02",
       "kind": "press",
-      "lang": "it"
+      "lang": "it",
+      "archive": "https://web.archive.org/web/20260609062511/https://www.cavallomagazine.it/cultura-equestre/san-siro-oltre-3-milioni-per-la-mecca-del-galoppo"
     },
     {
       "id": "wiki-sl-stozice",
@@ -1724,7 +1743,7 @@
       "title": "Ljubljana, projekt 2035: infrastruktura",
       "publisher": "Planet Nogomet",
       "url": "https://planetnogomet.si/novice/ljubljana-projekt-2035-infrastruktura-926/",
-      "published": null,
+      "published": "2026-09-18",
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sl"
@@ -1928,6 +1947,86 @@
       "kind": "press",
       "lang": "sr",
       "accessed": "2026-12-02"
+    },
+    {
+      "id": "archrecord-2018-08-01-longchamp",
+      "title": "Longchamp Racecourse by Dominique Perrault Architecture",
+      "publisher": "Architectural Record",
+      "url": "https://www.architecturalrecord.com/articles/13577-longchamp-racecourse-by-dominique-perrault-architecture",
+      "published": "2018-08-01",
+      "kind": "press",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "berlin-senuvk-tempelhofer-feld",
+      "title": "Tempelhofer Feld",
+      "publisher": "Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt, Berlin",
+      "url": "https://www.berlin.de/sen/uvk/natur-und-gruen/stadtgruen/stadtgruen-projekte/tempelhofer-feld/",
+      "published": null,
+      "kind": "official",
+      "lang": "de",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "kincsempark-park-en",
+      "title": "Park – Kincsem Park",
+      "publisher": "Kincsem Nemzeti Kft. (Kincsem Park)",
+      "url": "https://kincsempark.hu/park_en/",
+      "published": null,
+      "kind": "institution",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "hipodromozarzuela-historia",
+      "title": "Bienvenidos e historia",
+      "publisher": "Hipódromo de la Zarzuela S.A.",
+      "url": "https://www.hipodromodelazarzuela.es/en/node/12804",
+      "published": null,
+      "kind": "institution",
+      "lang": "es",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "junquera-zarzuela-rehabilitacion",
+      "title": "Rehabilitación del Hipódromo de la Zarzuela. Madrid",
+      "publisher": "Junquera Arquitectos",
+      "url": "https://junqueraarquitectos.com/projects-archive/rehabilitaciondel-hipodromo-de-la-zarzuela-madrid/",
+      "published": null,
+      "kind": "other",
+      "lang": "es",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "ippodromisnai-2024-07-11-tribuna-trotto",
+      "title": "“Luci a San Siro Trotto Grand Opening” con Roberto Vecchioni",
+      "publisher": "Ippodromi Snai (Snaitech)",
+      "url": "https://www.ippodromisnai.it/luci-a-san-siro-trotto-grand-opening-snaitech-celebra-il-nuovo-volto-dellippodromo-snai-san-siro-con-una-grande-serata-di-sport-musica-e-cultura/",
+      "published": "2024-07-11",
+      "kind": "institution",
+      "lang": "it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "kamra-2020-12-28-hipodrom-stozice",
+      "title": "Hipodrom Stožice in kasaško društvo",
+      "publisher": "Kamra (Mestna knjižnica Ljubljana)",
+      "url": "https://www.kamra.si/en/digital-collections/hipodrom-stozice-in-kasasko-drustvo/",
+      "published": "2020-12-28",
+      "kind": "institution",
+      "lang": "sl",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "mol-2026-10-strategija-sporta-2035",
+      "title": "Strategija športa Mestne občine Ljubljana: Ljubljana je šport 2035",
+      "publisher": "Mestna občina Ljubljana",
+      "url": "https://www.ljubljana.si/assets/Strategija-sporta-2035-v3.pdf",
+      "published": "2026-10",
+      "kind": "official",
+      "lang": "sl",
+      "accessed": "2026-12-03"
     }
   ],
   "provenance": {

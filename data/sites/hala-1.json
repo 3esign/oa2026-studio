@@ -100,30 +100,57 @@
     {
       "key": "origin.constructionStart",
       "label": "Start of construction",
-      "text": "Construction began in June 1955 with the filling of the ground. The decision to renew the Fair was taken on 24 April 1954 and the design competition was held in 1954.",
+      "text": "Construction began in June 1955 with the filling of the ground, after the design competition of 1953–54 and the decision of 24 April 1954 to renew the Fair.",
       "asOf": "1955-06",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "docomomo-2024-05-sajam-registar"
       ],
-      "note": "Settles the dispute: the variant “1954” is the year of the decision and the competition (and the start year given by Wikipedia, 1954–1957); works on site began in June 1955 per DOCOMOMO Serbia.",
+      "note": "Settles the dispute over the start year: “1954” (Wikipedia, 1954–1957) is the year the competition was judged and the decision to renew the Fair was taken; works on site began in June 1955 per DOCOMOMO Serbia. The earlier text said the competition was held in 1954; DOCOMOMO puts its call shortly after 24 November 1953, see origin.competition. Nova.rs (2021) and Wikipedia place a decision on the new fairground in 1953 (13 May 1953 per Wikipedia); this was not resolved.",
       "basis": "cited"
     },
     {
       "key": "origin.authors",
       "label": "Authors",
-      "text": "The 1953 competition was won by Vladeta Maksimović and Milorad Pantović; in the executed design Pantović appears as sole author, with a substantially changed scheme. Olga Divac, who led the company “Belgrade Fair in Construction”, gave him a free hand; the engineers Branko Žeželj (structure, at the IMS Institute) and Milan Krstić joined the design and construction team.",
+      "text": "The design competition of 1953–54 was won by Vladeta Maksimović and Milorad Pantović; in the executed design Pantović appears as sole author, with a substantially changed scheme. Olga Divac, who led the company “Belgrade Fair in Construction”, gave him a free hand; the engineers Branko Žeželj (structure, at the IMS Institute) and Milan Krstić joined the design and construction team.",
       "asOf": "1954/1957",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "wiki-en-belgrade-fair",
         "gradnja-2023-02-24-rusenje",
-        "guinness-dome-record"
+        "guinness-dome-record",
+        "docomomo-2024-05-sajam-registar"
       ],
       "basis": "cited",
-      "note": "The earlier text said the city wanted a more modern expression; Gradnja.rs (24 Feb 2023) says only that the competition was for a new, larger and more modern complex and does not explain why the design changed, so that part was dropped. Žeželj at IMS is from the Guinness entry; a tie of Krstić to IMS was not found. A Danas column (not opened) reportedly lists Krstić among the winning architects."
+      "note": "The earlier text said the city wanted a more modern expression; Gradnja.rs (24 Feb 2023) says only that the competition was for a new, larger and more modern complex and does not explain why the design changed, so that part was dropped. Žeželj at IMS is from the Guinness entry; a tie of Krstić to IMS was not found. A Danas column (not opened) reportedly lists Krstić among the winning architects. On 2026-12-03 “1953 competition” became “competition of 1953–54”: Gradnja.rs dates the call to 1953, DOCOMOMO Serbia gives 21 April 1954 as the deadline for entries and names Žeželj (Hall 1) and Krstić (Halls 2 and 3) as structural engineers; the dates are under origin.competition."
+    },
+    {
+      "key": "origin.competition",
+      "label": "Design competition",
+      "text": "The design competition for the new Fair closed on 21 April 1954 and was won by Vladeta Maksimović and Milorad Pantović. Sources differ on when it was announced: in May 1953, or shortly after the site conditions of 24 November 1953.",
+      "asOf": "1953/1954",
+      "checked": "2026-12-03",
+      "status": "disputed",
+      "sources": [],
+      "variants": [
+        {
+          "text": "Announced in May 1953 (Politika, 2007); Gradnja.rs (2023) and Nova.rs (2021) also date the call to 1953, and Nova.rs says the winner was chosen in 1954.",
+          "sources": [
+            "politika-2007-10-07-kupola",
+            "gradnja-2023-02-24-rusenje",
+            "nova-2021-03-20-sajam-tehnike"
+          ]
+        },
+        {
+          "text": "Announced shortly after the site conditions drawn up by the Urban Planning Institute on 24 November 1953, with entries due by 21 April 1954 (DOCOMOMO Serbia, citing the call published in Čovjek i prostor 1954/1).",
+          "sources": [
+            "docomomo-2024-05-sajam-registar"
+          ]
+        }
+      ],
+      "note": "Added on 2026-12-03 to settle an internal contradiction: origin.authors said “1953 competition”, origin.constructionStart said the competition was held in 1954. The sources agree that it was judged in 1954; only the date of the call differs. If DOCOMOMO’s “shortly after” fell in early 1954, the call itself would be 1954, which no source states."
     },
     {
       "key": "origin.purpose",
@@ -349,13 +376,13 @@
         "year": 2023
       },
       "asOf": "2023-09-13",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "gradnja-2023-09-13-ims"
       ],
       "basis": "cited",
-      "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The two settlement lists (7 stabilised + 1 growing; 5 + 1 + 1 by magnitude) are separate breakdowns in the source, which gives no total; no newer survey was found. Searched 2026-12-02 for newer evidence (queries: “Hala 1 Beogradskog sajma stanje konstrukcije sanacija kupola 2026”, “Belgrade Fair Hall 1 dome structural condition assessment 2025 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”, “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025”); none found: Vreme (12 Sep 2025) only restates the 2023 report, and the IMS reference list names a 2025 principal inspection of Halls 1–4 without findings (https://eng.institutims.rs/2023/04/04/the-centre-for-structures-and-prestressing-references-design/)."
+      "note": "Study by Bojan Ivanković, Bojan Aranđelović and Goran Petrović, reported by Gradnja.rs on 13 Sep 2023. Carbonation depth was assessed; the measured permanent cable force was about 20% above the design value. The damage does not threaten the load-bearing capacity or the stability of the dome; the slab inspection showed a need to monitor possible spreading of the column footings, and Petrović said no serious repair is needed. The source gives two breakdowns: seven stabilised and one still growing (eight columns, the total also given by DOCOMOMO Serbia and Jelić et al. 2024, see fabric.structure), and by magnitude five up to 25 mm plus “the remaining two” (seven columns), so one column is missing from the second breakdown in the source itself; no newer survey was found. Searched 2026-12-02 for newer evidence (queries: “Hala 1 Beogradskog sajma stanje konstrukcije sanacija kupola 2026”, “Belgrade Fair Hall 1 dome structural condition assessment 2025 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”, “IMS institut Beogradski sajam hale 1 2 3 4 pregled 2025”); none found: Vreme (12 Sep 2025) only restates the 2023 report, and the IMS reference list names a 2025 principal inspection of Halls 1–4 without findings (https://eng.institutims.rs/2023/04/04/the-centre-for-structures-and-prestressing-references-design/)."
     },
     {
       "key": "condition.hallsTwoThree",
@@ -395,15 +422,16 @@
       "key": "condition.ground",
       "label": "Ground",
       "current": true,
-      "text": "The settlement history of the columns points to the ground, the alluvium of the Sava, as the sensitive part. The riverbank is a floodplain.",
+      "text": "The ground is the sensitive part: when the hall was built it was a heterogeneous “young fill”, some 50 years old, on the site of the former Bara Venecija, which led to uneven settlement under each column, and the General Urban Plan marks the area as alluvial plain threatened by high groundwater and surface water. In 2023 one main V-column was still settling.",
       "asOf": "2023-09-13",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
+        "docomomo-2024-05-sajam-registar",
         "gradnja-2023-09-13-ims"
       ],
-      "basis": "matched",
-      "note": "The note marks this as part verified, part inferred. High-water levels were not checked. Searched 2026-12-02 for newer evidence (queries: “Beogradski sajam teren aluvijum Save plavno područje geotehnika Beograd na vodi 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”); none found."
+      "basis": "cited",
+      "note": "DOCOMOMO Serbia carries the fill, its uneven settlement and the GUP mapping of alluvial plain under high groundwater; Gradnja.rs (IMS survey, 13 Sep 2023) carries the column still settling; that the ground is the sensitive part is this study’s reading. Dropped: “the alluvium of the Sava” as a stated fact and “the riverbank is a floodplain” (no opened source says it). Searched 2026-12-02 for newer evidence (“Beogradski sajam teren aluvijum Save plavno područje geotehnika Beograd na vodi 2026”, “Хала 1 Београдског сајма стање конструкције оштећења 2026”); none found."
     },
     {
       "key": "dimensions.area",
@@ -484,15 +512,18 @@
     {
       "key": "fabric.structure",
       "label": "Structure",
-      "text": "The dome is made of precast reinforced-concrete ribs with wedge-shaped perforated segments between them, less than 10 cm thick near the crown. The ribs bear on a hollow prestressed ring, which rests on twelve main V-shaped columns.",
+      "text": "The dome is made of precast reinforced-concrete ribs with wedge-shaped perforated segments between them, less than 10 cm thick near the crown. The ribs bear on a hollow prestressed ring, which rests on eight main V-shaped columns.",
       "asOf": "1957",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "gradnja-2023-09-13-ims",
-        "guinness-dome-record"
+        "guinness-dome-record",
+        "docomomo-2024-05-sajam-registar",
+        "fis-2023-12-17-jelic-hala-1"
       ],
-      "basis": "cited"
+      "basis": "cited",
+      "note": "The earlier text said twelve columns; no opened source gives twelve. DOCOMOMO Serbia (the ring “rests on eight V columns”) and Jelić et al. 2024 (“The ring is supported by 8 V-shaped columns”) give eight, and the IMS survey reported by Gradnja.rs (settlement stabilised at seven main V-columns, still growing at one) adds up to eight. Guinness carries the ribs and the 94 m hollow prestressed ring. The number is stated here only; fabric.prestressing no longer repeats it."
     },
     {
       "key": "fabric.layout",
@@ -511,15 +542,15 @@
     {
       "key": "fabric.prestressing",
       "label": "Prestressing system",
-      "text": "The ribs of the dome rest on a prestressed concrete ring carried by eight V-columns; the ring is prestressed with three groups of cables. Its engineer, Branko Žeželj, also patented in 1957 at the IMS Institute the IMS-Žeželj prestressed skeleton system, later exported, among others, to Cuba and Angola.",
+      "text": "The ring on which the ribs of the dome rest is prestressed with three groups of cables. Its engineer, Branko Žeželj, also patented in 1957 at the IMS Institute the IMS-Žeželj prestressed skeleton system, later exported, among others, to Cuba and Angola.",
       "asOf": "1957",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "docomomo-2024-05-sajam-registar",
         "institutims-2025-05-14-solidarity"
       ],
-      "note": "The old text said the cables were high-strength wire with IMS anchors. No opened source names the anchor type used on Hall 1 (a search snippet of a Žeželj memorial volume on kupdf.net says Žeželj developed IMS cables and anchors in general, not for this hall). New Belgrade use of the skeleton system appeared only in search snippets and was dropped from the text. Searched: “Žeželj prednaprezanje IMS kotve Hala 1”, “IMS Žeželj sistem Kuba Angola”.",
+      "note": "The old text said the cables were high-strength wire with IMS anchors. No opened source names the anchor type used on Hall 1 (a search snippet of a Žeželj memorial volume on kupdf.net says Žeželj developed IMS cables and anchors in general, not for this hall). New Belgrade use of the skeleton system appeared only in search snippets and was dropped from the text. Searched: “Žeželj prednaprezanje IMS kotve Hala 1”, “IMS Žeželj sistem Kuba Angola”. On 2026-12-03 the number of V-columns (eight, DOCOMOMO Serbia) was moved to fabric.structure, where the old text said twelve.",
       "basis": "cited"
     },
     {
@@ -535,19 +566,19 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "The Fair is at the centre of the largest urban dispute in Serbia, over Belgrade Waterfront, its special law and EXPO. After the elections of October 2026 the fate of the Fair and of the opera is open. The research note records no court case.",
+      "text": "The Fair is caught between Belgrade Waterfront, which is to spread onto it under the special law of 2015, and EXPO 2027, to whose halls at Surčin the fair is to move. After the elections of 25 October 2026 the Student List announced the suspension of the special laws or their alignment with ordinary law and a thorough review of the EXPO contracts; Danas writes that the change of government has reopened the question of the Fair’s future.",
       "value": {
         "level": "active"
       },
       "asOf": "2026-12-02",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
-        "autonomija-2026-11-03-projekti",
-        "danas-2026-12-02-studentska-lista"
+        "danas-2026-12-02-studentska-lista",
+        "autonomija-2026-11-03-projekti"
       ],
-      "basis": "matched",
-      "note": "The level is our reading of the note, not a statement by any source."
+      "basis": "cited",
+      "note": "Danas (2 Dec 2026) carries the 2015 special law, the spread onto the Fair, the move to the EXPO halls and the reopened question; Autonomija (3 Nov 2026) carries the Student List’s announcements. The level “active” is this study’s reading, and no court case over the Fair was found. Dropped: “the largest urban dispute in Serbia” and “the fate of the opera is open” (neither source says so)."
     },
     {
       "key": "dispute.voices",
@@ -572,18 +603,20 @@
     {
       "key": "access.public",
       "label": "Public access",
-      "text": "Outside events a group visit has to be arranged with the Fair (technical and rental service). Without that, the exterior, the link through Hall 4 and Hall 3 are realistically accessible.",
+      "text": "Hall 1 is open to the public during events held in it: the 64th New Year’s Fair is scheduled there from 11 to 30 December 2026, with free entry. The Fair publishes no visiting hours for Hall 1 outside events, and its contact page lists the managers of Hall 1, so a visit has to be arranged with the Fair.",
       "value": {
         "level": "by-arrangement"
       },
       "asOf": "2026-12-02",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
-        "sajam-calendar-2026"
+        "sajam-2026-novogodisnji-sajam",
+        "sajam-hall-1",
+        "sajam-contact"
       ],
-      "basis": "matched",
-      "note": "The access conditions are the note's own reading. Nobody has contacted the Fair."
+      "basis": "cited",
+      "note": "The New Year’s Fair page carries Hall 1, the dates and the free entry; the Hall 1 page gives a description but no visiting hours; the contact page lists the Hall 1 managers. That a visit must be arranged is this study’s reading; nobody has contacted the Fair. Dropped: “the exterior, the link through Hall 4 and Hall 3 are realistically accessible” and the “technical and rental service” as the contact (no source)."
     },
     {
       "key": "memory.staroSajmiste",
@@ -661,14 +694,28 @@
       "basis": "cited"
     },
     {
+      "date": "1953/1954-04-21",
+      "dateText": "1953 – 21 April 1954",
+      "text": "Design competition for the new Fair, won by Vladeta Maksimović and Milorad Pantović; entries are due by 21 April 1954. Sources differ on whether the call came in May 1953 or shortly after 24 November 1953.",
+      "kind": "origin",
+      "status": "disputed",
+      "sources": [
+        "politika-2007-10-07-kupola",
+        "gradnja-2023-02-24-rusenje",
+        "nova-2021-03-20-sajam-tehnike",
+        "docomomo-2024-05-sajam-registar"
+      ],
+      "basis": "cited"
+    },
+    {
       "date": "1955-06",
-      "text": "Construction begins with the filling of the ground, after the decision of 24 April 1954 to renew the Fair and the design competition of 1954.",
+      "text": "Construction begins with the filling of the ground, after the design competition of 1953–54 and the decision of 24 April 1954 to renew the Fair.",
       "kind": "construction",
       "status": "confirmed",
       "sources": [
         "docomomo-2024-05-sajam-registar"
       ],
-      "dateText": "June 1955 (decision and competition 1954)",
+      "dateText": "June 1955 (competition 1953–54, decision 1954)",
       "basis": "cited"
     },
     {
@@ -1101,81 +1148,123 @@
   ],
   "precedents": [
     {
-      "name": "Torino Esposizioni (Nervi, Salone B)",
+      "name": "Torino Esposizioni (Nervi, Padiglione 2)",
       "place": "Turin, IT",
-      "relevance": "An exhibition hall being converted under the PNRR into a city library and university: a model of public use.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Nervi’s exhibition pavilion, abandoned after the 2006 Winter Olympics, is due to open on 11 December 2026 as the city’s central library, funded mainly from the national plan complementary to the PNRR; works on pavilions 1, 3A and 3B for the Politecnico began in September 2026. A model of public use.",
+      "status": "confirmed",
+      "sources": [
+        "quotidianopiemontese-2026-10-26-vale",
+        "domus-2026-07-08-biblioteca-torino"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Palazzo del Lavoro",
       "place": "Turin, IT",
-      "relevance": "Nervi, 1961; abandoned. A warning.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Nervi’s hall (with Gio Ponti) for the 1961 centenary of Italian unification; by a September 2026 account it has lain in decay for more than 20 years and the new master plan takes no decision on it. A warning.",
+      "status": "confirmed",
+      "sources": [
+        "museotorino-palazzo-lavoro",
+        "ilfatto-2026-09-10-palazzo-lavoro"
+      ],
+      "basis": "cited"
     },
     {
       "name": "CNIT",
       "place": "Paris La Défense, FR",
-      "relevance": "An exhibition shell of 1958 spanning 218 m, turned into a conference, office and shopping complex in 1988–89 and 2009: the risk of commercialisation.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "An exhibition hall of 1958 whose vault rests on three points 218 m apart; gutted in 1989 for offices and a hotel and given shops in 2009, it is now a convention centre with shops and offices: the risk of commercialisation.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-cnit"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Centennial Hall (Hala Stulecia, Jahrhunderthalle)",
       "place": "Wrocław, PL",
-      "relevance": "A dome of 1913 spanning 65 m, World Heritage since 2006, restored 2009–11; it kept its use for events and gained a visitor centre.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Max Berg’s hall of 1911–13, whose 65 m dome was the largest of its kind when built; World Heritage since 2006 and renovated in 2009–11, it still hosts events and has gained a Visitor Centre.",
+      "status": "confirmed",
+      "sources": [
+        "halastulecia-construction",
+        "halastulecia-visitor-centre",
+        "wiki-en-centennial-hall"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Zagreb Fair (Zagrebački Velesajam)",
       "place": "Zagreb, HR",
-      "relevance": "A regional counterpoint: fair pavilions in decline.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A regional counterpoint: on the site it moved to in 1956, some pavilions now hold warehouses, museum depots, sports halls, a school and a kindergarten, while others stand closed and neglected.",
+      "status": "confirmed",
+      "sources": [
+        "uiii-2026-zagrebacki-velesajam-70",
+        "kulturpunkt-2019-01-13-velesajam"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Tempodrom and Kraftwerk",
       "place": "Berlin, DE",
-      "relevance": "Models for events in a large volume.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Event venues in large volumes: the Tempodrom, a hall for concerts, congresses and corporate events, and Kraftwerk Berlin, the 100 m turbine hall of a heating plant closed in 1997, used for exhibitions and events since 2010.",
+      "status": "confirmed",
+      "sources": [
+        "tempodrom-official",
+        "wiki-de-kraftwerk-berlin"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Dongdaemun Stadium and Dongdaemun Design Plaza",
       "place": "Seoul, KR",
-      "relevance": "The stadium was demolished in 2008 for the DDP (Zaha Hadid, 2014), with remains shown in a memorial park: a counter-example of erasing modern heritage.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "The stadium of 1925 was demolished in 2007–08 for the DDP (Zaha Hadid, opened March 2014); the city’s own case study records the criticism that its memory survives only in a small memorial hall and scattered remains in the adjoining park. A counter-example of erasing modern heritage.",
+      "status": "confirmed",
+      "sources": [
+        "seoulsolution-ddp",
+        "wiki-en-dongdaemun-stadium"
+      ],
+      "basis": "cited"
     },
     {
       "name": "F1963",
       "place": "Busan, KR",
-      "relevance": "A Kiswire wire factory, a cultural space since 2016: adaptive reuse of an industrial building.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A Kiswire wire rope factory (1963–2008), reopened in 2016 for the Busan Biennale and now a cultural complex: adaptive reuse of an industrial building.",
+      "status": "confirmed",
+      "sources": [
+        "visitbusan-f1963"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Oil Tank Culture Park",
       "place": "Seoul, KR",
-      "relevance": "Industrial tanks reused as a park in 2017.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Oil storage tanks in Mapo renovated into six spaces for performances, art displays and gatherings; the park was due to open on 1 September 2017.",
+      "status": "confirmed",
+      "sources": [
+        "koreatimes-2017-08-25-oil-tank"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Royal Albert Hall",
       "place": "London, GB",
-      "relevance": "Echo under a dome addressed with diffusers (the “mushrooms”, 1969): the acoustic problem an opera under the dome would face.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "The echo under the dome was tackled in 1969 with fibreglass diffusing discs (the “mushrooms”). Reading of this study: an opera under the dome of Hall 1 would face the same problem.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-royal-albert-hall"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Elbphilharmonie",
       "place": "Hamburg, DE",
-      "relevance": "A “box in a box” for acoustic isolation, the approach of the opera concept.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Both concert halls are box-in-box structures on steel springs, isolated from ship whistles and from the rest of the building: the approach of the opera concept for Hall 1.",
+      "status": "confirmed",
+      "sources": [
+        "ioa-2018-elbphilharmonie-acoustics",
+        "gerb-elbphilharmonie",
+        "archdaily-2024-08-29-wilkinsoneyre"
+      ],
+      "basis": "cited"
     }
   ],
   "sensitivities": [
@@ -1338,7 +1427,8 @@
       "published": null,
       "accessed": "2026-12-02",
       "kind": "other",
-      "lang": "en"
+      "lang": "en",
+      "archive": "https://web.archive.org/web/20260221210804/https://structurae.net/en/structures/belgrade-fair-hall-1"
     },
     {
       "id": "researchgate-hall-1",
@@ -1899,6 +1989,246 @@
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
+    },
+    {
+      "id": "fis-2023-12-17-jelic-hala-1",
+      "title": "Structural integrity analysis of the pre-stressed concrete dome of the Belgrade fair hall 1 (M. Jelić, A. Sedmak, B. Folić, S. Sedmak, M. Aranđelović, R. Folić, D. Radu), Frattura ed Integrità Strutturale 67 (2024) 337–351",
+      "publisher": "Frattura ed Integrità Strutturale (Gruppo Italiano Frattura)",
+      "url": "https://www.fracturae.com/index.php/fis/article/download/4525/3943",
+      "published": "2023-12-17",
+      "kind": "scholarly",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "politika-2007-10-07-kupola",
+      "title": "Kupola kao nebeska (Dana Stanković)",
+      "publisher": "Politika",
+      "url": "https://www.politika.rs/sr/clanak/5286/Kupola-kao-nebeska",
+      "published": "2007-10-07",
+      "kind": "press",
+      "lang": "sr",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "nova-2021-03-20-sajam-tehnike",
+      "title": "Beograd: Preko milion ljudi videlo čuda prvog Sajma tehnike",
+      "publisher": "Nova.rs",
+      "url": "https://nova.rs/auto/mesecautomobila/beograd-preko-milion-ljudi-videlo-cuda-prvog-sajma-tehnike/",
+      "published": "2021-03-20",
+      "kind": "press",
+      "lang": "sr",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "sajam-contact",
+      "title": "Contact",
+      "publisher": "Beogradski sajam",
+      "url": "https://sajam.rs/en/contact/",
+      "published": null,
+      "kind": "institution",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "sajam-hall-1",
+      "title": "Hall 1",
+      "publisher": "Beogradski sajam",
+      "url": "https://sajam.rs/en/about-us/exhibitions-halls/hall-1/",
+      "published": null,
+      "kind": "institution",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "quotidianopiemontese-2026-10-26-vale",
+      "title": "La nuova Biblioteca Centrale di Torino, il Teatro Nuovo e i padiglioni del Politecnico: il direttore dei lavori Maglione racconta il maxi cantiere",
+      "publisher": "Quotidiano Piemontese",
+      "url": "https://www.quotidianopiemontese.it/2026/10/26/biblioteca-vale-torino-inaugurazione/",
+      "published": "2026-10-26",
+      "kind": "press",
+      "lang": "it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "domus-2026-07-08-biblioteca-torino",
+      "title": "Turin is transforming a Pier Luigi Nervi masterpiece into one of Europe’s largest libraries",
+      "publisher": "Domus",
+      "url": "https://www.domusweb.it/en/architecture/gallery/2026/07/08/turin-new-civic-library-redevelopment-nervi-moneo.html",
+      "published": "2026-07-08",
+      "kind": "press",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "museotorino-palazzo-lavoro",
+      "title": "Inaugurazione della sede del Palazzo del Lavoro (1961)",
+      "publisher": "MuseoTorino",
+      "url": "https://www.museotorino.it/view/s/49ddcbfbef554911a24fa083ebf26e72",
+      "published": null,
+      "kind": "institution",
+      "lang": "it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "ilfatto-2026-09-10-palazzo-lavoro",
+      "title": "Per quanto ancora dovremo sopportare lo spettacolo penoso del Palazzo del Lavoro nel degrado? (blog, Donatella D’Angelo)",
+      "publisher": "Il Fatto Quotidiano",
+      "url": "https://www.ilfattoquotidiano.it/2026/09/10/palazzo-lavoro-torino-italia-61-degrado-notizie/8500754/",
+      "published": "2026-09-10",
+      "kind": "press",
+      "lang": "it",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-en-cnit",
+      "title": "Centre of New Industries and Technologies",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Centre_of_New_Industries_and_Technologies",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "halastulecia-construction",
+      "title": "Construction of the Hall",
+      "publisher": "Hala Stulecia (Centennial Hall, Wrocław)",
+      "url": "https://halastulecia.pl/en/about-the-hall/history-of-the-centennial-hall/construction-of-the-hall/",
+      "published": null,
+      "kind": "institution",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "halastulecia-visitor-centre",
+      "title": "Visitor Centre",
+      "publisher": "Hala Stulecia (Centennial Hall, Wrocław)",
+      "url": "https://halastulecia.pl/en/sightseeing/visitor-centre/",
+      "published": null,
+      "kind": "institution",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-en-centennial-hall",
+      "title": "Centennial Hall (Wrocław)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Centennial_Hall_(Wroc%C5%82aw)",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "uiii-2026-zagrebacki-velesajam-70",
+      "title": "Zagrebački velesajam – 70 godina na desnoj obali Save (M. Čavlović, S. Leboš, L. Lovrenčić)",
+      "publisher": "UIII – Udruga za interdisciplinarna i interkulturalna istraživanja",
+      "url": "http://uiii.hr/exhibitions/zagreba",
+      "published": null,
+      "kind": "ngo",
+      "lang": "hr",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "kulturpunkt-2019-01-13-velesajam",
+      "title": "Na pola puta između života i smrti",
+      "publisher": "Kulturpunkt",
+      "url": "https://kulturpunkt.hr/tema/na-pola-puta-izmedu-zivota-i-smrti/",
+      "published": "2019-01-13",
+      "kind": "press",
+      "lang": "hr",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "tempodrom-official",
+      "title": "Tempodrom | Eventlocation Berlin",
+      "publisher": "Tempodrom",
+      "url": "https://www.tempodrom.de/",
+      "published": null,
+      "kind": "other",
+      "lang": "de",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-de-kraftwerk-berlin",
+      "title": "Kraftwerk Berlin",
+      "publisher": "Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Kraftwerk_Berlin",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "de",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "seoulsolution-ddp",
+      "title": "Dongdaemun Design Plaza (DDP)",
+      "publisher": "Seoul Solution (Seoul Metropolitan Government)",
+      "url": "https://www.seoulsolution.kr/en/content/2972",
+      "published": "2014-12-22",
+      "kind": "official",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-en-dongdaemun-stadium",
+      "title": "Dongdaemun Stadium",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dongdaemun_Stadium",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "visitbusan-f1963",
+      "title": "Beat the Heat: Discover Busan’s Cool Indoor Art & Culture Spaces (F1963)",
+      "publisher": "Visit Busan (Busan Tourism Organization)",
+      "url": "https://visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000302002001000&uc_seq=2414",
+      "published": null,
+      "kind": "official",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "koreatimes-2017-08-25-oil-tank",
+      "title": "Oil tank-turned-cultural park to open in Seoul",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20170825/oil-tank-turned-cultural-park-to-open-in-seoul",
+      "published": "2017-08-25",
+      "kind": "press",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-en-royal-albert-hall",
+      "title": "Royal Albert Hall",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Royal_Albert_Hall",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "ioa-2018-elbphilharmonie-acoustics",
+      "title": "Acoustical design of Elbphilharmonie (K. Oguchi, M. Quiquerez, Y. Toyota, Nagata Acoustics), Proceedings of the Institute of Acoustics, Auditorium Acoustics, Hamburg 2018",
+      "publisher": "Institute of Acoustics (copy on akutek.info)",
+      "url": "https://www.akutek.info/Mitt%20Bibliotek/IOA%20Auditorium%20Acoustics%20Hamburg%202018/Additional/papers/p11.pdf",
+      "published": "2018",
+      "kind": "scholarly",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "gerb-elbphilharmonie",
+      "title": "Protecting Elbphilharmonie from sound transmissions",
+      "publisher": "GERB",
+      "url": "https://www.gerb.com/protecting-elbphilharmonie-from-sound-transmissions/",
+      "published": null,
+      "kind": "other",
+      "lang": "en",
+      "accessed": "2026-12-03"
     }
   ],
   "provenance": {

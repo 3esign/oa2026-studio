@@ -278,7 +278,7 @@
     {
       "key": "protection.status",
       "label": "Protection",
-      "text": "None. The complex was a cultural monument from 2005 until the Government decided on 14 November 2024 to remove it from the Central Register (Official Gazette 90/2024 of 15 November; in effect on 23 November according to Wikipedia). A special law in force since 8 November 2025 declares the 2005 decision void, and it had not been repealed by 2 December 2026.",
+      "text": "None. The complex was a cultural monument from 2005 until the Government decided on 14 November 2024 to remove it from the register (Official Gazette 90/2024 of 15 November; in effect on 23 November according to Wikipedia). A special law has been in force since 8 November 2025, and on 18 November 2026 the Student List was still asking the new Assembly to repeal it.",
       "value": {
         "level": "none",
         "since": "2024-11-14"
@@ -287,14 +287,16 @@
       "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
-        "n1-2025-11-07-lex-specialis",
-        "reri-2024-brisanje",
-        "n1-2026-11-plan-studentske-liste",
         "danas-2024-11-19-strucna-sluzba",
-        "wiki-en-general-staff"
+        "reri-2024-brisanje",
+        "wiki-en-general-staff",
+        "n1-2025-11-07-lex-specialis",
+        "021-2025-12-03-tumacenje",
+        "kurir-2026-11-18-van-snage",
+        "vreme-2026-11-19-studenti"
       ],
-      "basis": "matched",
-      "note": "The decision date (14 November 2024) and the Gazette number come from the Institute staff statement (Danas, 19 November 2024) and RERI; the 23 November entry into force comes only from Wikipedia, and Gazette 90/2024 was not opened. value.since is the decision date, matching the timeline. The special law is confirmed by two or more sources. That protection still did not exist on 2 December 2026 is the note's inference from those sources, since no repeal was found."
+      "basis": "cited",
+      "note": "The 2005 listing (decision of 22 December 2005, Gazette 115/05) and the decision of 14 November 2024 rest on the Institute staff statement (Danas) and RERI, Gazette 90/2024 of 15 November on RERI, the 23 November entry into force on Wikipedia alone, the adoption of the special law on 7 November 2025 on N1 and its entry into force the next day on 021, and the call of 18 November 2026 to repeal it on Kurir and Vreme; that the complex was still unprotected in early December 2026 is the inference, since no repeal or new listing was found."
     },
     {
       "key": "dispute.unlawfulDelisting",
@@ -589,19 +591,20 @@
     {
       "key": "access.public",
       "label": "Public access",
-      "text": "Exterior only, from public ground. The complex is military property, and in January 2026 the Ministry of Defence warned of a risk of further collapse onto pedestrians.",
+      "text": "Exterior only, from public ground. The Ministry of Defence still uses part of the complex, a soldier stopped a press crew from photographing it in May 2025, and in January 2026 the ministry wrote that further collapse could endanger traffic and the lives of passers-by.",
       "value": {
         "level": "exterior-only"
       },
       "asOf": "2026-01-29",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
-        "021-2026-01-29-stabilnost",
-        "nova-2025-fotografisanje"
+        "b92-2026-10-05-banjica",
+        "nova-2025-fotografisanje",
+        "021-2026-01-29-stabilnost"
       ],
-      "basis": "matched",
-      "note": "The note gives no statement on access; the level follows from military use and the stability warning."
+      "basis": "cited",
+      "note": "Use of part of the complex by the ministry rests on B92 (5 October 2026), the photography ban on Nova.rs (18 May 2025) and the collapse warning on the ministry letter quoted by 021 (29 January 2026); no source states the access level, which is the inference."
     },
     {
       "key": "access.photography",
@@ -1255,37 +1258,56 @@
     {
       "name": "Old Bridge (Stari most)",
       "place": "Mostar, BA",
-      "relevance": "Reconstruction “as it was”, completed in 2004.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Destroyed in 1993 and rebuilt as close as possible to the original, with the same technology and materials; reopened on 23 July 2004.",
+      "status": "confirmed",
+      "sources": [
+        "unesco-whc-946-mostar",
+        "wiki-en-stari-most"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Vijećnica",
       "place": "Sarajevo, BA",
-      "relevance": "Reconstruction “as it was”; reopened in 2014.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Burned in August 1992; rebuilt between 1996 and 2014 to the original documentation and ceremonially reopened on 9 May 2014.",
+      "status": "confirmed",
+      "sources": [
+        "vijecnica-ba-pocetna"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Kaiser-Wilhelm-Gedächtniskirche",
       "place": "Berlin, DE",
-      "relevance": "The war wound kept beside a new layer: Egon Eiermann, 1959–63.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "The war-scarred tower ruin of the old church (1895/1943) kept at the centre of a new ensemble by Egon Eiermann: church and belfry 1959–61, chapel 1963.",
+      "status": "confirmed",
+      "sources": [
+        "kwg-gebaeude-1895-1963",
+        "kwg-turmruine"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Reichstag",
       "place": "Berlin, DE",
-      "relevance": "Critical reconstruction and new use (Foster, 1999), with the graffiti of Soviet soldiers kept.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Converted by Norman Foster for the Bundestag, which took the building over on 19 April 1999; the Red Army graffiti of 1945 found during the works were conserved and left visible.",
+      "status": "confirmed",
+      "sources": [
+        "bundestag-graffiti-flyer",
+        "bundestag-reichstagsgebaeude-einheit"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Hotel Jugoslavija",
       "place": "Belgrade, RS",
-      "relevance": "Local counter-example: also hit in 1999, and disputed over demolition and replacement. Its current state was not checked.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Local counter-example: damaged in the 1999 NATO bombing and dropped in 2011 from the list of buildings eligible for protection, it was being demolished from January 2025 for a high-rise project.",
+      "status": "confirmed",
+      "sources": [
+        "birn-2024-09-12-hotel-jugoslavija",
+        "creativesunite-2025-01-22-jugoslavija"
+      ],
+      "basis": "cited"
     }
   ],
   "sensitivities": [
@@ -1296,7 +1318,7 @@
     "Do not carry or wear the symbols of any side on site.",
     "Work on the site considers scenarios (restoration, partial restoration, memorial ruin, new use) and does not take sides.",
     "Avoid images that turn the ruin into a spectacle.",
-    "Military property: photograph only from public ground and only the facades; stop at once if security asks. Do not enter any part of the complex."
+    "In military use: the Ministry of Defence still uses part of the complex, and in May 2025 a soldier stopped a press crew from photographing it. Photograph only from public ground and only the facades; stop at once if security asks. Do not enter any part of the complex."
   ],
   "open": [
     {
@@ -1899,6 +1921,97 @@
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
+    },
+    {
+      "id": "unesco-whc-946-mostar",
+      "title": "Old Bridge Area of the Old City of Mostar",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/946/",
+      "archive": "https://web.archive.org/web/20251230130938/https://whc.unesco.org/en/list/946/",
+      "published": null,
+      "kind": "registry",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "wiki-en-stari-most",
+      "title": "Stari Most",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Stari_Most",
+      "published": null,
+      "kind": "encyclopedia",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "vijecnica-ba-pocetna",
+      "title": "Vijećnica (službena stranica, istorijat i obnova)",
+      "publisher": "JP Sarajevo d.o.o.",
+      "url": "https://vijecnica.ba/",
+      "published": null,
+      "kind": "institution",
+      "lang": "bs",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "kwg-gebaeude-1895-1963",
+      "title": "Die Gebäude 1895–1963",
+      "publisher": "Kaiser-Wilhelm-Gedächtnis-Kirche Berlin",
+      "url": "https://gedaechtniskirche-berlin.de/geschichte/das-kirchen-ensemble/gebaeude-1895-1963",
+      "published": null,
+      "kind": "institution",
+      "lang": "de",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "bundestag-graffiti-flyer",
+      "title": "Art at the German Bundestag: Cyrillic graffiti",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/690546/flyer_graffiti_en.pdf",
+      "published": null,
+      "kind": "official",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "bundestag-reichstagsgebaeude-einheit",
+      "title": "Reichstagsgebäude der Einheit",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/parlament/geschichte/schauplaetze/plenarbereich_reichstagsgebaeude",
+      "published": null,
+      "kind": "official",
+      "lang": "de",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "birn-2024-09-12-hotel-jugoslavija",
+      "title": "Businesses Abandon Belgrade's Iconic Hotel Jugoslavija as Demolition Looms",
+      "publisher": "Balkan Insight (BIRN)",
+      "url": "https://balkaninsight.com/2024/09/12/businesses-abandon-belgrades-iconic-hotel-jugoslavija-as-demolition-looms/",
+      "published": "2024-09-12",
+      "kind": "press",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "creativesunite-2025-01-22-jugoslavija",
+      "title": "The Jugoslavija Hotel is being demolished, and Belgrade is rapidly uprooting the modernist legacy of the socialist era",
+      "publisher": "Creatives Unite",
+      "url": "https://creativesunite.eu/article/the-jugoslavija-hotel-is-being-demolished-and-belgrade-is-rapidly-uprooting-the-modernist-legacy-of-the-socialist-era",
+      "published": "2025-01-22",
+      "kind": "other",
+      "lang": "en",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "kwg-turmruine",
+      "title": "Die alte Turmruine | 1895 / 1943",
+      "publisher": "Kaiser-Wilhelm-Gedächtnis-Kirche Berlin",
+      "url": "https://gedaechtniskirche-berlin.de/geschichte/das-kirchen-ensemble/gebaeude-1895-1963/die-turmruine",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "de"
     }
   ],
   "provenance": {

@@ -387,19 +387,22 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "No court case is known. The 2024 sale was contested by activists, and in July 2026 the change of the theatre's director renewed public criticism. The owner has published nothing.",
+      "text": "No court case was found in the sources checked. Before the 2024 sale a civic group appealed to the Government to stop it; in July 2026, when Ljubiša Ristić was moved from KPGT to Atelje 212, the sale of the complex together with the theatre was publicly criticised again, and by then nothing had been carried out on the site.",
       "value": {
         "level": "dormant"
       },
-      "asOf": "2026-07-24",
-      "checked": "2026-12-02",
+      "asOf": "2026-07-26",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
+        "masina-2024-05-13-apel",
         "vreme-2024-06-11-obecanje",
-        "danas-2026-07-24-sesic"
+        "vreme-2026-07-26-jovanov",
+        "danas-2026-07-24-sesic",
+        "nova-2026-07-05-sns-biznismeni"
       ],
-      "basis": "matched",
-      "note": "The level is our reading of the press, not a statement by any source."
+      "basis": "cited",
+      "note": "Mašina (13 May 2024) carries the Beograd u pokretu appeal, Vreme (11 June 2024) the sale to Vrenje, Vreme (26 July 2026) the change of director, Danas (24 July 2026) the criticism by Milena Dragićević Šešić, and Nova.rs (5 July 2026) the statement that nothing had been carried out; the level \"dormant\" and the absence of a court case are our reading of these sources, not a statement by any of them."
     },
     {
       "key": "dispute.criticism",
@@ -828,6 +831,16 @@
       "basis": "cited"
     },
     {
+      "date": "2024-11-06",
+      "text": "A fire breaks out in the Old Sugar Factory. Ten firefighters put it out before it spreads; according to unofficial reports nobody is hurt, the cause is being established and the prosecutor is informed.",
+      "kind": "damage",
+      "status": "confirmed",
+      "sources": [
+        "nova-2024-11-06-pozar"
+      ],
+      "basis": "cited"
+    },
+    {
       "date": "2025-10-06",
       "text": "The Government decree amending the Belgrade Waterfront spatial plan is published (Official Gazette 86/2025). On the right bank the plan now reaches “do Šećerane” (up to the Sugar Factory); the complex itself is the boundary, not part of the plan.",
       "kind": "planning",
@@ -997,68 +1010,97 @@
     {
       "name": "Zollverein",
       "place": "Essen, DE",
-      "relevance": "A coal mine and coking plant kept whole and given cultural uses; World Heritage since 2001.",
-      "status": "unverified",
+      "relevance": "A coal mine and coking plant (mining ended in 1986) whose complete installations survive through adaptive reuse; the 100-ha site now also hosts art and culture. World Heritage since 2001.",
+      "status": "confirmed",
       "sources": [
-        "unesco-zollverein"
+        "unesco-zollverein",
+        "zollverein-home"
       ],
-      "basis": "matched"
+      "basis": "cited"
     },
     {
       "name": "Gas Works Park",
       "place": "Seattle, US",
-      "relevance": "Bioremediation of contaminated ground made part of a public park; the closest analogy for the contamination here.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A gasworks (1906–1956) turned into a public park by Richard Haag in the 1970s, keeping plant remnants and treating the contaminated soil partly by bioremediation; the closest analogy for the contamination here.",
+      "status": "confirmed",
+      "sources": [
+        "historylink-2020-03-19-gas-works-park"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Suikerfabriek (Suikerterrein)",
       "place": "Groningen, NL",
-      "relevance": "A former sugar factory site used for temporary urbanism.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A sugar factory site (1914–2008), demolished after closure; the city bought the land and let it out for temporary creative use, with contracts running to 2030, before a new district is built.",
+      "status": "confirmed",
+      "sources": [
+        "gebiedsontwikkeling-2023-12-04-suikerterrein"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Center Rog",
       "place": "Ljubljana, SI",
-      "relevance": "A former factory, long a squat in conflict with the city, reopened as a city-run centre in 2023.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A former bicycle factory bought by the city in 2000 and squatted from 2006; after a court dispute and the eviction of January 2021 it reopened in 2023 as a creative centre founded by the city.",
+      "status": "confirmed",
+      "sources": [
+        "eurocities-2025-07-01-center-rog",
+        "wiki-en-center-rog"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Tobacco City",
       "place": "Plovdiv, BG",
-      "relevance": "A protected industrial quarter under pressure from private owners.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A precinct of privately owned 1920s tobacco warehouses, part of Plovdiv’s European Capital of Culture 2019 programme; in 2016 an owner began demolishing one until citizens stopped it, and a fire badly damaged others meant to be protected.",
+      "status": "confirmed",
+      "sources": [
+        "balkaninsight-2016-03-08-plovdiv",
+        "sofiaglobe-2016-08-21-tobacco-town"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Kineska četvrt (Chinese Quarter)",
       "place": "Novi Sad, RS",
-      "relevance": "A former factory district turned into a cultural quarter.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A former factory site (Kramer, later Petar Drapšin) taken over by artists and craftsmen, rebuilt by the city as the Creative District and used for culture since the 2022 European Capital of Culture year.",
+      "status": "confirmed",
+      "sources": [
+        "vreme-2018-06-27-kineska-cetvrt",
+        "rtv-2025-04-02-kreativni-distrikt"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Westergasfabriek",
       "place": "Amsterdam, NL",
-      "relevance": "A gasworks adapted for culture after remediation.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A gasworks closed in 1967 and left heavily contaminated; artists used it from the early 1990s, and in 2003 it reopened as a cultural park after the ground was sanitised.",
+      "status": "confirmed",
+      "sources": [
+        "westergas-history"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Matadero",
       "place": "Madrid, ES",
-      "relevance": "A municipal slaughterhouse adapted in phases as a cultural centre.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Madrid’s municipal slaughterhouse (in use 1924–1996), whose southern part the City Council has converted pavilion by pavilion into a contemporary arts centre since 2005–2006.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-es-matadero-madrid"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Sewoon Sangga",
       "place": "Seoul, KR",
-      "relevance": "A megastructure revived through makers and small industry.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "Kim Swoo-geun’s late-1960s megastructure of shops, workshops and housing, once slated for demolition; from 2015 the city renewed it while keeping its repair trades and small industry, adding walkways and makerspaces.",
+      "status": "confirmed",
+      "sources": [
+        "seoul-2015-03-04-sewoon",
+        "dezeen-2018-01-04-sewoon"
+      ],
+      "basis": "cited"
     }
   ],
   "sensitivities": [
@@ -1377,7 +1419,7 @@
       "publisher": "UNESCO World Heritage Centre",
       "url": "https://whc.unesco.org/en/list/975",
       "published": null,
-      "accessed": "2026-12-02",
+      "accessed": "2026-12-03",
       "kind": "official",
       "lang": "en"
     },
@@ -1698,6 +1740,146 @@
       "url": "https://biznis.rs/vesti/srbija/izmenama-prostornog-plana-39-hektara-uz-savu-ulazi-u-projekat-beograd-na-vodi/",
       "published": "2025-12-22",
       "accessed": "2026-12-02",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "zollverein-home",
+      "title": "Zollverein UNESCO World Heritage Site",
+      "publisher": "Stiftung Zollverein",
+      "url": "https://www.zollverein.de/en/",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "historylink-2020-03-19-gas-works-park",
+      "title": "Gas Works Park (Seattle)",
+      "publisher": "HistoryLink.org (Essay 20978)",
+      "url": "https://www.historylink.org/File/20978",
+      "published": "2020-03-19",
+      "accessed": "2026-12-03",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "gebiedsontwikkeling-2023-12-04-suikerterrein",
+      "title": "Cultuur & GO #10 Suikerterrein Groningen: laboratorium voor de stad",
+      "publisher": "Gebiedsontwikkeling.nu",
+      "url": "https://www.gebiedsontwikkeling.nu/artikelen/cultuur-go-10-suikerterrein-groningen-laboratorium-voor-de-stad/",
+      "published": "2023-12-04",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "nl"
+    },
+    {
+      "id": "eurocities-2025-07-01-center-rog",
+      "title": "Center Rog: Ljubljana’s creative hub",
+      "publisher": "Eurocities",
+      "url": "https://eurocities.eu/stories/center-rog-ljubljanas-creative-hub/",
+      "published": "2025-07-01",
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-en-center-rog",
+      "title": "Center Rog",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Center_Rog",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "balkaninsight-2016-03-08-plovdiv",
+      "title": "Bulgarians Form Human Chain to Halt Demolition",
+      "publisher": "Balkan Insight",
+      "url": "https://balkaninsight.com/2016/03/08/bulgarians-outraged-at-demolishing-of-iconic-building-in-plovdiv-03-07-2016/bi/bulgaria/",
+      "published": "2016-03-08",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "sofiaglobe-2016-08-21-tobacco-town",
+      "title": "Public outrage over inferno at Plovdiv’s ‘Tobacco Town’ warehouses",
+      "publisher": "The Sofia Globe",
+      "url": "https://sofiaglobe.com/2016/08/21/public-outrage-over-inferno-at-plovdivs-tobacco-town-warehouses/",
+      "published": "2016-08-21",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "vreme-2018-06-27-kineska-cetvrt",
+      "title": "Buduće jezgro kreativne industrije",
+      "publisher": "Vreme",
+      "url": "https://vreme.com/kultura/buduce-jezgro-kreativne-industrije/",
+      "published": "2018-06-27",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "rtv-2025-04-02-kreativni-distrikt",
+      "title": "Mićin i Gojkovićeva obišli Kreativni distrikt",
+      "publisher": "Radio-televizija Vojvodine",
+      "url": "https://www.rtv.rs/sr_lat/vojvodina/novi-sad/micin-i-gojkoviceva-obisli-kreativni-distrikt_1618115.html",
+      "published": "2025-04-02",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "sr"
+    },
+    {
+      "id": "westergas-history",
+      "title": "History",
+      "publisher": "Westergas",
+      "url": "https://westergas.nl/en/history/",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "wiki-es-matadero-madrid",
+      "title": "Matadero Madrid",
+      "publisher": "Wikipedia (Spanish)",
+      "url": "https://es.wikipedia.org/wiki/Matadero_Madrid",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "encyclopedia",
+      "lang": "es"
+    },
+    {
+      "id": "seoul-2015-03-04-sewoon",
+      "title": "Seoul to reinvigorate Sewoon Sangga with ‘Urban Regeneration Plan’",
+      "publisher": "Seoul Metropolitan Government",
+      "url": "https://english.seoul.go.kr/seoul-reinvigorate-sewoon-sangga-urban-regeneration-plan/",
+      "published": "2015-03-04",
+      "accessed": "2026-12-03",
+      "kind": "official",
+      "lang": "en"
+    },
+    {
+      "id": "dezeen-2018-01-04-sewoon",
+      "title": "Owen Hatherley: “What is happening at Sewoon Sangga is extraordinary”",
+      "publisher": "Dezeen",
+      "url": "https://www.dezeen.com/2018/01/04/owen-hatherley-sewoon-sangga-seoul-extraordinary-revamp-brutalist-megastructure/",
+      "published": "2018-01-04",
+      "accessed": "2026-12-03",
+      "kind": "press",
+      "lang": "en"
+    },
+    {
+      "id": "nova-2024-11-06-pozar",
+      "title": "Izbio požar u Staroj šećerani: Stanari obližnje zgrade pozvali vatrogasce, sa stihijom se borilo njih 10",
+      "publisher": "Nova.rs",
+      "url": "https://nova.rs/vesti/hronika/izbio-pozar-u-staroj-secerani-stanari-obliznje-zgrade-pozvali-vatrogasce-sa-stihijom-se-borilo-njih-10/",
+      "published": "2024-11-06",
+      "accessed": "2026-12-03",
       "kind": "press",
       "lang": "sr"
     }

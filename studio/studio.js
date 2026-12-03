@@ -67,7 +67,7 @@
   function srcList(refs, emptyText) {
     if (!refs || !refs.length) return '<ul class="srcs"><li class="none">' + esc(emptyText || 'No source') + '</li></ul>';
     return '<ul class="srcs">' + refs.map(function (r) {
-      return '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(r.title) + '">' + esc(r.publisher) + (r.published ? ', ' + esc(fmtDate(r.published)) : '') + '</a> · <a href="#/sources?u=' + encodeURIComponent(r.url) + '" title="Where else this source is used">uses</a></li>';
+      return '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(r.title) + '">' + esc(r.publisher) + (r.published ? ', ' + esc(fmtDate(r.published)) : '') + '</a>' + (r.archive ? ' · <a href="' + esc(r.archive) + '" target="_blank" rel="noopener noreferrer" title="Copy in the Internet Archive">archived</a>' : '') + ' · <a href="#/sources?u=' + encodeURIComponent(r.url) + '" title="Where else this source is used">uses</a></li>';
     }).join('') + '</ul>';
   }
   function valueTag(c) {
@@ -382,7 +382,7 @@
     var u = USES[r.url] || [];
     var claims = u.filter(function (x) { return x.kind === 'claim'; }), events = u.filter(function (x) { return x.kind === 'event'; }), precs = u.filter(function (x) { return x.kind === 'precedent'; });
     var h = '<div class="src-item"><div class="t"><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + '</a></div>';
-    h += '<div class="m">' + esc(r.publisher) + (r.published ? ' · ' + esc(fmtDate(r.published)) : ' · undated') + ' · ' + esc(r.kind) + ' · ' + esc(r.lang) + ' · ' + r.sites.map(function (id) { return siteLink(id); }).join(' ') + '</div>';
+    h += '<div class="m">' + esc(r.publisher) + (r.published ? ' · ' + esc(fmtDate(r.published)) : ' · undated') + ' · ' + esc(r.kind) + ' · ' + esc(r.lang) + (r.archive ? ' · <a href="' + esc(r.archive) + '" target="_blank" rel="noopener noreferrer">archived copy</a>' : '') + ' · ' + r.sites.map(function (id) { return siteLink(id); }).join(' ') + '</div>';
     h += '<details' + (u.length <= 3 ? ' open' : '') + '><summary>Carries ' + claims.length + ' claim' + (claims.length === 1 ? '' : 's') + ', ' + events.length + ' event' + (events.length === 1 ? '' : 's') + (precs.length ? ', ' + precs.length + ' precedent' + (precs.length === 1 ? '' : 's') : '') + '</summary><ul class="uses">';
     claims.forEach(function (x) { h += '<li>' + siteLink(x.c.site) + ' · <a href="#/site/' + x.c.site + '/c/' + encodeURIComponent(x.c.key) + '">' + esc(x.c.label) + '</a> ' + chip(x.c.status) + '</li>'; });
     events.forEach(function (x) { h += '<li>' + siteLink(x.e.site) + ' · <a href="#/timeline?sites=' + x.e.site + '&e=' + x.e.idx + '">' + esc(fmtDate(x.e.date)) + '</a>: ' + esc(x.e.text.length > 110 ? x.e.text.slice(0, 108) + '…' : x.e.text) + '</li>'; });

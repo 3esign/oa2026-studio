@@ -109,6 +109,7 @@ function validateSite(d, fileName) {
     srcIds.add(s.id);
     if (!isStr(s.title)) err(`${w}: title is required`);
     if (!isStr(s.publisher)) err(`${w}: publisher is required`);
+    if (s.archive !== undefined && !/^https:\/\/web\.archive\.org\//.test(s.archive)) err(`${w}: archive must be a https://web.archive.org/ URL`);
     if (!isStr(s.url) || !/^https?:\/\//.test(s.url)) err(`${w}: url must be http(s)`);
     else { if (urls.has(s.url)) warn(`${w}: same url as "${urls.get(s.url)}"`); urls.set(s.url, s.id); }
     if (s.published !== null && !isDate(s.published)) err(`${w}: published must be a date or null`);

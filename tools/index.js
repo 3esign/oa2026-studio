@@ -32,9 +32,9 @@ let lastChecked = '';
 
 for (const d of sites) {
   const src = srcOf(d);
-  const refs = (ids) => (ids || []).map((id) => ({ id, title: src.get(id).title, publisher: src.get(id).publisher, url: src.get(id).url, published: src.get(id).published }));
+  const refs = (ids) => (ids || []).map((id) => ({ id, title: src.get(id).title, publisher: src.get(id).publisher, url: src.get(id).url, published: src.get(id).published, archive: src.get(id).archive || null }));
   for (const s of d.sources) {
-    const e = sourcesByUrl.get(s.url) || { url: s.url, title: s.title, publisher: s.publisher, published: s.published, kind: s.kind, lang: s.lang, sites: [] };
+    const e = sourcesByUrl.get(s.url) || { url: s.url, title: s.title, publisher: s.publisher, published: s.published, archive: s.archive || null, kind: s.kind, lang: s.lang, sites: [] };
     if (!e.sites.includes(d.id)) e.sites.push(d.id);
     sourcesByUrl.set(s.url, e);
   }
@@ -92,26 +92,26 @@ fs.writeFileSync(path.join(ROOT, 'build', 'index.json'), JSON.stringify(index, n
 const L = [];
 const total = count(claims, (c) => c.status);
 const n = (o, k) => o[k] || 0;
-L.push('# Popis tvrdnji');
+L.push('# Claims register');
 L.push('');
-L.push(`Generisano iz \`data/sites/*.json\` komandom \`node tools/index.js\`. Stanje provere: ${lastChecked}. Ne uređuje se ručno.`);
+L.push(`Generated from \`data/sites/*.json\` by \`node tools/index.js\`. Last checked: ${lastChecked}. Do not edit by hand.`);
 L.push('');
-L.push('Status važi za tvrdnju, ne za lokaciju. Statusi su prvo preneti iz beleški istraživanja od 2. 12. 2026. Zatim su izvori stvarno otvoreni u četiri kruga provere (2–3. 12. 2026): neproverene i sporne tvrdnje, potvrđene tvrdnje sa izvorom pripisanim po temi, svi događaji na vremenskoj osi i zastarele tvrdnje o sadašnjem stanju. „Potvrđeno“ znači da otvoreni izvor to navodi. Veza „matched“ znači da izvor nije vezan za tvrdnju u belešci; takvih je još nekoliko, uglavnom kod zaključaka.');
+L.push('A status belongs to a claim, not to a site. Statuses were first carried over from the research notes of 2 December 2026. The sources were then opened and read in five rounds of checking (2–3 December 2026): unverified and disputed claims, confirmed claims whose source had been assigned by topic, every timeline event, stale claims about the present state, and finally precedents and conclusions. “Confirmed” means that an opened source says so. A “matched” link means the source was assigned by topic and the link between claim and source was not recorded.');
 L.push('');
-L.push('## Zbir');
+L.push('## Summary');
 L.push('');
-L.push('| Lokacija | Tvrdnji | Potvrđeno | Sporno | Izvedeno | Neprovereno | Nedostaje | Zastarelo | Izvor pripisan po temi | Događaja | Izvora |');
+L.push('| Site | Claims | Confirmed | Disputed | Inferred | Unverified | Missing | Stale | Source matched by topic | Events | Sources |');
 L.push('|---|---|---|---|---|---|---|---|---|---|---|');
 for (const s of siteSummary) {
   const mine = claims.filter((c) => c.site === s.id);
   const b = s.counts.byStatus;
-  L.push(`| ${s.names.sr} | ${mine.length} | ${n(b, 'confirmed')} | ${n(b, 'disputed')} | ${n(b, 'inferred')} | ${n(b, 'unverified')} | ${n(b, 'missing')} | ${s.counts.stale} | ${mine.filter((c) => c.status === 'confirmed' && c.basis === 'matched').length} | ${s.counts.events} | ${s.counts.sources} |`);
+  L.push(`| ${s.names.en || s.names.sr} | ${mine.length} | ${n(b, 'confirmed')} | ${n(b, 'disputed')} | ${n(b, 'inferred')} | ${n(b, 'unverified')} | ${n(b, 'missing')} | ${s.counts.stale} | ${mine.filter((c) => c.basis === 'matched').length} | ${s.counts.events} | ${s.counts.sources} |`);
 }
-L.push(`| **Ukupno** | **${claims.length}** | **${n(total, 'confirmed')}** | **${n(total, 'disputed')}** | **${n(total, 'inferred')}** | **${n(total, 'unverified')}** | **${n(total, 'missing')}** | **${claims.filter((c) => c.stale).length}** | **${claims.filter((c) => c.status === 'confirmed' && c.basis === 'matched').length}** | **${timeline.length}** | **${index.sources.length}** |`);
+L.push(`| **Total** | **${claims.length}** | **${n(total, 'confirmed')}** | **${n(total, 'disputed')}** | **${n(total, 'inferred')}** | **${n(total, 'unverified')}** | **${n(total, 'missing')}** | **${claims.filter((c) => c.stale).length}** | **${claims.filter((c) => c.basis === 'matched').length}** | **${timeline.length}** | **${index.sources.length}** |`);
 L.push('');
-L.push('- **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.');
-L.push('- **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.');
-L.push(`- **Nezavisno proverene tvrdnje:** ${claims.filter((c) => c.crossChecked).map((c) => `\`${c.site}/${c.key}\``).join(', ') || 'nijedna'}.`);
+L.push('- **Stale:** a claim about the present state whose newest evidence is more than 18 months old.');
+L.push('- **Source matched by topic:** a claim whose source was taken from the site’s source list because it covers the topic, without a recorded link between the claim and the source. These are the first to recheck.');
+L.push(`- **Independently cross-checked claims:** ${claims.filter((c) => c.crossChecked).map((c) => `\`${c.site}/${c.key}\``).join(', ') || 'none'}.`);
 L.push('');
 const link = (r) => `[${r.publisher}${r.published ? ', ' + r.published : ''}](${r.url})`;
 const section = (title, pick, render) => {
@@ -122,44 +122,44 @@ const section = (title, pick, render) => {
     const mine = claims.filter((c) => c.site === s.id && pick(c));
     if (!mine.length) continue;
     any = true;
-    L.push(`### ${s.names.sr}`);
+    L.push(`### ${s.names.en || s.names.sr}`);
     L.push('');
     for (const c of mine) render(c);
     L.push('');
   }
-  if (!any) { L.push('Nema.'); L.push(''); }
+  if (!any) { L.push('None.'); L.push(''); }
 };
-section('Sporno: izvori se ne slažu', (c) => c.status === 'disputed', (c) => {
+section('Disputed: the sources disagree', (c) => c.status === 'disputed', (c) => {
   L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}`);
-  for (const v of c.variants) L.push(`  - ${v.text}${v.sources.length ? ' ' + v.sources.map(link).join(', ') : ' *(bez izvora)*'}`);
-  if (c.note) L.push(`  - Napomena: ${c.note}`);
+  for (const v of c.variants) L.push(`  - ${v.text}${v.sources.length ? ' ' + v.sources.map(link).join(', ') : ' *(no source)*'}`);
+  if (c.note) L.push(`  - Note: ${c.note}`);
 });
-section('Nedostaje: poznate praznine', (c) => c.status === 'missing', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}`));
-section('Neprovereno: tvrdi se, izvor nije nađen ili nije zapisan', (c) => c.status === 'unverified', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}${c.note ? ' — ' + c.note : ''}`));
-section('Izvedeno: zaključak, ne navod izvora', (c) => c.status === 'inferred', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}`));
-section('Zastarelo: sadašnje stanje sa dokazom starijim od 18 meseci', (c) => c.stale, (c) => L.push(`- **${c.label}** (\`${c.key}\`), dokaz iz ${c.asOf}: ${c.text}`));
+section('Missing: known gaps', (c) => c.status === 'missing', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}`));
+section('Unverified: claimed, no source found or recorded', (c) => c.status === 'unverified', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}${c.note ? ' — ' + c.note : ''}`));
+section('Inferred: a conclusion, not a statement of a source', (c) => c.status === 'inferred', (c) => L.push(`- **${c.label}** (\`${c.key}\`): ${c.text}`));
+section('Stale: present state with evidence older than 18 months', (c) => c.stale, (c) => L.push(`- **${c.label}** (\`${c.key}\`), evidence from ${c.asOf}: ${c.text}`));
 
-L.push('## Presedani bez proverenog izvora');
+L.push('## Precedents without a checked source');
 L.push('');
 const unv = index.precedents.filter((p) => p.sites.every((s) => s.status !== 'confirmed'));
-L.push(unv.length ? unv.map((p) => `${p.name} (${p.place})`).join('; ') + '.' : 'Nema.');
+L.push(unv.length ? unv.map((p) => `${p.name} (${p.place})`).join('; ') + '.' : 'None.');
 L.push('');
-L.push(`Potvrđenih presedana: ${index.precedents.length - unv.length} od ${index.precedents.length}.`);
+L.push(`Confirmed precedents: ${index.precedents.length - unv.length} of ${index.precedents.length}.`);
 L.push('');
-L.push('## Akteri na više lokacija');
+L.push('## Actors at more than one site');
 L.push('');
 const shared = index.actors.filter((a) => a.sites.length > 1);
-if (!shared.length) L.push('Nema.');
+if (!shared.length) L.push('None.');
 for (const a of shared) L.push(`- **${a.name}** (\`${a.id}\`): ${a.sites.map((s) => s.site).join(', ')}`);
 L.push('');
-L.push('## Izvori koje deli više lokacija');
+L.push('## Sources shared by more than one site');
 L.push('');
 const sharedSrc = index.sources.filter((s) => s.sites.length > 1);
-if (!sharedSrc.length) L.push('Nema.');
+if (!sharedSrc.length) L.push('None.');
 for (const s of sharedSrc) L.push(`- [${s.publisher}: ${s.title}](${s.url}): ${s.sites.join(', ')}`);
 L.push('');
-fs.writeFileSync(path.join(ROOT, 'POPIS_TVRDNJI.md'), L.join('\n'));
+fs.writeFileSync(path.join(ROOT, 'CLAIMS.md'), L.join('\n'));
 
 console.log(`build/index.json: ${sites.length} sites, ${claims.length} claims, ${timeline.length} events, ${index.actors.length} actors, ${index.sources.length} sources`);
 console.log(`status: ${STATUSES.map((s) => `${n(total, s)} ${s}`).join(', ')}; stale: ${claims.filter((c) => c.stale).length}`);
-console.log('POPIS_TVRDNJI.md written');
+console.log('CLAIMS.md written');

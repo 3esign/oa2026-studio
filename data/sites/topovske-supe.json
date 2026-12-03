@@ -543,20 +543,20 @@
     {
       "key": "dispute.status",
       "label": "Dispute",
-      "text": "The memorial question is stalled: no demolition, construction, adopted plan or competition was reported in 2025–2026, while Roma and Jewish organisations keep calling for a museum and for joint decisions. A compensation case over the expropriated parcels has been before the Second Basic Court since September 2023.",
+      "text": "The memorial question looks stalled: in August–September 2026 the surviving buildings were described as neglected, semi-ruined, privately owned and largely inaccessible, and Terraforming’s director called for a museum on Roma suffering and for Roma and Jewish communities to share decision-making. A procedure over compensation for parcels expropriated from the Delta Planet developer was filed with the Second Basic Court in late September 2023 and was unresolved in January 2024.",
       "value": {
         "level": "active"
       },
       "asOf": "2026-09",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
-        "forbes-2024-01-19-autokomanda",
         "terraforming-2026-08-roma-memorial-day",
-        "terraforming-2026-09-cambridge"
+        "terraforming-2026-09-cambridge",
+        "forbes-2024-01-19-autokomanda"
       ],
-      "basis": "matched",
-      "note": "The level is our reading of the sources, not a statement by any of them. “In court” was not chosen because the known case concerns compensation, not the fate of the site, and its state after January 2024 is not known."
+      "basis": "cited",
+      "note": "Terraforming (2 Aug 2026) carries the neglected, semi-ruined state and the museum call; Terraforming (9 Sep 2026) carries “privately owned, largely inaccessible” and the call for shared authority; Forbes Srbija (19 Jan 2024) carries the compensation procedure. “Stalled” and the level are our reading of the sources, not a statement by any of them; “in court” was not chosen because the known case concerns compensation, not the fate of the site, and its state after January 2024 is not known."
     },
     {
       "key": "dispute.sjos2018",
@@ -1327,30 +1327,43 @@
     {
       "name": "Kazerne Dossin",
       "place": "Mechelen, BE",
-      "relevance": "A transit camp in 18th-century city barracks, adapted, with a new museum facing it (2012).",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A transit camp (1942–1944) in barracks built in 1756; one wing was turned into social housing in the 1980s, and a new museum complex opposite the old barracks opened in 2012.",
+      "status": "confirmed",
+      "sources": [
+        "wiki-en-mechelen-transit-camp"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Topographie des Terrors",
       "place": "Berlin, DE",
-      "relevance": "An excavated ruin with a neutral documentation pavilion (2010).",
-      "status": "unverified",
-      "sources": []
+      "relevance": "The excavated basement walls of the former Gestapo and SS headquarters are kept as an open exhibition trench beside a new documentation centre by Ursula Wilms, opened on 6 May 2010; the design brief asked not to eulogise this “place of perpetrators”.",
+      "status": "confirmed",
+      "sources": [
+        "topographie-history-after-1945"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Mémorial de la Shoah, Drancy",
       "place": "Drancy, FR",
-      "relevance": "A new memorial building facing the Cité de la Muette, the former internment camp, where people still live (2012).",
-      "status": "unverified",
-      "sources": []
+      "relevance": "A new memorial building by Diener & Diener (opened 23 September 2012) faces the Cité de la Muette, the former internment camp, whose flats took in tenants again from 1948.",
+      "status": "confirmed",
+      "sources": [
+        "memorialdelashoah-drancy-cite-muette",
+        "dienerdiener-shoah-memorial-drancy"
+      ],
+      "basis": "cited"
     },
     {
       "name": "Westerbork",
       "place": "Westerbork, NL",
-      "relevance": "Abstract markers of the camp's traces.",
-      "status": "unverified",
-      "sources": []
+      "relevance": "All barracks were gone by 1971; since a redevelopment in the early 1990s the empty site is read through symbolic monuments (Ralph Prins’s bent-rail National Monument, 102,000 stones on the former roll-call square) and partial reconstructions.",
+      "status": "confirmed",
+      "sources": [
+        "kampwesterbork-historic-site"
+      ],
+      "basis": "cited"
     }
   ],
   "sensitivities": [
@@ -1468,7 +1481,8 @@
       "published": "2026-08-04",
       "accessed": "2026-12-02",
       "kind": "press",
-      "lang": "en"
+      "lang": "en",
+      "archive": "https://web.archive.org/web/20260829084146/https://www.haaretz.com/world-news/europe/2026-08-04/ty-article-magazine/.premium/a-concentration-camp-turned-paintball-arena-is-testing-serbias-holocaust-memory/0000019f-cbc3-db33-a5ff-fbf786220000"
     },
     {
       "id": "javniservis-2025-07-11-supe",
@@ -1528,7 +1542,8 @@
       "published": "2019",
       "accessed": "2026-12-02",
       "kind": "institution",
-      "lang": "en"
+      "lang": "en",
+      "archive": "https://web.archive.org/web/20250901123024/https://holocaustremembrance.com/news/preservation-topovske-supe-belgrade"
     },
     {
       "id": "holocaust-rs-2020-artillery-sheds",
@@ -1759,6 +1774,56 @@
       "accessed": "2026-12-02",
       "kind": "press",
       "lang": "sr"
+    },
+    {
+      "id": "wiki-en-mechelen-transit-camp",
+      "title": "Mechelen transit camp",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Mechelen_transit_camp",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "encyclopedia",
+      "lang": "en"
+    },
+    {
+      "id": "topographie-history-after-1945",
+      "title": "History after 1945",
+      "publisher": "Stiftung Topographie des Terrors",
+      "url": "https://www.topographie.de/en/the-hoistoric-site/history-after-1945",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "en"
+    },
+    {
+      "id": "memorialdelashoah-drancy-cite-muette",
+      "title": "Histoire de la cité de La Muette",
+      "publisher": "Mémorial de la Shoah de Drancy",
+      "url": "https://drancy.memorialdelashoah.org/le-memorial-de-drancy/qui-sommes-nous/histoire-de-la-cite-de-la-muette.html",
+      "published": "2016-04-29",
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "fr"
+    },
+    {
+      "id": "dienerdiener-shoah-memorial-drancy",
+      "title": "Shoah Memorial, Drancy, 2006–2011",
+      "publisher": "Diener & Diener Architekten",
+      "url": "https://www.dienerdiener.ch/en/project/shoah-memorial",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "other",
+      "lang": "en"
+    },
+    {
+      "id": "kampwesterbork-historic-site",
+      "title": "Historic site",
+      "publisher": "Herinneringscentrum Kamp Westerbork",
+      "url": "https://kampwesterbork.nl/en/historic-site",
+      "published": null,
+      "accessed": "2026-12-03",
+      "kind": "institution",
+      "lang": "en"
     }
   ],
   "provenance": {

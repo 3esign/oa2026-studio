@@ -1,26 +1,32 @@
-# Lokacije — studio
+# OA2026 site studio
 
-Sistem za sistematizaciju podataka o lokacijama. Jedinica podatka je **tvrdnja**: šta se tvrdi, na koji datum se odnosi, kada je proveravana, koliko je pouzdana i koji je izvor nosi. Studio (karta, vremenska osa, poređenje, kasnije unos i 3D) čita iste podatke i ništa ne dodaje mimo njih.
+Five contested sites in Belgrade, with each claim shown with its status and the sources that carry it.
 
-Radni naziv. Početni skup je pet beogradskih lokacija iz istraživanja od 2. 12. 2026: Topovske šupe, Generalštab, Hipodrom, Stara šećerana, Hala 1 Sajma. Projekat je odvojen od vodiča `oa2026-belgrade`; iz njega su preuzeti samo činjenice i fotografije sa licencama.
+**Open the studio:** https://3esign.github.io/oa2026-studio/
 
-## Šta je ovde
+The sites are Topovske šupe, the General Staff building (Generalštab), the Hippodrome, the Old Sugar Factory (Stara šećerana) and Hall 1 of the Belgrade Fair. The studio was made for the OA2026 workshop in Belgrade (December 2026). It is separate from the workshop guide `oa2026-belgrade` and takes from it only facts and photographs with licences.
 
-| Putanja | Šta je |
+The unit of data is the **claim**. A claim records what is stated, the date it refers to, when it was last checked, how reliable it is and which source carries it. The studio (map, timeline, comparison) reads the same data and adds nothing of its own.
+
+## What is here
+
+| Path | What it is |
 |---|---|
-| `schema/SCHEMA.md` | Šema dosijea `site-dossier/1` |
-| `data/sites/<id>.json` | Dosije jedne lokacije: tvrdnje, hronologija, akteri, presedani, osetljive tačke, otvorena pitanja, mediji, izvori |
-| `media/` | Fotografije sa autorom, licencom i poreklom |
-| `tools/validate.js` | Proverava dosijee; izlaz 1 ako ijedan ima grešku |
-| `tools/index.js` | Gradi `build/index.json` (jedan fajl za studio) i `POPIS_TVRDNJI.md` |
-| `tools/query.js` | Upiti iz terminala: poređenje, statusi, akteri, pretraga |
-| `POPIS_TVRDNJI.md` | Generisan popis: šta je sporno, nedostaje, neprovereno, zastarelo |
+| `studio/index.html` | The studio: a static page over `build/index.json` |
+| `data/sites/<id>.json` | One dossier per site: claims, timeline, actors, precedents, sensitive points, open questions, media, sources |
+| `schema/SCHEMA.md` | The dossier schema `site-dossier/1` |
+| `media/` | Photographs, each with author, licence and origin |
+| `CLAIMS.md` | Generated register: what is disputed, missing, unverified, inferred or stale |
+| `FIELD_CHECKS.md` | What to look at on site for the seven claims about physical condition |
+| `tools/validate.js` | Checks the dossiers; exits with 1 if any dossier has an error |
+| `tools/index.js` | Builds `build/index.json` and `CLAIMS.md` |
+| `tools/studio.js` | Validates, builds the index and `studio/data.js` |
+| `tools/query.js` | Queries from the terminal: comparison, statuses, actors, search |
 
-Bez zavisnosti: samo Node.
+No dependencies, only Node.
 
 ```
-node tools/validate.js
-node tools/index.js
+node tools/studio.js --index          # validate, build the index and the studio data
 node tools/query.js sites
 node tools/query.js compare protection.status
 node tools/query.js compare ownership.owner generalstab hala-1
@@ -28,50 +34,49 @@ node tools/query.js status disputed
 node tools/query.js actor belgrade-waterfront
 ```
 
-## Pravila podataka
+## Data rules
 
-- **Pet statusa:** `confirmed` (izvor to navodi), `disputed` (izvori se ne slažu, sve varijante su zapisane), `inferred` (zaključak), `unverified` (tvrdi se, izvor nije nađen), `missing` (poznata praznina).
-- **Jedanaest zajedničkih ključeva** postoji u svakom dosijeu, pa se bilo koje dve lokacije porede po istom kriterijumu: nastanak, autori, namena, zaštita, vlasnik, upotreba, plan, stanje, površina, spor, pristup. Kad se ništa ne zna, tvrdnja postoji sa statusom `missing`.
-- **Dva datuma po tvrdnji:** `asOf` (na šta se dokaz odnosi) i `checked` (kada je neko poslednji put gledao izvore). Tvrdnja o sadašnjem stanju sa dokazom starijim od 18 meseci izlazi kao zastarela.
-- **Veza tvrdnje i izvora:** `cited` kad beleška navodi izvor uz tvrdnju, `matched` kad je izvor pripisan po temi. Potvrđena tvrdnja bez zapisanog izvora unosi se kao `unverified`.
-- **Nova lokacija** je nov fajl u `data/sites/`. Validator kaže šta nedostaje.
+- **Five statuses:**
+  - `confirmed`: an opened source says so;
+  - `disputed`: the sources disagree, and every variant is recorded with its source;
+  - `inferred`: a conclusion;
+  - `unverified`: claimed, but no source was found;
+  - `missing`: a known gap.
+- **Eleven shared keys** exist in every dossier, so any two sites can be compared on the same point: origin, authors, purpose, protection, owner, use, plan, condition, area, dispute and access. When nothing is known, the claim exists with the status `missing`.
+- **Two dates per claim:**
+  - `asOf`: the date the evidence refers to;
+  - `checked`: when the sources were last looked at.
 
-## Poreklo i granice
+  A claim about the present state with evidence older than 18 months is shown as stale.
+- **Link between claim and source:**
+  - `cited`: the source is recorded next to the claim;
+  - `matched`: the source was assigned by topic.
+- **A new site** is a new file in `data/sites/`. The validator says what is missing.
 
-Statusi su prvo preneti iz oznaka u beleškama istraživanja od 2. 12. 2026. Zatim su izvori otvoreni u četiri kruga provere (2–3. 12. 2026): neproverene i sporne tvrdnje, potvrđene tvrdnje sa izvorom pripisanim po temi, svi događaji na vremenskoj osi i zastarele tvrdnje o sadašnjem stanju. Tvrdnje koje je nezavisno proverio i drugi prolaz stoje pod `provenance.crossChecked`. Koordinate su tačka, ne obuhvat: granice parcela nisu ucrtane (`location.geometry` je `null`).
+## Origin and limits
 
-## Studio (put A)
+The statuses were first taken from the research notes of 2 December 2026. The sources were then opened and read in five rounds of checking (2–3 December 2026):
 
-`studio/index.html` je statički studio nad `build/index.json`. Otvara se direktno iz fajla ili sa bilo kog statičkog hostinga, bez servera.
+1. unverified and disputed claims;
+2. confirmed claims whose source had been assigned by topic;
+3. every timeline event;
+4. stale claims about the present state;
+5. precedents and conclusions.
 
-```
-node tools/studio.js --index   # validira, gradi index i studio/data.js
-```
+Claims checked independently by a second pass are listed under `provenance.crossChecked`. Coordinates are points, not boundaries: plot boundaries are not drawn (`location.geometry` is `null`). Land registries (APR, cadastre) and the official legal portal could not be read automatically, so ownership was not checked against a registry.
 
-| Pogled | Adresa | Šta pokazuje |
+## Studio views
+
+| View | Address | What it shows |
 |---|---|---|
-| Karta | `#/` | Pet tačaka, zbir statusa po lokaciji, zaštita, vlasnik i spor sa statusom |
-| Lokacija | `#/site/<id>` | Ključne tvrdnje, sve tvrdnje po grupama, hronologija, osetljive tačke, otvorena pitanja, akteri, presedani, izvori, fotografije sa licencom |
-| Poređenje | `#/compare?key=<ključ>` | Ključ × lokacija; jedanaest zajedničkih ključeva, ključevi zajednički za bar dve lokacije, ili cela grupa |
-| Vremenska osa | `#/timeline` | 166 događaja na traci po lokaciji; period, lokacije, vrsta i status kao filteri; ispod isti skup kao tekst sa izvorima |
-| Tvrdnje | `#/claims?status=disputed` | Sve tvrdnje sa filterima: lokacija, grupa, status, veza izvora, zastarelo, pretraga |
-| Izvori | `#/sources` | Svaki izvor i sve tvrdnje i događaji koje nosi |
-| Akteri | `#/actors` | Akteri na više lokacija i presedani |
+| Map | `#/` | Five points, the status summary per site, and protection, owner and dispute with their status |
+| Site | `#/site/<id>` | Key claims, all claims by group, timeline, sensitive points, open questions, actors, precedents, sources, photographs with licences |
+| Compare | `#/compare?key=<key>` | Key × site: the eleven shared keys, keys shared by at least two sites, or a whole group |
+| Timeline | `#/timeline` | One lane per site, with filters for period, site, kind and status; the same events below as text with sources |
+| Claims | `#/claims?status=disputed` | All claims with filters: site, group, status, source link, stale, search |
+| Sources | `#/sources` | Every source with the claims and events it carries |
+| Actors | `#/actors` | Actors present at more than one site, and precedents |
 
-Pravila prikaza: uz svaki podatak stoje status (simbol i reč, ne samo boja) i izvori. Kad izvora nema, piše zašto: poznata praznina, zaključak ili izvor nije nađen. Sporna tvrdnja prikazuje svaku varijantu sa njenim izvorom. Zastarelost računa `tools/lib.js`, studio je samo prikazuje. Boje lokacija su prvih pet mesta referentne kategorijske palete, provereni za svetli i tamni režim. Svaka lokacija na vremenskoj osi ima svoju traku sa imenom, pa boja nije jedini znak.
+Display rules: every item shows its status as a symbol and a word, not only as a colour, together with its sources. When there is no source, the studio says why: a known gap, a conclusion, or no source found. A disputed claim shows each variant with its own source. Staleness is computed in `tools/lib.js`; the studio only displays it. Each site on the timeline has its own labelled lane, so colour is never the only cue.
 
-`studio/data.js` je generisan i ne uređuje se ručno. Leaflet 1.9.4 je ugrađen u `studio/vendor/leaflet/` sa licencom; pločice karte dolaze sa OpenStreetMap-a i traže mrežu. Fotografije se čitaju iz `../media/`, pa se za objavu objavljuje ceo projekat, a ne samo `studio/`.
-
-## Arhitektura studija: tri puta
-
-| | A. Statički studio | B. Statički studio sa unosom | C. Aplikacija sa bazom |
-|---|---|---|---|
-| Podaci | JSON u gitu | JSON u gitu | baza (SQLite/Postgres) |
-| Izmena podataka | ručno ili uz AI, kroz fajl | obrazac u pregledaču piše predlog izmene kao JSON; prihvata se kroz git | obrazac piše direktno u bazu |
-| Više autora | preko gita | preko gita i predloga | nalozi i prava |
-| Hosting | GitHub Pages, ili fajl sa diska | isto | server koji se održava |
-| Istorija izmena | git | git | mora da se gradi |
-| Cena održavanja | najmanja | mala | stalna |
-| Kada ima smisla | pregled, nastava, javna objava | Semir i mali tim uređuju | desetine autora, stotine lokacija, anotacije uživo |
-
-Preporuka: **A, građeno tako da preraste u B.** Podaci već stoje kao fajlovi sa validatorom, istorija i poreklo dolaze iz gita, a objava ne traži server. C se isplati tek kad više ljudi istovremeno unosi podatke.
+`studio/data.js` is generated and is not edited by hand. Leaflet 1.9.4 is bundled in `studio/vendor/leaflet/` with its licence. Map tiles come from OpenStreetMap and need a network connection. Photographs are read from `../media/`, so the whole project is published, not only `studio/`.

@@ -138,6 +138,8 @@ A precedent that came from general knowledge and was not opened in a source is `
   "published": "2024-06-11", "accessed": "2026-12-02", "kind": "press", "lang": "sr" }
 ```
 
+`archive` is optional: a `https://web.archive.org/` copy of the page, for sources that refuse automated requests or may disappear. The studio shows it next to the live link.
+
 `id`: lowercase slug, `publisher-date-topic`. `published`: date or `null`. `kind`: `press`, `official`, `registry`, `scholarly`, `encyclopedia`, `institution`, `ngo`, `other`.
 Every source should be used by at least one claim, event, actor or precedent; an unused source is a warning.
 
