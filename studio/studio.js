@@ -479,5 +479,13 @@
   document.getElementById('foot').innerHTML = 'Data: five site dossiers (<code>data/sites/*.json</code>), index of ' + esc(fmtDate(D.asOf)) + '. ' +
     'Statuses: ' + D.statuses.map(function (s) { return STATUS_SYM[s] + ' ' + STATUS_LABEL[s].toLowerCase() + ' — ' + STATUS_HELP[s].toLowerCase(); }).join(' ') +
     ' A present-state claim is ⧗ stale when its newest evidence is more than 18 months older than the check. Map tiles © OpenStreetMap contributors. Photos carry their own author and licence.';
+  // The written guide lives on the same Pages domain. Its link stays hidden
+  // until the guide actually answers, so students never meet a dead link.
+  var guideLink = document.getElementById('guide-link');
+  if (guideLink && location.hostname === '3esign.github.io' && window.fetch) {
+    fetch('/oa2026-belgrade/', { method: 'HEAD', cache: 'no-store' })
+      .then(function (r) { if (r.ok) guideLink.hidden = false; })
+      .catch(function () { /* guide not published yet */ });
+  }
   route();
 })();

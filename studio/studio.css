@@ -53,6 +53,9 @@ code { font: .85em ui-monospace, Consolas, monospace; color: var(--ink-2); }
 .top nav a { padding: .3rem .6rem; border-radius: 6px; color: var(--ink-2); text-decoration: none; }
 .top nav a:hover { background: var(--surface-2); color: var(--ink); }
 .top nav a[aria-current="page"] { background: var(--surface-2); color: var(--ink); font-weight: 600; }
+.guide-link { padding: .3rem .6rem; border: 1px solid var(--line); border-radius: 6px; color: var(--link); text-decoration: none; white-space: nowrap; }
+.guide-link:hover { background: var(--surface-2); }
+.guide-link[hidden] { display: none; }
 .theme { background: none; border: 1px solid var(--line); border-radius: 6px; color: var(--ink-2); padding: .2rem .5rem; cursor: pointer; font-size: 1rem; }
 
 main { max-width: 1240px; margin: 0 auto; padding: 1.4rem 1.2rem 3rem; outline: none; }
@@ -197,7 +200,12 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 980px; table-l
   .map { height: 380px; }
   .event { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
 }
+@media (max-width: 640px) {
+  .top { gap: .5rem; }
+  .top nav { order: 3; flex-basis: 100%; }
+  .guide-link, .guide-link[hidden] + .theme { margin-left: auto; }
+}
 @media print {
-  .top, .controls, .map, .tl-chart, .theme { display: none !important; }
+  .top, .controls, .map, .tl-chart, .theme, .guide-link { display: none !important; }
   .claim, .event { break-inside: avoid; }
 }

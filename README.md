@@ -4,7 +4,7 @@ Five contested sites in Belgrade, with each claim shown with its status and the 
 
 **Open the studio:** https://3esign.github.io/oa2026-studio/
 
-The sites are Topovske šupe, the General Staff building (Generalštab), the Hippodrome, the Old Sugar Factory (Stara šećerana) and Hall 1 of the Belgrade Fair. The studio was made for the OA2026 workshop in Belgrade (December 2026). It is separate from the workshop guide `oa2026-belgrade` and takes from it only facts and photographs with licences.
+The sites are Topovske šupe, the General Staff building (Generalštab), the Hippodrome, the Old Sugar Factory (Stara šećerana) and Hall 1 of the Belgrade Fair. The studio was made for the OA2026 workshop in Belgrade (December 2026). It is separate from the workshop guide `oa2026-belgrade` and takes from it only facts and photographs with licences. Once that guide is published on the same GitHub Pages account, a "Reading guide" link appears in the studio header; until then it stays hidden.
 
 The unit of data is the **claim**. A claim records what is stated, the date it refers to, when it was last checked, how reliable it is and which source carries it. The studio (map, timeline, comparison) reads the same data and adds nothing of its own.
 
