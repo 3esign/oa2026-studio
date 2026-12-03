@@ -96,7 +96,7 @@ L.push('# Popis tvrdnji');
 L.push('');
 L.push(`Generisano iz \`data/sites/*.json\` komandom \`node tools/index.js\`. Stanje provere: ${lastChecked}. Ne uređuje se ručno.`);
 L.push('');
-L.push('Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživanje od 2. 12. 2026. uz tvrdnju navelo izvor; pri prevođenju beleški u dosijee izvori nisu ponovo otvarani.');
+L.push('Status važi za tvrdnju, ne za lokaciju. Statusi su prvo preneti iz beleški istraživanja od 2. 12. 2026. Zatim su izvori stvarno otvoreni u četiri kruga provere (2–3. 12. 2026): neproverene i sporne tvrdnje, potvrđene tvrdnje sa izvorom pripisanim po temi, svi događaji na vremenskoj osi i zastarele tvrdnje o sadašnjem stanju. „Potvrđeno“ znači da otvoreni izvor to navodi. Veza „matched“ znači da izvor nije vezan za tvrdnju u belešci; takvih je još nekoliko, uglavnom kod zaključaka.');
 L.push('');
 L.push('## Zbir');
 L.push('');

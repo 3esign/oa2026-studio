@@ -828,6 +828,29 @@
       "basis": "cited"
     },
     {
+      "date": "2025-10-06",
+      "text": "The Government decree amending the Belgrade Waterfront spatial plan is published (Official Gazette 86/2025). On the right bank the plan now reaches “do Šećerane” (up to the Sugar Factory); the complex itself is the boundary, not part of the plan.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "slglasnik-2025-10-06-uredba-bnv",
+        "forbes-2025-10-08-bnv"
+      ],
+      "basis": "cited"
+    },
+    {
+      "date": "2025-12",
+      "dateText": "December 2025 (reported 22 December)",
+      "text": "The Government decides to prepare new amendments to the Belgrade Waterfront plan on about 39.2 ha (Official Gazette 115/2025). One of the two areas lies between Radnička Street, the Old Sugar Factory complex, the Hippodrome and the Radnička interchange; the complex again marks its edge.",
+      "kind": "planning",
+      "status": "confirmed",
+      "sources": [
+        "slglasnik-2025-12-odluka-bnv",
+        "biznis-2025-12-22-bnv"
+      ],
+      "basis": "cited"
+    },
+    {
       "date": "2026-07",
       "text": "The city assembly replaces Ljubiša Ristić at the head of KPGT. Lazar Jovanov becomes acting director.",
       "kind": "use",

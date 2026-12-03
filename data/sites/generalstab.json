@@ -278,21 +278,23 @@
     {
       "key": "protection.status",
       "label": "Protection",
-      "text": "None. The complex was a cultural monument from 2005 until the Government removed it from the Central Register on 15 November 2024. A special law in force since 8 November 2025 declares the 2005 decision void, and it had not been repealed by 2 December 2026.",
+      "text": "None. The complex was a cultural monument from 2005 until the Government decided on 14 November 2024 to remove it from the Central Register (Official Gazette 90/2024 of 15 November; in effect on 23 November according to Wikipedia). A special law in force since 8 November 2025 declares the 2005 decision void, and it had not been repealed by 2 December 2026.",
       "value": {
         "level": "none",
-        "since": "2024-11-15"
+        "since": "2024-11-14"
       },
       "asOf": "2026-11",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "inferred",
       "sources": [
         "n1-2025-11-07-lex-specialis",
         "reri-2024-brisanje",
-        "n1-2026-11-plan-studentske-liste"
+        "n1-2026-11-plan-studentske-liste",
+        "danas-2024-11-19-strucna-sluzba",
+        "wiki-en-general-staff"
       ],
       "basis": "matched",
-      "note": "The delisting and the special law are each confirmed by two or more sources. That protection still did not exist on 2 December 2026 is the note's inference from those sources, since no repeal was found. The delisting took effect around 23 November 2024."
+      "note": "The decision date (14 November 2024) and the Gazette number come from the Institute staff statement (Danas, 19 November 2024) and RERI; the 23 November entry into force comes only from Wikipedia, and Gazette 90/2024 was not opened. value.since is the decision date, matching the timeline. The special law is confirmed by two or more sources. That protection still did not exist on 2 December 2026 is the note's inference from those sources, since no repeal was found."
     },
     {
       "key": "dispute.unlawfulDelisting",

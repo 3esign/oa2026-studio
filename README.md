@@ -38,7 +38,7 @@ node tools/query.js actor belgrade-waterfront
 
 ## Poreklo i granice
 
-Statusi su preneti iz oznaka u beleškama istraživanja od 2. 12. 2026. Pri prevođenju u dosijee izvori nisu ponovo otvarani, osim tri tvrdnje koje su tog dana nezavisno proverene (u dosijeima pod `provenance.crossChecked`). Koordinate su tačka, ne obuhvat: granice parcela nisu ucrtane (`location.geometry` je `null`).
+Statusi su prvo preneti iz oznaka u beleškama istraživanja od 2. 12. 2026. Zatim su izvori otvoreni u četiri kruga provere (2–3. 12. 2026): neproverene i sporne tvrdnje, potvrđene tvrdnje sa izvorom pripisanim po temi, svi događaji na vremenskoj osi i zastarele tvrdnje o sadašnjem stanju. Tvrdnje koje je nezavisno proverio i drugi prolaz stoje pod `provenance.crossChecked`. Koordinate su tačka, ne obuhvat: granice parcela nisu ucrtane (`location.geometry` je `null`).
 
 ## Studio (put A)
 
@@ -53,7 +53,7 @@ node tools/studio.js --index   # validira, gradi index i studio/data.js
 | Karta | `#/` | Pet tačaka, zbir statusa po lokaciji, zaštita, vlasnik i spor sa statusom |
 | Lokacija | `#/site/<id>` | Ključne tvrdnje, sve tvrdnje po grupama, hronologija, osetljive tačke, otvorena pitanja, akteri, presedani, izvori, fotografije sa licencom |
 | Poređenje | `#/compare?key=<ključ>` | Ključ × lokacija; jedanaest zajedničkih ključeva, ključevi zajednički za bar dve lokacije, ili cela grupa |
-| Vremenska osa | `#/timeline` | 162 događaja na traci po lokaciji; period, lokacije, vrsta i status kao filteri; ispod isti skup kao tekst sa izvorima |
+| Vremenska osa | `#/timeline` | 166 događaja na traci po lokaciji; period, lokacije, vrsta i status kao filteri; ispod isti skup kao tekst sa izvorima |
 | Tvrdnje | `#/claims?status=disputed` | Sve tvrdnje sa filterima: lokacija, grupa, status, veza izvora, zastarelo, pretraga |
 | Izvori | `#/sources` | Svaki izvor i sve tvrdnje i događaji koje nosi |
 | Akteri | `#/actors` | Akteri na više lokacija i presedani |

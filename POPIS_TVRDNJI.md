@@ -1,8 +1,8 @@
 # Popis tvrdnji
 
-Generisano iz `data/sites/*.json` komandom `node tools/index.js`. Stanje provere: 2026-12-02. Ne uređuje se ručno.
+Generisano iz `data/sites/*.json` komandom `node tools/index.js`. Stanje provere: 2026-12-03. Ne uređuje se ručno.
 
-Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživanje od 2. 12. 2026. uz tvrdnju navelo izvor; pri prevođenju beleški u dosijee izvori nisu ponovo otvarani.
+Status važi za tvrdnju, ne za lokaciju. Statusi su prvo preneti iz beleški istraživanja od 2. 12. 2026. Zatim su izvori stvarno otvoreni u četiri kruga provere (2–3. 12. 2026): neproverene i sporne tvrdnje, potvrđene tvrdnje sa izvorom pripisanim po temi, svi događaji na vremenskoj osi i zastarele tvrdnje o sadašnjem stanju. „Potvrđeno“ znači da otvoreni izvor to navodi. Veza „matched“ znači da izvor nije vezan za tvrdnju u belešci; takvih je još nekoliko, uglavnom kod zaključaka.
 
 ## Zbir
 
@@ -10,10 +10,10 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 |---|---|---|---|---|---|---|---|---|---|---|
 | Generalštab | 41 | 30 | 1 | 5 | 1 | 4 | 0 | 0 | 37 | 52 |
 | Hala 1 Beogradskog sajma | 40 | 31 | 1 | 5 | 0 | 3 | 3 | 0 | 26 | 61 |
-| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 3 | 0 | 34 | 57 |
-| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 3 | 0 | 30 | 55 |
+| Beogradski hipodrom | 42 | 29 | 2 | 6 | 3 | 2 | 3 | 0 | 36 | 55 |
+| Stara šećerana | 33 | 28 | 0 | 3 | 0 | 2 | 3 | 0 | 32 | 55 |
 | Topovske šupe | 46 | 36 | 0 | 6 | 2 | 2 | 3 | 0 | 35 | 32 |
-| **Ukupno** | **202** | **154** | **4** | **25** | **6** | **13** | **12** | **0** | **162** | **255** |
+| **Ukupno** | **202** | **154** | **4** | **25** | **6** | **13** | **12** | **0** | **166** | **253** |
 
 - **Zastarelo:** tvrdnja o sadašnjem stanju čiji je najnoviji dokaz stariji od 18 meseci.
 - **Izvor pripisan po temi:** potvrđena tvrdnja kojoj je izvor dodeljen sa spiska izvora lokacije jer pokriva temu; beleška nije zapisala vezu tvrdnje i izvora. To je prvi red za ponovnu proveru.
@@ -99,7 +99,7 @@ Status važi za tvrdnju, ne za lokaciju. „Potvrđeno“ znači da je istraživ
 ### Generalštab
 
 - **Structural system** (`fabric.structure`): Presumably a reinforced-concrete frame, which is typical for the period. None of the sources read describes the structure explicitly.
-- **Protection** (`protection.status`): None. The complex was a cultural monument from 2005 until the Government removed it from the Central Register on 15 November 2024. A special law in force since 8 November 2025 declares the 2005 decision void, and it had not been repealed by 2 December 2026.
+- **Protection** (`protection.status`): None. The complex was a cultural monument from 2005 until the Government decided on 14 November 2024 to remove it from the Central Register (Official Gazette 90/2024 of 15 November; in effect on 23 November according to Wikipedia). A special law in force since 8 November 2025 declares the 2005 decision void, and it had not been repealed by 2 December 2026.
 - **What the building stands for** (`memory.symbolism`): A memorial place of the 1999 bombing, a symbol of the Yugoslav People's Army and of Yugoslavia, and since 2024 a symbol of civic and student resistance.
 - **Setting and users** (`context.setting`): The complex stands on Kneza Miloša, the government and diplomatic axis, on the slope down to the Sava and Belgrade Waterfront. The people around it include Ministry of Defence staff, people walking up from the railway station and Sava Square, and the conservators who refused to support the delisting.
 - **Public access** (`access.public`): Exterior only, from public ground. The complex is military property, and in January 2026 the Ministry of Defence warned of a risk of further collapse onto pedestrians.

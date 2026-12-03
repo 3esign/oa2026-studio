@@ -197,20 +197,21 @@
     {
       "key": "ownership.owner",
       "label": "Owner",
-      "text": "Hall 1 is owned by the Republic of Serbia. Under a contract of 16 March 2023 the rest of the Fair’s land was to pass to Belgrade Waterfront d.o.o. (32% the State, 68% a UAE-registered company, reportedly Eagle Hills) through the sale of a company holding it; the contract and the price are not public. In August 2026 the land and buildings of the Fair except Halls 1, 2 and 3 were reported placed in a new government-founded company, Sava Properties 2026.",
+      "text": "Hall 1 is owned by the Republic of Serbia. Under a contract of 16 March 2023 the rest of the Fair’s land was to pass to Belgrade Waterfront d.o.o. (32% the State, 68% a UAE-registered company, reportedly Eagle Hills) through the sale of a company holding it; the contract and the price are not public. In August 2026 the Government founded Sava Properties 2026, a company wholly owned by the State, and placed Fair land and buildings in it. Hall 1 is outside that transfer in both available accounts; they differ on the other halls (Insajder: everything except Halls 1, 2 and 3; Ana Graovac in Mondo, 2 December 2026: 16 ha of land and the halls numbered 7 and up). According to Graovac, the Belgrade Fair company has lost the right to use the land and buildings.",
       "value": {
         "name": "Republic of Serbia",
         "kind": "state",
         "since": null
       },
-      "asOf": "2026-08-19",
-      "checked": "2026-12-02",
+      "asOf": "2026-12-02",
+      "checked": "2026-12-03",
       "status": "confirmed",
       "sources": [
         "transparentnost-2023-08-10-sajam",
-        "insajder-2026-08-19-sava-properties"
+        "insajder-2026-08-19-sava-properties",
+        "mondo-2026-12-02-studentska-lista"
       ],
-      "note": "The old text said that the land and buildings of the Fair as a whole passed to the State and then to Belgrade Waterfront, with Belgrade Waterfront as owner. Per Transparentnost Srbija (10 Aug 2023, quoting the President’s statement of Aug 2023), the State keeps 100% of the hall covering about 10% of the site; Insajder (19 Aug 2026) repeats that Hall 1 stays with the State. Both rest on official statements; no land-register (katastar) extract was read, and the 2026 transfer is press-reported.",
+      "note": "The old text said that the land and buildings of the Fair as a whole passed to the State and then to Belgrade Waterfront, with Belgrade Waterfront as owner. Per Transparentnost Srbija (10 Aug 2023, quoting the President’s statement of Aug 2023), the State keeps 100% of the hall covering about 10% of the site; Insajder (19 Aug 2026) says Sava Properties received the land and buildings “uz izuzetak hala 1, 2 i 3”. Mondo (2 Dec 2026) quotes Graovac: the founding capital is “16 ha zemljišta i sajamske hale od broja 7 naviše”, and the Fair “izgubio pravo korišćenja zemljišta i objekata”. The two accounts agree that Hall 1 is not in the company and disagree only on Halls 4–6, which does not change this claim. All rest on official or political statements; no land-register (katastar) extract or founding act was read.",
       "basis": "cited"
     },
     {
@@ -794,11 +795,16 @@
       "basis": "cited"
     },
     {
-      "date": "2025-05",
-      "text": "A draft amendment to the Belgrade Waterfront spatial plan proposes demolishing everything except Hall 1 and building towers of 70–120 m.",
+      "date": "2025-06",
+      "text": "A draft amendment to the Belgrade Waterfront spatial plan, prepared by the Urban Planning Institute of Belgrade, is on public review until 19 June. It has every hall of the Fair demolished except Hall 1, to make room for a high-rise residential settlement. The 70–120 m heights belong to the early public review of August 2024, not to this draft.",
       "kind": "planning",
-      "status": "unverified",
-      "sources": []
+      "status": "confirmed",
+      "sources": [
+        "vreme-2025-06-03-nacrt",
+        "beta-2024-08-07-rani-uvid"
+      ],
+      "dateText": "June 2025 (public review until 19 June)",
+      "basis": "cited"
     },
     {
       "date": "2025-07",
