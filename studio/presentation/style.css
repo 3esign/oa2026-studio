@@ -1983,3 +1983,130 @@ html.reading .pic-tag { top: 8px; left: 8px; font-size: 11px; padding: 5px 9px; 
 
 /* Tablets held upright keep a comfortable column */
 html.reading #stage { max-width: 640px; margin: 0 auto; }
+
+/* =========================================================
+   v17: S07 BEOPS, S12 DIRECT LINE, LIVE SITE LINKS
+   ========================================================= */
+
+/* S07 BEOPS: live map left, three numbers and authors right */
+.sb-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 28px;
+  flex: 1;
+  min-height: 0;
+}
+.sb-map { display: block; background: #fcfbf8 !important; color: inherit; text-decoration: none; }
+.sb-map img { object-fit: contain; object-position: center top; }
+.sb-side { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
+.sb-side .stat-box { flex: 0 0 auto; padding: 14px 20px; }
+.sb-side .stat-val { font-size: 38px; line-height: 1.05; }
+.sb-side .stat-lbl { font-size: 15px; line-height: 1.38; }
+.sb-quote { font-size: 20px; padding: 12px 18px; }
+.sb-quote span { display: block; margin-top: 6px; font-family: var(--font-mono); font-style: normal; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light-2); }
+.sb-authors { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; }
+.sb-authors .live-link { margin-top: auto; }
+.sb-authors p.sb-method { font-size: 15.5px; line-height: 1.45; color: var(--ink-light-2); border-top: 1px solid var(--border-light); padding-top: 12px; }
+html.reading .sb-authors p.sb-method { font-size: 14.5px; }
+.sb-authors .kicker { margin: 0; }
+.sb-authors p { font-size: 18px; line-height: 1.45; color: var(--ink-light); }
+
+/* Live links */
+.live-link {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-terra);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.theme-dark .live-link { color: var(--accent-terra-dark); }
+.live-link:hover, .code-link:hover, .kicker-link:hover, .cap-link:hover, .site-links a:hover { text-decoration: underline; }
+.code-link {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: var(--accent-terra);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.kicker-link { color: inherit; text-decoration: none; text-transform: none; letter-spacing: 0.02em; }
+.cap-bar a.cap-link {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: #f4f0e8;
+  opacity: 0.92;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* S12 Direct Line: upright video left, three phone photos and the turn right */
+.sd-grid {
+  display: grid;
+  grid-template-columns: 430px minmax(0, 1fr);
+  gap: 28px;
+  flex: 1;
+  min-height: 0;
+}
+.sd-video video { object-fit: contain; }
+.sd-right { display: flex; flex-direction: column; gap: 20px; min-height: 0; }
+.sd-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; flex: 1; min-height: 0; }
+.sd-photos .frame img { object-position: center 45%; }
+.sd-photos .cap-bar strong { font-size: 15px; }
+.sd-bottom { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; flex: 0 0 auto; }
+.sd-bottom .card { padding: 18px 22px; }
+.sd-bottom .card .kicker { margin-bottom: 6px; }
+.sd-bottom .card p { font-size: 17px; line-height: 1.48; color: var(--ink-dark-2); }
+.sd-bottom .card p em { color: var(--ink-dark); }
+.sd-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.sd-bottom .quote-strip { display: flex; align-items: center; font-size: 21px; }
+
+/* Closing: four live sites under the questions */
+.site-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  flex: 0 0 auto;
+}
+.site-links a {
+  display: block;
+  padding: 10px 16px;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--accent-green);
+  border-radius: 6px;
+  background: var(--surface-light);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--ink-light);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.site-links a span {
+  display: block;
+  font-family: var(--font-sans, inherit);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent-green);
+  margin-bottom: 2px;
+}
+
+/* Upright phones */
+html.reading .sb-layout,
+html.reading .sd-grid,
+html.reading .sd-bottom { grid-template-columns: minmax(0, 1fr); gap: 14px; height: auto; flex: none; }
+html.reading .sb-side,
+html.reading .sd-right { gap: 14px; flex: none; }
+html.reading .sb-side .stat-val { font-size: 30px; }
+html.reading .sb-quote { font-size: 18px; }
+html.reading .sb-authors p { font-size: 16px; }
+html.reading .sd-video { aspect-ratio: 9 / 16; width: 78%; justify-self: center; }
+html.reading .sd-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; flex: none; }
+html.reading .sd-photos .frame img { aspect-ratio: 9 / 16; }
+html.reading .sd-photos .pic-tag { font-size: 9px; padding: 3px 5px; top: 5px; left: 5px; letter-spacing: 0.04em; }
+html.reading .sd-photos .cap-bar { display: none; }
+html.reading .sd-bottom .card p { font-size: 15.5px; }
+html.reading .sd-bottom .quote-strip { font-size: 18px; }
+html.reading .site-links { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+html.reading .site-links a { font-size: 13px; }
+html.reading .cap-bar a.cap-link { white-space: normal; overflow-wrap: anywhere; }
