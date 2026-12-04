@@ -53,6 +53,8 @@ code { font: .85em ui-monospace, Consolas, monospace; color: var(--ink-2); }
 .top nav a { padding: .3rem .6rem; border-radius: 6px; color: var(--ink-2); text-decoration: none; }
 .top nav a:hover { background: var(--surface-2); color: var(--ink); }
 .top nav a[aria-current="page"] { background: var(--surface-2); color: var(--ink); font-weight: 600; }
+.top nav a.nav-pres { color: var(--link); border: 1px solid var(--line); margin-left: .25rem; }
+.top nav a.nav-pres:hover { background: var(--surface-2); color: var(--link); }
 .guide-link { padding: .3rem .6rem; border: 1px solid var(--line); border-radius: 6px; color: var(--link); text-decoration: none; white-space: nowrap; }
 .guide-link:hover { background: var(--surface-2); }
 .guide-link[hidden] { display: none; }
@@ -203,6 +205,7 @@ table.matrix { border-collapse: collapse; width: 100%; min-width: 980px; table-l
 @media (max-width: 640px) {
   .top { gap: .5rem; }
   .top nav { order: 3; flex-basis: 100%; }
+  .top nav a.nav-pres { margin-left: 0; }
   .guide-link, .guide-link[hidden] + .theme { margin-left: auto; }
 }
 @media print {
