@@ -887,8 +887,8 @@ html, body {
 /* S8: Roman Stele */
 .s8-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  grid-template-columns: 0.86fr 1.2fr 1fr;
+  gap: 24px;
   flex: 1;
   min-height: 0;
 }
@@ -903,6 +903,23 @@ html, body {
   flex: 1;
   min-height: 0;
 }
+
+.pic-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 11px;
+  background: rgba(16, 17, 19, 0.86);
+  color: #f4f0e8;
+  border-left: 3px solid var(--accent-terra);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.s8-col .cap-below { flex-direction: column; gap: 3px; }
 
 .s8-footer {
   margin-top: 22px;
@@ -1493,7 +1510,7 @@ body.capture-mode #grid-modal {
    QR CARD (S15), LINKS, TOUCH HUD
    ========================================================= */
 
-#read-top, .s6-flow { display: none; }
+#read-top, #read-nav, .s6-flow { display: none; }
 
 .plain-link { text-decoration: none; display: block; }
 
@@ -1579,60 +1596,77 @@ body.capture-mode #grid-modal {
 }
 
 /* =========================================================
-   READING LAYOUT: phones and small tablets held upright.
-   deck.js sets html.reading; slides stack in one column and scroll.
+   UPRIGHT PHONES AND SMALL TABLETS: still a deck.
+   deck.js sets html.reading; one slide fills the screen, in one
+   column. Swipe sideways or use the arrows; a slide taller than
+   the screen scrolls inside itself.
    ========================================================= */
 
 html.reading {
-  height: auto;
-  overflow-x: hidden;
-  overflow-y: auto;
-  overscroll-behavior: auto none;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
 
 html.reading body {
-  height: auto;
-  overflow: visible;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0b0c;
   user-select: text;
   -webkit-user-select: text;
 }
 
-html.reading #viewport { position: static; display: block; }
+/* pan-y: sideways drags belong to the deck, not to the browser's back/forward gesture */
+html.reading #viewport { position: fixed; inset: 44px 0 50px 0; display: block; touch-action: pan-y pinch-zoom; }
 
 html.reading #stage {
   width: 100%;
-  height: auto;
+  height: 100%;
   transform: none !important;
-  overflow: visible;
+  overflow: hidden;
   box-shadow: none;
 }
 
 html.reading .slide {
-  position: relative;
-  inset: auto;
+  inset: 0;
   width: 100%;
-  height: auto;
-  display: flex;
-  scroll-margin-top: 44px;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+html.reading .slide > * { flex-shrink: 0; }
+html.reading .slide > .body { flex: 1 0 auto; }
+
+html.reading .slide.active { animation: page-in 0.24s ease-out; }
+html.reading.back .slide.active { animation-name: page-in-back; }
+
+@keyframes page-in { from { opacity: 0; transform: translateX(26px); } to { opacity: 1; transform: none; } }
+@keyframes page-in-back { from { opacity: 0; transform: translateX(-26px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html.reading .slide.active { animation: none; }
 }
 
 html.reading #hud-controls,
 html.reading #notes-drawer,
 html.reading .k { display: none !important; }
 
-html.reading #read-top {
+html.reading #read-top,
+html.reading #read-nav {
   display: flex;
-  position: sticky;
-  top: 0;
+  position: fixed;
+  left: 0;
+  right: 0;
   z-index: 40;
-  height: 44px;
-  padding: 0 6px 0 4px;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  background: rgba(16, 17, 19, 0.96);
+  background: #101113;
   color: #b9b2a6;
   font-family: var(--font-mono);
   font-size: 11px;
@@ -1640,12 +1674,23 @@ html.reading #read-top {
   text-transform: uppercase;
 }
 
+html.reading #read-top { top: 0; height: 44px; padding: 0 6px 0 4px; }
+
+html.reading #read-nav {
+  bottom: 0;
+  height: 50px;
+  padding: 0 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 html.reading #read-top a,
-html.reading #read-top button {
+html.reading #read-top button,
+html.reading #read-nav button {
   height: 44px;
   padding: 0 12px;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   background: none;
   border: 0;
   color: #f4f0e8;
@@ -1657,6 +1702,17 @@ html.reading #read-top button {
 }
 
 html.reading #read-top button { color: var(--accent-terra-dark); font-weight: 700; }
+
+html.reading #read-nav button {
+  min-width: 96px;
+  font-size: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  height: 38px;
+}
+
+html.reading #read-nav button:disabled { opacity: 0.25; }
+html.reading #rn-count { font-size: 13px; font-weight: 700; color: #f4f0e8; letter-spacing: 0.12em; }
 
 html.reading #progress-bar {
   position: fixed;
@@ -1922,5 +1978,8 @@ html.reading .qr-kicker { font-size: 11.5px; letter-spacing: 0.1em; }
 html.reading .qr-url { font-size: 20px; }
 html.reading .s15-signoff { flex-direction: column; align-items: flex-start; gap: 6px; font-size: 12px; line-height: 1.5; }
 
-/* Tablets held upright keep a comfortable reading column */
+/* S8: step tags sit on the pictures */
+html.reading .pic-tag { top: 8px; left: 8px; font-size: 11px; padding: 5px 9px; }
+
+/* Tablets held upright keep a comfortable column */
 html.reading #stage { max-width: 640px; margin: 0 auto; }

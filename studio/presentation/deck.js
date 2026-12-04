@@ -15,7 +15,10 @@
   const mqRead = window.matchMedia('(max-width: 820px) and (orientation: portrait)');
 
   let current = 0;
-  let reading = null; // true: stacked reading layout (upright phone) · false: fixed 16:9 stage
+  let reading = null; // true: upright phone, one slide per screen in one column · false: fixed 16:9 stage
+  const rnPrev = document.getElementById('rn-prev');
+  const rnNext = document.getElementById('rn-next');
+  const rnCount = document.getElementById('rn-count');
 
   // Detect capture mode (?capture=1) to keep screenshots spotless
   if (params.get('capture') === '1') {
@@ -76,13 +79,24 @@
   }
 
   // The stage shows hidden slides instantly, so everything is fetched up front;
-  // the reading layout leaves images lazy and loads them as the page scrolls.
+  // on a phone only the current slide and its neighbours are fetched.
   function loadAllImages() {
     document.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
   }
 
+  function loadNear(idx) {
+    for (let i = idx - 1; i <= idx + 1; i++) {
+      if (slides[i]) slides[i].querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
+    }
+  }
+
   function setCurrent(target, updateHash) {
+    root.classList.toggle('back', target < current);
     current = target;
+    if (reading) loadNear(current);
+    if (rnCount) rnCount.textContent = `${String(current + 1).padStart(2, '0')} / ${slides.length}`;
+    if (rnPrev) rnPrev.disabled = current === 0;
+    if (rnNext) rnNext.disabled = current === slides.length - 1;
     slides.forEach((s, i) => s.classList.toggle('active', i === current));
     progressBar.style.width = `${((current + 1) / slides.length) * 100}%`;
     updateNotes(slides[current], current);
@@ -92,17 +106,12 @@
     renderGridHighlight();
   }
 
-  function scrollToCurrent() {
-    if (current === 0) window.scrollTo(0, 0);
-    else slides[current].scrollIntoView({ block: 'start' });
-  }
-
   function goTo(idx, updateHash = true) {
     const target = Math.max(0, Math.min(slides.length - 1, idx));
     const prev = current;
     setCurrent(target, updateHash);
-    if (reading) scrollToCurrent();
-    else handleSlideMedia(prev, current);
+    if (prev !== current) slides[current].scrollTop = 0;
+    handleSlideMedia(prev, current);
   }
 
   function applyMode() {
@@ -112,35 +121,16 @@
     root.classList.toggle('reading', reading);
     gridModal.classList.remove('open');
     notesDrawer.classList.remove('open');
+    window.scrollTo(0, 0);
     if (reading) {
       stage.style.transform = '';
-      document.querySelectorAll('video').forEach((v) => v.pause());
-      scrollToCurrent();
+      loadNear(current);
     } else {
       loadAllImages();
-      window.scrollTo(0, 0);
+      slides.forEach((sl) => { sl.scrollTop = 0; });
       scaleStage();
-      handleSlideMedia(current, current);
     }
-  }
-
-  // Reading layout: the slide under the upper third of the screen is the current one
-  let scrollQueued = false;
-  function onScroll() {
-    if (!reading || scrollQueued) return;
-    scrollQueued = true;
-    requestAnimationFrame(() => {
-      scrollQueued = false;
-      if (!reading) return;
-      const line = window.innerHeight * 0.35;
-      let idx = 0;
-      for (let i = 0; i < slides.length; i++) {
-        if (slides[i].getBoundingClientRect().top <= line) idx = i;
-        else break;
-      }
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) idx = slides.length - 1;
-      if (idx !== current) setCurrent(idx, true);
-    });
+    handleSlideMedia(current, current);
   }
 
   function renderGrid() {
@@ -185,12 +175,12 @@
       return;
     }
     if (gridModal.classList.contains('open')) return;
-    if (reading) return; // the page scrolls natively
+    const pageKeys = !reading; // upright phone layout: Space / PageDown scroll inside a tall slide
 
-    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+    if (e.key === 'ArrowRight' || (pageKeys && (e.key === 'PageDown' || e.key === ' '))) {
       e.preventDefault();
       goTo(current + 1);
-    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'Backspace') {
+    } else if (e.key === 'ArrowLeft' || (pageKeys && (e.key === 'PageUp' || e.key === 'Backspace'))) {
       e.preventDefault();
       goTo(current - 1);
     } else if (e.key === 'Home') {
@@ -199,6 +189,8 @@
     } else if (e.key === 'End') {
       e.preventDefault();
       goTo(slides.length - 1);
+    } else if (reading) {
+      return;
     } else if (e.key === 'n' || e.key === 'N') {
       notesDrawer.classList.toggle('open');
     } else if (e.key === 'g' || e.key === 'G') {
@@ -210,26 +202,37 @@
     }
   });
 
-  // Touch on the stage (phone held sideways, tablet): swipe, or tap the left third / the rest
+  // Touch: a sideways swipe turns the slide everywhere; on the 16:9 stage (phone held
+  // sideways, tablet) a tap on the left third goes back and anywhere else goes forward.
   let touch = null;
   viewport.addEventListener('touchstart', (e) => {
-    if (reading || e.touches.length !== 1) { touch = null; return; }
+    if (e.touches.length !== 1) { touch = null; return; }
     const t = e.touches[0];
     touch = { x: t.clientX, y: t.clientY, at: Date.now(), target: e.target };
   }, { passive: true });
 
+  // A drag that is clearly sideways is ours: stop the browser from treating it as back/forward
+  viewport.addEventListener('touchmove', (e) => {
+    if (!touch || e.touches.length !== 1 || !e.cancelable) return;
+    const t = e.touches[0];
+    const dx = Math.abs(t.clientX - touch.x);
+    const dy = Math.abs(t.clientY - touch.y);
+    if (dx > 10 && dx > dy * 1.2) e.preventDefault();
+  }, { passive: false });
+
   viewport.addEventListener('touchend', (e) => {
     const s = touch;
     touch = null;
-    if (!s || reading || e.touches.length) return;
+    if (!s || e.touches.length) return;
     if (window.visualViewport && window.visualViewport.scale > 1.05) return; // zoomed in: fingers pan the picture
-    if (s.target.closest && s.target.closest('a, button, video, .video-shell')) return;
+    const on = (sel) => s.target.closest && s.target.closest(sel);
+    if (on('video, .video-shell')) return; // the player keeps its own gestures
     const t = e.changedTouches[0];
     const dx = t.clientX - s.x;
     const dy = t.clientY - s.y;
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
       goTo(current + (dx < 0 ? 1 : -1));
-    } else if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && Date.now() - s.at < 450) {
+    } else if (!reading && !on('a, button') && Math.abs(dx) < 12 && Math.abs(dy) < 12 && Date.now() - s.at < 450) {
       goTo(current + (t.clientX < window.innerWidth * 0.3 ? -1 : 1));
     }
   }, { passive: true });
@@ -237,6 +240,8 @@
   // HUD buttons
   document.getElementById('btn-prev')?.addEventListener('click', () => goTo(current - 1));
   document.getElementById('btn-next')?.addEventListener('click', () => goTo(current + 1));
+  rnPrev?.addEventListener('click', () => goTo(current - 1));
+  rnNext?.addEventListener('click', () => goTo(current + 1));
   document.getElementById('btn-notes')?.addEventListener('click', () => notesDrawer.classList.toggle('open'));
   document.getElementById('btn-grid')?.addEventListener('click', () => gridModal.classList.toggle('open'));
   document.getElementById('btn-toc')?.addEventListener('click', () => gridModal.classList.toggle('open'));
@@ -245,9 +250,7 @@
 
   window.addEventListener('resize', () => { applyMode(); scaleStage(); });
   mqRead.addEventListener?.('change', () => { applyMode(); scaleStage(); });
-  window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('hashchange', () => goTo(parseHash(), false));
-  window.addEventListener('load', () => { if (reading && current > 0 && parseHash() === current) scrollToCurrent(); });
 
   renderGrid();
   setCurrent(parseHash(), false);

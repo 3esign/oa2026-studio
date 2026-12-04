@@ -13,6 +13,11 @@
   <span>OA2026 · Lecture · 15 slides</span>
   <button id="btn-toc" type="button">Slides</button>
 </nav>
+<nav id="read-nav" aria-label="Slide navigation">
+  <button id="rn-prev" type="button" aria-label="Previous slide">←</button>
+  <span id="rn-count">01 / 15</span>
+  <button id="rn-next" type="button" aria-label="Next slide">→</button>
+</nav>
 <div id="viewport">
   <main id="stage" aria-label="OA2026 Lecture Presentation">
 
@@ -512,7 +517,7 @@
       data-title="Scan → Clean → Print → Re-place: Roman Stele"
       data-min="2.5 min"
       data-cum="13:00 – 15:30"
-      data-notes="Scale 02: Artifact. Roman Stele from Novi Pazar (Dec 2023). Captured with a phone in the museum, cleaned in Blender to a 15.1 x 8.83 x 19.4 cm mesh (scale 0.299), sliced for Prusa MK3S at 0.1 mm layer height (14 h 17 min), printed at home in white PLA, and placed outside in courtyard grass. Ask the students: what changes when a museum artifact leaves the glass vitrine and returns under the open sky? This exact accessible workflow is your recipe for Sunday at UNT.">
+      data-notes="Scale 02: Artifact. Roman stele from Novi Pazar. Left: the original stone as I photographed it in the museum courtyard in December 2018: a relief of two figures at a three-legged table, a Latin epitaph closing with BENE MERITIS POSVERVNT, a lattice of rosettes. In December 2023 its upper part (gable with rosette, two busts, the table scene) was captured with a phone, cleaned in Blender to a 15.1 x 8.83 x 19.4 cm mesh (scale 0.299), sliced for Prusa MK3S at 0.1 mm layer height (14 h 17 min), printed at home in white PLA, and placed outside in courtyard grass. Ask the students: what changes when a museum stone gains a copy that leaves the courtyard wall and returns under the open sky? This exact accessible workflow is your recipe for Sunday at UNT.">
       <header class="chrome-top">
         <div class="chrome-part"><span class="part-dot terra"></span>Part 02 · Digital Fabrication · Scale 02: Artifact</div>
         <div class="chrome-meta"><span>OA2026 · MsF Layer 2 · SANU</span><span class="chrome-num">08 / 15</span></div>
@@ -521,29 +526,42 @@
       <div class="body">
         <div class="slide-head">
           <div>
-            <div class="kicker">Roman Stele · Novi Pazar · December 2023</div>
+            <div class="kicker">Roman Stele · Novi Pazar · Stone 2018 → Print 2023</div>
             <h2>Scan → Clean → Print → <em>Re-place</em></h2>
           </div>
-          <div class="head-sub">A simple, accessible workflow—and an immediate question of context: what happens when a museum artifact leaves the vitrine and returns under the open sky?</div>
+          <div class="head-sub">A simple, accessible workflow—and an immediate question of context: what happens when a museum stone gains a copy that can leave the courtyard wall and return under the open sky?</div>
         </div>
 
         <div class="s8-grid">
           <div class="s8-col">
-            <div class="frame contain" style="background:#1c1f24; padding:14px;">
-              <img src="assets/s08_stela_mesh.png" width="1235" height="677" loading="lazy" decoding="async" alt="Blender 3D scan mesh of Roman Stele showing exact dimensions 15.1 x 8.83 x 19.4 cm">
+            <div class="frame">
+              <img src="assets/s08_stela_stone.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="The original Roman stele in Novi Pazar: sandstone slab with a relief of two figures at a three-legged table, a Latin epitaph and a lattice of rosettes">
+              <span class="pic-tag">01 · The stone</span>
             </div>
             <div class="cap-below">
-              <span><strong>Digital Cleanup in Blender</strong> — watertight mesh from phone capture</span>
+              <span><strong>The Original, Novi Pazar</strong> — relief, Latin epitaph, rosettes</span>
+              <span class="mono">Museum courtyard · 9 Dec 2018</span>
+            </div>
+          </div>
+
+          <div class="s8-col">
+            <div class="frame contain" style="background:#fff; padding:10px;">
+              <img src="assets/s08_stela_mesh_crop.png" width="775" height="574" loading="lazy" decoding="async" alt="Blender 3D scan mesh of the Roman stele with dimensions 15.1 x 8.83 x 19.4 cm">
+              <span class="pic-tag">02 · The mesh</span>
+            </div>
+            <div class="cap-below">
+              <span><strong>Phone Scan, Cleaned in Blender</strong> — watertight mesh</span>
               <span class="mono">15.1 × 8.83 × 19.4 cm · scale 0.299</span>
             </div>
           </div>
 
           <div class="s8-col">
             <div class="frame">
-              <img src="assets/s08_stela_print.jpg" width="1600" height="1600" loading="lazy" decoding="async" alt="White PLA 3D print of Roman Stele placed in courtyard grass" style="object-position: center 45%;">
+              <img src="assets/s08_stela_print.jpg" width="1600" height="1600" loading="lazy" decoding="async" alt="White PLA 3D print of the Roman stele placed in courtyard grass" style="object-position: center 45%;">
+              <span class="pic-tag">03 · The copy</span>
             </div>
             <div class="cap-below">
-              <span><strong>White PLA Print in Courtyard Grass</strong> — out of the glass case</span>
+              <span><strong>White PLA Print in the Grass</strong> — a copy anyone can hold</span>
               <span class="mono">Prusa MK3S · 0.1 mm · 14h 17m</span>
             </div>
           </div>
@@ -551,13 +569,15 @@
 
         <div class="s8-footer">
           <div class="chain-pills">
-            <span class="chain-pill">01 Phone Scan</span>
+            <span class="chain-pill">01 Stone</span>
             <span class="chain-arrow">→</span>
-            <span class="chain-pill">02 Blender Mesh</span>
+            <span class="chain-pill">02 Phone Scan</span>
             <span class="chain-arrow">→</span>
-            <span class="chain-pill">03 14h PLA Print</span>
+            <span class="chain-pill">03 Blender Mesh</span>
             <span class="chain-arrow">→</span>
-            <span class="chain-pill">04 Open Air</span>
+            <span class="chain-pill">04 14h PLA Print</span>
+            <span class="chain-arrow">→</span>
+            <span class="chain-pill">05 Open Air</span>
           </div>
           <div class="quote-strip" style="font-size:17.5px; padding:11px 18px;">
             Direct methodological blueprint for your Sunday 3D-printing session at UNT.
